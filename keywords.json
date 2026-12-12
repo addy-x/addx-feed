@@ -1,0 +1,19 @@
+{
+  "keywords": [
+    {"name": "Power Platform", "query": "\"Power Platform\""},
+    {"name": "Copilot Studio", "query": "\"Copilot Studio\""},
+    {"name": "Power Automate", "query": "\"Power Automate\""},
+    {"name": "Microsoft 365 Copilot", "query": "\"Microsoft 365 Copilot\""},
+    {"name": "AI 에이전트", "query": "\"AI agent\" enterprise"},
+    {"name": "MCP", "query": "\"Model Context Protocol\" OR \"MCP server\""},
+    {"name": "Claude", "query": "Anthropic Claude"},
+    {"name": "Gemini", "query": "Google Gemini"},
+    {"name": "UiPath", "query": "UiPath"},
+    {"name": "AI 거버넌스", "query": "\"AI governance\""}
+  ],
+  "security": [
+    {"name": "침해·유출", "query": "data breach"},
+    {"name": "취약점·패치", "query": "zero-day exploited vulnerability patch"},
+    {"name": "AI·에이전트 보안", "query": "\"AI agent\" security vulnerability"}
+  ]
+}

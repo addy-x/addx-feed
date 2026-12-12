@@ -11,22 +11,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
       - name: 새 알림이면 디스코드로 보내기
         env:
           GH_TOKEN: ${{ github.token }}
           WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
           BEFORE: ${{ github.event.before }}
         run: |
-          get() { gh api -H "Accept: application/vnd.github.raw+json" "repos/$GITHUB_REPOSITORY/contents/notify.json?ref=$1"; }
-          get "$GITHUB_SHA" > new.json
-          get "$BEFORE" > old.json 2>/dev/null || echo '{}' > old.json
-          new=$(jq -r '.id // ""' new.json)
-          old=$(jq -r '.id // ""' old.json 2>/dev/null || true)
+          gh api -H "Accept: application/vnd.github.raw+json" "repos/$GITHUB_REPOSITORY/contents/notify.json?ref=$BEFORE" > /tmp/old.json 2>/dev/null || echo '{}' > /tmp/old.json
+          new=$(jq -r '.id // ""' notify.json)
+          old=$(jq -r '.id // ""' /tmp/old.json 2>/dev/null || true)
           if [ -z "$new" ]; then echo "notify.json에 id가 없어요"; exit 1; fi
           if [ "$new" = "$old" ]; then echo "이미 보낸 알림이에요"; exit 0; fi
-          url=$(printf '%s' "$WEBHOOK" | grep -aoE 'https://([a-z]+\.)?discord(app)?\.com/api/(v[0-9]+/)?webhooks/[0-9]+/[A-Za-z0-9_-]+' | head -n 1 || true)
-          if [ -z "$url" ]; then echo "DISCORD_WEBHOOK 시크릿이 없거나 디스코드 웹후크 주소가 아니에요"; exit 1; fi
-          echo "::add-mask::$url"
-          jq '{content: (.text | tostring | .[0:1900]), allowed_mentions: {parse: []}}' new.json > body.json
-          curl --silent --show-error --fail --retry 3 --output /dev/null -H "Content-Type: application/json" --data @body.json "$url"
-          echo "보냈어요"
+          python3 -I scripts/discord.py notify notify.json

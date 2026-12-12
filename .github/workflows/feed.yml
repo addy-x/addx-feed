@@ -1,0 +1,70 @@
+name: Gemini 뉴스·용어 갱신
+on:
+  schedule:
+    - cron: "50 21 * * *"      # 06:50 KST, 오늘의 뉴스 포함
+    - cron: "50 2,8,11 * * *"  # 11:50, 17:50, 20:50 KST
+  workflow_dispatch:
+    inputs:
+      digest:
+        description: 오늘의 뉴스(digest.json)도 만들기
+        type: boolean
+        default: false
+      dry_run:
+        description: 피드만 모아 보고 Gemini는 부르지 않기
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: feed
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: 키 확인
+        id: key
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -n "$GEMINI_API_KEY" ]; then echo "ok=1" >> "$GITHUB_OUTPUT"; else echo "GEMINI_API_KEY 시크릿이 아직 없어서 Gemini 단계는 건너뛰어요"; fi
+      - name: 피드 모으기
+        run: python3 -I scripts/update.py collect
+      - name: Gemini에게 고르고 요약하게 하기
+        if: steps.key.outputs.ok == '1' && !inputs.dry_run
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          DIGEST: ${{ (github.event.schedule == '50 21 * * *' || inputs.digest) && '1' || '0' }}
+        run: python3 -I scripts/update.py ask
+      - name: 합치고 올리기
+        id: push
+        if: steps.key.outputs.ok == '1' && !inputs.dry_run
+        env:
+          DIGEST: ${{ (github.event.schedule == '50 21 * * *' || inputs.digest) && '1' || '0' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            python3 -I scripts/update.py apply | tee /tmp/addx/apply.log
+            git add news.json terms.json notify.json digest.json
+            if git diff --cached --quiet; then echo "바뀐 게 없어요"; exit 0; fi
+            git commit -q -m "$(tail -n 1 /tmp/addx/apply.log)"
+            if git push -q origin HEAD:main; then echo "pushed=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+            # 그사이 다른 커밋이 올라왔으면 최신으로 맞추고 Gemini 답을 다시 합친다
+            git fetch -q origin main && git reset -q --hard origin/main
+            sleep 5
+          done
+          echo "올리지 못했어요"; exit 1
+      - name: 디스코드로 보내기
+        if: steps.push.outputs.pushed == '1'
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: |
+          if jq -e '.notify' /tmp/addx/changes.json > /dev/null; then python3 -I scripts/discord.py notify notify.json; fi
+          if jq -e '.digest' /tmp/addx/changes.json > /dev/null; then python3 -I scripts/discord.py digest digest.json; fi
+      - name: 실패하면 알리기
+        if: failure()
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: python3 -I scripts/discord.py fail "⚠️ ADDX 뉴스·용어 자동 갱신이 실패했어요. GitHub Actions 실행 기록을 확인해 주세요."
