@@ -89,7 +89,7 @@ def summarize(loc, d):
         if rs:
             commute[name] = f"{loc['label']} {kind(rs)} {max(r['prob'] for r in rs)}%"
     need = any(r["prob"] >= UMBRELLA for r in rows if 6 <= r["h"] <= 22) or sum(r["mm"] for r in rows if 6 <= r["h"] <= 22) >= 1
-    return f"**{loc['label']}** {tmin}° / {tmax}° · {rain}", commute, need
+    return f"{loc['label']}: {tmin}°/{tmax}° · {rain}", commute, need
 
 
 def main():
