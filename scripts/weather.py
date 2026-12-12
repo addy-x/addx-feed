@@ -1,4 +1,4 @@
-"""오늘 날씨를 Open-Meteo에서 받아 디스코드 알림 JSON(/tmp/addx/weather.json)을 만든다.
+"""오늘(DAY=0) 또는 내일(DAY=1) 날씨를 Open-Meteo에서 받아 디스코드 알림 JSON(/tmp/addx/weather.json)을 만든다.
 
 위치는 시크릿 WEATHER_LOCATIONS(JSON: [{"label": "집", "lat": 0.00, "lon": 0.00}, ...])에서만 읽는다.
 저장소가 공개라서 좌표와 요청 주소는 화면·파일·로그 어디에도 남기지 않는다.
@@ -13,6 +13,7 @@ UMBRELLA = 50     # 어느 곳이든 이 확률 이상이면 우산을 챙긴다
 COMMUTE = {"출근길(7~9시)": range(7, 10), "퇴근길(18~20시)": range(18, 21)}
 SNOW_CODES = {71, 73, 75, 77, 85, 86}
 WEEK = "월화수목금토일"
+DAY = 1 if os.environ.get("DAY") == "1" else 0  # 0이면 오늘, 1이면 내일
 
 
 def locations():
@@ -33,7 +34,7 @@ def forecast(locs):
         "hourly": "temperature_2m,precipitation_probability,precipitation,snowfall,weather_code",
         "daily": "temperature_2m_max,temperature_2m_min",
         "timezone": "Asia/Seoul",
-        "forecast_days": 1,
+        "forecast_days": DAY + 1,
     }
     url = API + "?" + urllib.parse.urlencode(q)
     for attempt in range(4):
@@ -64,7 +65,8 @@ def spans(hours):
 def summarize(loc, d):
     hourly = d["hourly"]
     rows = []
-    for i, t in enumerate(hourly["time"]):
+    for i in range(DAY * 24, DAY * 24 + 24):
+        t = hourly["time"][i]
         h = int(t[11:13])
         prob = hourly["precipitation_probability"][i] or 0
         mm = hourly["precipitation"][i] or 0
@@ -72,7 +74,7 @@ def summarize(loc, d):
         rows.append({"h": h, "prob": prob, "mm": mm, "snow": snow})
     wet = [r for r in rows if r["prob"] >= RAIN_PROB or r["mm"] >= 0.1]
     daily = d["daily"]
-    tmin, tmax = round(daily["temperature_2m_min"][0]), round(daily["temperature_2m_max"][0])
+    tmin, tmax = round(daily["temperature_2m_min"][DAY]), round(daily["temperature_2m_max"][DAY])
     kind = lambda rs: "비·눈" if any(r["snow"] for r in rs) and not all(r["snow"] for r in rs) else ("눈" if any(r["snow"] for r in rs) else "비")
     if wet:
         top = max(r["prob"] for r in wet)
@@ -96,7 +98,9 @@ def main():
     if len(data) != len(locs):
         sys.exit("날씨 응답 개수가 위치 수와 달라요")
     now = datetime.now(KST)
-    lines = [f"🌤 오늘 날씨 ({now.month}월 {now.day}일 {WEEK[now.weekday()]})"]
+    day = now + timedelta(days=DAY)
+    title = "🌙 내일 날씨" if DAY else "🌤 오늘 날씨"
+    lines = [f"{title} ({day.month}월 {day.day}일 {WEEK[day.weekday()]})"]
     commute = {k: [] for k in COMMUTE}
     umbrella = False
     for loc, d in zip(locs, data):
