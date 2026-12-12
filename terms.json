@@ -1,0 +1,680 @@
+{
+ "updated": "2026-12-12",
+ "items": [
+  {
+   "name": "Power Platform 개발자 환경 정지 (12월 15일)",
+   "area": "Microsoft·Power Platform",
+   "meaning": "관리형(managed)이 아닌 기존 Power Platform 개발자 환경이 2026년 12월 15일부터 정지되기 시작해요. 앱, 흐름, 에이전트, Power Pages가 멈추고, 2027년 1월 15일부터 삭제가 시작돼요. 자동 전환은 없어요.",
+   "why": "개발자 환경이 있다면 15일 전에 관리형으로 바꾸거나(프리미엄 라이선스 필요) 솔루션을 내보내 다른 환경으로 옮겨야 해요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Manuel Gomes 뉴스레터 (2026-11-30)",
+     "url": "https://manueltgomes.com/general/newsletter/issue-005-save-your-developer-environment-before-december-15"
+    }
+   ]
+  },
+  {
+   "name": "Copilot Studio 메모리",
+   "area": "Microsoft·Power Platform",
+   "meaning": "에이전트가 대화와 자동 실행을 넘어 쓸모 있는 맥락을 기억하는 기능이에요. 메이커가 무엇을 기억할지 정하고, 사용자는 개인 기억을 직접 관리해요. 정식 출시.",
+   "why": "에이전트가 기억하는 내용도 데이터 보존·노출 검토 대상이 돼요. Hidden Context Exposure와 함께 볼 부분이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Copilot Studio 블로그 (2026-12-09)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/"
+    }
+   ]
+  },
+  {
+   "name": "Copilot Studio MCP apps",
+   "area": "Microsoft·Power Platform",
+   "meaning": "연결된 MCP 서버가 주는 화면(폼, 선택 상자 등)을 Microsoft Copilot 대화 안에 그대로 보여 주는 기능이에요. 게시 전에 테스트할 수 있어요. 미리보기.",
+   "why": "MCP 서버를 만들면 텍스트 답뿐 아니라 화면까지 Copilot에 띄울 수 있어요. MCP 서버를 설계할 때 고려할 부분이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Copilot Studio 블로그 (2026-12-09)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/"
+    }
+   ]
+  },
+  {
+   "name": "Customer conversation harness",
+   "area": "Microsoft·Power Platform",
+   "meaning": "외부 고객을 상대하는 에이전트를 만들기 위한 Copilot Studio 전용 harness예요. 음성, 채팅, 업무 지식, 연락처 데이터를 묶어요. 정식 출시.",
+   "why": "이제 harness가 Microsoft Copilot·Standard·고객 대화용 세 가지예요. 프로젝트마다 어떤 걸 쓸지 고르는 기준이 필요해요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Copilot Studio 블로그 (2026-12-09)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/"
+    }
+   ]
+  },
+  {
+   "name": "Power Platform Admin plugin (Cowork)",
+   "area": "Microsoft·Power Platform",
+   "meaning": "관리자가 Copilot Cowork에서 평소 말로 Power Platform 리소스, 소유자, 공유, 용량, 라이선스를 확인하는 플러그인이에요. 미리보기.",
+   "why": "관리 센터를 일일이 뒤지던 거버넌스 점검을 대화로 할 수 있어요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Copilot Studio 블로그 (2026-12-09)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/"
+    }
+   ]
+  },
+  {
+   "name": "Copilot Studio 지출 관리",
+   "area": "Microsoft·Power Platform",
+   "meaning": "Microsoft 365 관리 센터에서 에이전트나 환경별로 지출 정책, 한도, 알림을 걸고 Copilot Credits 사용량을 보는 기능이에요. 직접 켜는 방식(opt-in).",
+   "why": "Agent 365 Cost Management와 함께 크레딧 비용 통제의 실제 도구예요. 환경별 한도를 정책으로 정해 둘 수 있어요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Copilot Studio 블로그 (2026-12-09)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/"
+    }
+   ]
+  },
+  {
+   "name": "Entra Agent ID (로컬 에이전트)",
+   "area": "보안",
+   "meaning": "GitHub Copilot CLI, Claude Code 같은 로컬 AI 에이전트에 자기 신원을 줘서, 관리자가 사람의 활동과 에이전트의 활동을 구분해 볼 수 있게 하는 기능이에요. 미리보기. Intune으로 승인 안 된 에이전트를 쓰는 기기를 막는 기능도 함께 미리보기예요.",
+   "why": "로컬 에이전트가 한 일이 사람이 한 일과 따로 로그에 남아요. 에이전트 감사 설계의 기본이 돼요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "ComplexDiscovery (2026-12-07)",
+     "url": "https://complexdiscovery.com/microsoft-spotlights-agent-identity-preview-in-a-week-of-government-scrutiny-of-ai-evidence"
+    }
+   ]
+  },
+  {
+   "name": "MCP 게이트웨이",
+   "area": "AI·에이전트",
+   "meaning": "여러 MCP 서버를 한곳에서 연결하고 신원 확인, 권한, 도구 검색을 중앙에서 처리하는 관문이에요. PayPal은 약 200개 서버, 3,318개 도구를 이렇게 묶어 360만 번 넘게 호출했어요.",
+   "why": "회사에서 MCP를 쓸 때 서버를 하나씩 허용하는 대신 게이트웨이로 묶는 구조가 표준이 돼 가요. Agent 365의 MCP 관리와 같은 생각이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "InfoQ (2026-12-09)",
+     "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/"
+    }
+   ]
+  },
+  {
+   "name": "A2UI 1.0",
+   "area": "AI·에이전트",
+   "meaning": "AI 에이전트가 텍스트 대신 폼, 차트, 선택 상자 같은 화면을 돌려주게 하는 Google의 공개 프로토콜이에요. 1.0에서 양방향 함수 호출과 React·Angular·Flutter·SwiftUI 렌더러를 지원해요.",
+   "why": "MCP Apps와 비슷한 '에이전트가 화면을 그리는' 표준이에요. 어느 쪽이 널리 쓰일지 지켜볼 만해요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "InfoQ (2026-12-07)",
+     "url": "https://www.infoq.com/news/2026/12/google-a2ui-1"
+    }
+   ]
+  },
+  {
+   "name": "GitHub Copilot Fusion",
+   "area": "개발 도구",
+   "meaning": "요청마다 작업 방식, 모델 조합, 추론 강도를 자동으로 골라 주는 GitHub Copilot의 라우터예요. Standard·High·Max 단계가 있고 모든 Copilot 요금제에 정식 출시됐어요.",
+   "why": "코딩 에이전트 벤치마크 1위를 주장하며 비용도 낮다고 해요. Claude Code와 비교해 볼 대상이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "MLQ.ai (2026-12-07)",
+     "url": "https://mlq.ai/news/github-launches-copilot-fusion-topping-coding-agent-benchmarks-at-a-third-of-claude-codes-cost"
+    }
+   ]
+  },
+  {
+   "name": "Dataverse 프롬프트 열 일괄 채우기",
+   "area": "Microsoft·Power Platform",
+   "meaning": "Dataverse의 프롬프트 열(AI가 값을 만드는 열)을 기존 레코드에 한꺼번에 돌리는 기능이에요. 원하는 행만 골라서 할 수 있고 Copilot Credits를 써요. 개발 중.",
+   "why": "기존 데이터에 AI 요약·분류를 채울 때 흐름을 따로 만들 필요가 줄어요. 다만 크레딧이 대량으로 나갈 수 있어요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "HubSite 365 (2026-12-04)",
+     "url": "https://www.hubsite365.com/en-ww/crm-pages/power-tips-december-2026-finds.htm"
+    }
+   ]
+  },
+  {
+   "name": "포스트 양자 암호(PQC) 전환 · P-256",
+   "area": "보안",
+   "meaning": "Anthropic과 OpenAI가 공개 전 모델을 시험하다 널리 쓰이는 암호 표준의 약점을 찾았다고 공동 발표했어요. Chrome·Edge 같은 브라우저가 P-256 타원곡선에서 멀어지고 있고, 두 회사는 양자 내성 표준으로 빨리 옮기자고 해요.",
+   "why": "인증서, 토큰 서명, 커넥터 인증에 쓰는 암호 방식이 바뀔 수 있어요. 시스템이 어떤 알고리즘에 기대는지 확인할 계기예요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Anthropic 뉴스 (2026-12-05)",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "title": "SecurityWeek (2026-12-07)",
+     "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256"
+    }
+   ]
+  },
+  {
+   "name": "Gemini 4 (Neon·Carbon·Hydrogen)",
+   "area": "AI·에이전트",
+   "meaning": "Google의 새 모델 세대예요. Carbon은 가장 강력한 모델, Neon은 100만 토큰 맥락으로 긴 작업을 끝까지, Hydrogen은 빠른 코딩·에이전트 작업용(생각 단계 4가지)이에요. Antigravity에서 여러 에이전트를 함께 돌리는 /swarm 미리보기도 나왔어요.",
+   "why": "작업마다 어떤 Gemini 모델을 고를지 기준이 돼요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Google 블로그 (2026-12-03)",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    }
+   ]
+  },
+  {
+   "name": "Microsoft Copilot harness",
+   "area": "Microsoft·Power Platform",
+   "meaning": "Copilot Studio 에이전트가 돌아가는 새 실행 환경(런타임)으로, Microsoft Copilot 자체가 쓰는 것과 같아요. 기존 런타임은 'Standard harness'로 이름이 바뀌었어요. 정식 출시.",
+   "why": "Copilot Studio 에이전트를 새로 만들 때 어느 harness를 쓸지 정해야 해요. Microsoft는 작업당 입력 토큰이 45% 적다고 하니 Copilot Credits 비용과 직결돼요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Ignite 2026 Copilot Studio 정리 (copilot-coaching)",
+     "url": "https://www.copilot-coaching.de/en/blog/ignite-2026-copilot-studio/"
+    },
+    {
+     "title": "Ignite 2026 Power Platform 팀용 정리",
+     "url": "https://powerplatformengineer.com/microsoft-ignite-2026-announcements-guide/"
+    }
+   ]
+  },
+  {
+   "name": "Agent Accounts",
+   "area": "Microsoft·Power Platform",
+   "meaning": "에이전트에게 자기 Microsoft 365 계정, 메모리, 트리거를 줘서 Teams·Outlook 업무 안에서 스스로 일하게 하는 기능이에요. 12월 9일 기준 Frontier 미리보기.",
+   "why": "에이전트가 '사람 같은 계정'을 갖게 되면 권한, 라이선스, 감사 로그가 거버넌스 대상이 돼요. 관리 정책을 미리 생각해 둘 부분이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Ignite 2026 Copilot Studio 정리 (copilot-coaching)",
+     "url": "https://www.copilot-coaching.de/en/blog/ignite-2026-copilot-studio/"
+    },
+    {
+     "title": "Ignite 2026 Power Platform 팀용 정리",
+     "url": "https://powerplatformengineer.com/microsoft-ignite-2026-announcements-guide/"
+    }
+   ]
+  },
+  {
+   "name": "Copilot Managed Runtime",
+   "area": "Microsoft·Power Platform",
+   "meaning": "Cowork, Copilot Code, Copilot Studio에서 만든 앱을 테넌트 안에서 호스팅하고 관리 센터에서 보이게 하는 실행 환경이에요. Fabric을 백엔드로 붙일 수 있어요. 정식 출시.",
+   "why": "Power Apps 말고도 앱이 생기는 새 경로예요. 환경·DLP 정책이 이쪽까지 닿는지 확인해야 해요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+    },
+    {
+     "title": "Ignite 2026 Power Platform 팀용 정리",
+     "url": "https://powerplatformengineer.com/microsoft-ignite-2026-announcements-guide/"
+    }
+   ]
+  },
+  {
+   "name": "Copilot Studio 앱 만들기",
+   "area": "Microsoft·Power Platform",
+   "meaning": "Copilot Studio 안에서 에이전트·워크플로와 함께 앱도 만들 수 있게 됐어요. Copilot Managed Runtime에서 돌아가요. Dynamics 365 글은 정식, Learn 문서는 아직 미리보기로 표시해요.",
+   "why": "캔버스·모델 기반 앱과 어떤 경우에 나눠 쓸지 기준이 필요해져요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Ignite 2026 Power Platform 팀용 정리",
+     "url": "https://powerplatformengineer.com/microsoft-ignite-2026-announcements-guide/"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+    }
+   ]
+  },
+  {
+   "name": "Microsoft IQ",
+   "area": "Microsoft·Power Platform",
+   "meaning": "Work IQ, Fabric IQ, Foundry IQ, Web IQ를 묶어 에이전트에게 회사 맥락을 주는 공통 계층이에요. 새 요금제(SKU) 없이 정식 출시.",
+   "why": "Dynamics 365와 Power Platform 데이터가 Work IQ의 'Business Applications'로 들어가요. Dataverse 데이터가 에이전트 맥락이 되는 경로예요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+    },
+    {
+     "title": "Ignite 2026 Copilot Studio 정리 (copilot-coaching)",
+     "url": "https://www.copilot-coaching.de/en/blog/ignite-2026-copilot-studio/"
+    }
+   ]
+  },
+  {
+   "name": "Work IQ (Listen·policies)",
+   "area": "Microsoft·Power Platform",
+   "meaning": "Microsoft 365 업무 맥락을 권한을 지켜서 에이전트에게 주는 기능이에요. 'Listen'은 새 메시지 같은 이벤트에 에이전트가 반응하게 하고, 'policies'는 관리자가 에이전트가 할 수 있는 일과 사람 승인을 정해요. Listen·policies는 미리보기.",
+   "why": "트리거 기반 에이전트와 사람 승인 단계는 Power Automate 흐름 설계와 거버넌스에 그대로 연결돼요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Ignite 2026 Copilot Studio 정리 (copilot-coaching)",
+     "url": "https://www.copilot-coaching.de/en/blog/ignite-2026-copilot-studio/"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+    }
+   ]
+  },
+  {
+   "name": "Agent 365 Cost Management",
+   "area": "Microsoft·Power Platform",
+   "meaning": "AI 비용을 사용자, 서비스, 에이전트, 모델별로 보고 한도·알림·부서별 비용 청구(chargeback)를 거는 기능이에요. 미리보기(일부 Frontier).",
+   "why": "Copilot Credits 사용량 관리가 거버넌스 업무로 들어와요. 누가 어떤 에이전트로 얼마를 쓰는지 볼 수 있어요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+    },
+    {
+     "title": "Ignite 2026 Power Platform 팀용 정리",
+     "url": "https://powerplatformengineer.com/microsoft-ignite-2026-announcements-guide/"
+    }
+   ]
+  },
+  {
+   "name": "Agent 365 MCP·플러그인 관리",
+   "area": "Microsoft·Power Platform",
+   "meaning": "관리자가 Copilot과 Cowork에서 쓸 수 있는 플러그인·스킬을 승인하고(정식), MCP 서버를 게이트웨이에서 중앙 관리해요(미리보기).",
+   "why": "회사 안에서 MCP 서버와 스킬을 허용 목록으로 다루게 돼요. 커넥터 DLP와 비슷한 관점이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Ignite 2026 Copilot Studio 정리 (copilot-coaching)",
+     "url": "https://www.copilot-coaching.de/en/blog/ignite-2026-copilot-studio/"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+    }
+   ]
+  },
+  {
+   "name": "Windows 365 for Agents",
+   "area": "Microsoft·Power Platform",
+   "meaning": "API가 없는 앱을 에이전트가 클라우드 PC 화면으로 직접 조작하게 하는 기능이에요. Copilot Credits로 쓸 수 있어요. Standard harness는 사용 가능, Copilot harness는 12월 미리보기.",
+   "why": "UiPath 같은 UI 자동화(RPA)와 역할이 겹쳐요. RPA와 비교해 보기 좋은 주제예요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Ignite 2026 Copilot Studio 정리 (copilot-coaching)",
+     "url": "https://www.copilot-coaching.de/en/blog/ignite-2026-copilot-studio/"
+    },
+    {
+     "title": "Ignite 2026 Power Platform 팀용 정리",
+     "url": "https://powerplatformengineer.com/microsoft-ignite-2026-announcements-guide/"
+    }
+   ]
+  },
+  {
+   "name": "Copilot Studio CLI·로컬 빌드 (msagent)",
+   "area": "개발 도구",
+   "meaning": "에이전트와 워크플로를 내 PC에서 만들고 명령줄로 Copilot Studio에 게시하는 기능이에요. 12월 9일 글에서 'msagent CLI'라는 이름으로 빌드·테스트·평가·배포까지 터미널에서 하게 됐고, 원격 저장소 커밋과 GitHub PR 리뷰도 지원해요. Copilot Studio용 MCP도 함께 나왔어요. 미리보기.",
+   "why": "Claude Code 같은 코딩 도구로 Copilot Studio 에이전트를 만들고 Git으로 관리(ALM)하는 길이 열려요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Ignite 2026 Copilot Studio 정리 (copilot-coaching)",
+     "url": "https://www.copilot-coaching.de/en/blog/ignite-2026-copilot-studio/"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+    }
+   ]
+  },
+  {
+   "name": "Microsoft Copilot SDK 2.0",
+   "area": "개발 도구",
+   "meaning": "Copilot harness를 내 앱 안에 넣어 에이전트를 만드는 SDK예요. Rust 런타임 위에 6개 언어를 지원해요. 정식 출시.",
+   "why": "Copilot Studio 밖에서 코드로 에이전트를 만들 때의 공식 선택지예요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+    },
+    {
+     "title": "Ignite 2026 Copilot Studio 정리 (copilot-coaching)",
+     "url": "https://www.copilot-coaching.de/en/blog/ignite-2026-copilot-studio/"
+    }
+   ]
+  },
+  {
+   "name": "Business plugins",
+   "area": "Microsoft·Power Platform",
+   "meaning": "업무 분야별로 관리되는 소스·도구·스킬 묶음으로, 조직의 에이전트들이 이를 물려받아 써요. Frontier 프로그램.",
+   "why": "부서별 지식과 도구를 한 번 만들어 여러 에이전트에 재사용하는 구조라 거버넌스 단위가 돼요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Ignite 2026 Copilot Studio 정리 (copilot-coaching)",
+     "url": "https://www.copilot-coaching.de/en/blog/ignite-2026-copilot-studio/"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+    }
+   ]
+  },
+  {
+   "name": "Copilot Code",
+   "area": "Microsoft·Power Platform",
+   "meaning": "평소 말로 설명하면 보안이 갖춰진 앱을 만들어 주는 Microsoft 기능이에요. Frontier, 12월 정식 예정.",
+   "why": "시민 개발자가 Power Apps 대신 이걸로 앱을 만들 수 있어요. 어디서 만든 앱인지 관리 범위를 정해야 해요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+    }
+   ]
+  },
+  {
+   "name": "Power BI custom data apps",
+   "area": "클라우드·데이터",
+   "meaning": "Power BI Desktop에서 semantic model 위에 데이터를 고쳐 쓰는(write-back) 앱을 만드는 기능이에요. 미리보기.",
+   "why": "간단한 입력 앱을 Power Apps 없이 만들 수 있게 돼요. 언제 Power Apps를 쓸지 기준이 달라져요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+    }
+   ]
+  },
+  {
+   "name": "Microsoft-Decision-1.1",
+   "area": "AI·에이전트",
+   "meaning": "에이전트 안에서 요청 분류·라우팅 같은 빠른 판단을 하는 작은 모델이에요. Microsoft Foundry에서 정식 출시.",
+   "why": "에이전트 흐름에서 '어디로 보낼지' 판단에 큰 모델 대신 쓰면 비용과 속도가 좋아져요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+    },
+    {
+     "title": "Ignite 2026 Copilot Studio 정리 (copilot-coaching)",
+     "url": "https://www.copilot-coaching.de/en/blog/ignite-2026-copilot-studio/"
+    }
+   ]
+  },
+  {
+   "name": "Agent Grid",
+   "area": "클라우드·데이터",
+   "meaning": "Azure에서 에이전트, 모델, 도구, 서비스 사이의 상호작용에 정책을 중앙에서 적용하는 기능이에요. 미리보기.",
+   "why": "Azure 쪽 에이전트 거버넌스의 중심이 될 수 있어요. Agent 365와 어떻게 나뉘는지 지켜볼 부분이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+    }
+   ]
+  },
+  {
+   "name": "Agent Sandbox (AKS)",
+   "area": "클라우드·데이터",
+   "meaning": "에이전트가 쓴 코드를 VM 수준으로 격리된 샌드박스에서 돌리는 AKS 확장이에요. 미리보기.",
+   "why": "에이전트가 코드를 직접 실행하는 구조에서 '어디서 안전하게 돌리나'의 표준 답이 돼 가요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+    }
+   ]
+  },
+  {
+   "name": "Azure HorizonDB",
+   "area": "클라우드·데이터",
+   "meaning": "PostgreSQL과 호환되는 관리형 데이터베이스로, 벡터 검색과 AI 기능을 갖췄어요. 정식 출시(AI 기능과 Fabric 미러링은 미리보기).",
+   "why": "Spring·Python 개발에서 벡터 검색이 필요한 DB 선택지로 볼 만해요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+    }
+   ]
+  },
+  {
+   "name": "Dynamic Agent Risk",
+   "area": "보안",
+   "meaning": "에이전트의 행동과 상황을 실시간으로 보고 위험도를 매기는 기능이에요. 'Dynamic Permissions'(작업 동안만 권한 부여), 'Dynamic Conditional Access'(위험하면 권한 축소·사람 승인)와 함께 나왔어요.",
+   "why": "에이전트 권한을 고정값이 아니라 상황별로 조이는 흐름이에요. 에이전트 거버넌스 설계의 기본 개념이 돼요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Microsoft Security 블로그 (2026년 11월)",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/whats-new-in-microsoft-security-november-2026/"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+    }
+   ]
+  },
+  {
+   "name": "Microsoft Execution Containers (MXC)",
+   "area": "보안",
+   "meaning": "Windows에서 AI 에이전트가 파일, 네트워크, 프로세스에 접근하는 범위를 OS 수준에서 가두는 격리 계층이에요. 정식 출시, Intune·Entra·Agent 365 연동은 예정.",
+   "why": "회사 PC에서 로컬 에이전트를 허용할 때의 안전장치예요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Microsoft Security 블로그 (2026년 11월)",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/whats-new-in-microsoft-security-november-2026/"
+    }
+   ]
+  },
+  {
+   "name": "Defender 로컬 AI 에이전트 탐지",
+   "area": "보안",
+   "meaning": "Microsoft Defender가 Windows·macOS에서 50개 넘는 로컬 AI 에이전트와 그 MCP 설정을 찾아내요. 정식 출시.",
+   "why": "Claude Code 같은 도구가 회사에서 '보이는 대상'이 됐어요. 쓰는 쪽이든 관리하는 쪽이든 알아둘 부분이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Microsoft Security 블로그 (2026년 11월)",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/whats-new-in-microsoft-security-november-2026/"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/"
+    }
+   ]
+  },
+  {
+   "name": "OWASP LLM Top 10 2026",
+   "area": "보안",
+   "meaning": "LLM 애플리케이션 10대 위험의 2026년판이에요. 1위 프롬프트 인젝션은 그대로고, 'Excessive Agency'(에이전트에 권한을 너무 많이 줌)가 6위에서 3위로 올랐어요. 2026년 9월 공개.",
+   "why": "에이전트 권한 설계와 거버넌스 검토의 체크리스트로 바로 쓸 수 있어요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Cloud Security Alliance 리서치 노트",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-owasp-genai-top10-2026-agent-control-stand/"
+    }
+   ]
+  },
+  {
+   "name": "Hidden Context Exposure",
+   "area": "보안",
+   "meaning": "OWASP 2026의 새 항목(LLM08)이에요. 시스템 프롬프트뿐 아니라 검색해 온 문서, 에이전트 메모리, 도구 응답이 새어 나가는 위험을 말해요.",
+   "why": "에이전트가 Dataverse나 SharePoint에서 가져온 내용이 엉뚱한 사람에게 보일 수 있다는 점을 검토할 때 쓰는 이름이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Cloud Security Alliance 리서치 노트",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-owasp-genai-top10-2026-agent-control-stand/"
+    }
+   ]
+  },
+  {
+   "name": "Agent Control Standard (ACS)",
+   "area": "보안",
+   "meaning": "에이전트를 들여다보고 추적하고 행동을 제한하기 위한 실행 시점 거버넌스 표준이에요. OWASP GenAI 프로젝트에 기증됐고 아직 0.1 버전이에요. 집행 지점을 'Guardian agent'라고 불러요.",
+   "why": "에이전트 거버넌스가 표준 용어를 갖기 시작했어요. 정책 문서에 쓸 말을 맞추기 좋아요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Cloud Security Alliance 리서치 노트",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-owasp-genai-top10-2026-agent-control-stand/"
+    }
+   ]
+  },
+  {
+   "name": "AgBOM (Agent Bill of Materials)",
+   "area": "보안",
+   "meaning": "에이전트가 쓰는 도구, 모델, 접근 가능한 데이터를 정리한 목록이에요. 소프트웨어의 SBOM과 같은 개념이에요.",
+   "why": "에이전트 인벤토리를 만들 때 무엇을 적어야 하는지 기준이 돼요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Cloud Security Alliance 리서치 노트",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-owasp-genai-top10-2026-agent-control-stand/"
+    }
+   ]
+  },
+  {
+   "name": "MCP 무상태(stateless) 코어",
+   "area": "AI·에이전트",
+   "meaning": "2026-07-28 MCP 스펙에서 initialize 핸드셰이크와 세션 ID를 없애, 요청 하나하나가 독립적으로 어느 서버 인스턴스에나 갈 수 있게 됐어요.",
+   "why": "MCP 서버를 회사 게이트웨이 뒤에 여러 대로 띄우기가 쉬워져요. Copilot Studio·Claude가 붙는 MCP 서버를 만들 때 기준 스펙이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "MCP 공식 블로그 (2026-07-28 스펙)",
+     "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+    }
+   ]
+  },
+  {
+   "name": "MRTR (Multi Round-Trip Requests)",
+   "area": "AI·에이전트",
+   "meaning": "MCP 서버가 도구 실행 중간에 멈추고 사용자에게 입력을 물은 뒤, 클라이언트가 답을 넣어 다시 요청하는 방식이에요. 연결을 계속 열어 둘 필요가 없어요.",
+   "why": "도구 실행 중 '사람 확인' 단계를 넣는 표준 방법이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "MCP 공식 블로그 (2026-07-28 스펙)",
+     "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+    }
+   ]
+  },
+  {
+   "name": "MCP Extensions (Tasks·MCP Apps·EMA)",
+   "area": "AI·에이전트",
+   "meaning": "MCP의 선택 기능을 '확장'으로 정리한 틀이에요. 오래 걸리는 작업(Tasks), 화면을 가진 앱(MCP Apps), 기업 인증(Enterprise Managed Authorization)이 확장으로 들어갔어요.",
+   "why": "기업 환경에서 MCP를 쓸 때 인증과 장시간 작업을 어떻게 다루는지 정하는 부분이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "MCP 공식 블로그 (2026-07-28 스펙)",
+     "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+    }
+   ]
+  },
+  {
+   "name": "CIMD (Client ID Metadata Documents)",
+   "area": "AI·에이전트",
+   "meaning": "MCP 클라이언트 등록의 새 권장 방식이에요. 기존 Dynamic Client Registration(DCR)은 더 이상 권장되지 않지만 아직 동작해요.",
+   "why": "직접 MCP 서버에 OAuth를 붙일 때 어떤 등록 방식을 지원할지 정해야 해요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "MCP 공식 블로그 (2026-07-28 스펙)",
+     "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/"
+    }
+   ]
+  },
+  {
+   "name": "Gemini agent · minis",
+   "area": "AI·에이전트",
+   "meaning": "Google Workspace 앱을 넘나들며 여러 단계 작업을 해 주는 Gemini 에이전트, 그리고 역할·프로젝트 하나에 맞춘 작은 전문 에이전트 'minis'예요. 2026년 12월 9일 발표, minis는 미리보기.",
+   "why": "Microsoft의 Agent Accounts와 같은 방향이에요. 둘을 비교해 볼 만해요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Google Workspace 블로그",
+     "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+    }
+   ]
+  },
+  {
+   "name": "UiPath Delegate",
+   "area": "AI·에이전트",
+   "meaning": "사용자 대신 행정·직무 업무를 처리하고, 반복되는 흐름을 루틴으로 저장하는 UiPath의 생산성 에이전트예요. 2026년 9월 발표.",
+   "why": "RPA 회사도 '개인 비서형 에이전트'로 가고 있어요. 자동화 시장 흐름을 읽는 기준점이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "UiPath 뉴스룸",
+     "url": "https://www.uipath.com/newsroom/uipath-platform-updates-fusion"
+    }
+   ]
+  },
+  {
+   "name": "UiPath MCP Connector",
+   "area": "AI·에이전트",
+   "meaning": "UiPath 워크플로가 MCP 서버의 도구를 기본 활동(activity)처럼 부를 수 있게 하는 연결 기능이에요.",
+   "why": "RPA와 MCP 도구가 한 흐름 안에서 섞여요. Power Automate와 비교할 때 볼 부분이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "UiPath 뉴스룸",
+     "url": "https://www.uipath.com/newsroom/uipath-platform-updates-fusion"
+    }
+   ]
+  },
+  {
+   "name": "Runtime Checker · LLM-as-Judge Guardrail",
+   "area": "보안",
+   "meaning": "UiPath의 거버넌스 기능이에요. 에이전트가 실행되는 동안 정책을 계속 검사하고(Runtime Checker), 다른 LLM이 결과를 기준에 맞는지 평가해요(LLM-as-Judge).",
+   "why": "에이전트 결과를 '모델이 모델을 채점'하는 방식은 Copilot Studio 평가에도 쓰이는 공통 개념이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "UiPath 뉴스룸",
+     "url": "https://www.uipath.com/newsroom/uipath-platform-updates-fusion"
+    }
+   ]
+  },
+  {
+   "name": "/skill-doctor",
+   "area": "개발 도구",
+   "meaning": "Claude Code에서 안 쓰는 스킬을 찾아내고 각 스킬이 컨텍스트를 얼마나 차지하는지 보여 주는 명령이에요. 2026년 9월 4일 출시.",
+   "why": "스킬과 플러그인을 많이 설치했을 때 정리하는 데 바로 쓸 수 있어요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Claude 변경 기록",
+     "url": "https://claude.com/changelog/claude-code-skill-doctor"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "updated": "2026-12-12",
+ "items": [
+  {
+   "date": "2026-12-11",
+   "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+   "summary": "실제 공격에 쓰이는 IIS 취약점(CVE-2026-105519)에 정기 일정 밖 긴급 업데이트가 나왔어요. IIS 서버를 운영한다면 이 업데이트와 최신 Windows·.NET 보안 업데이트를 바로 적용하는 게 좋아요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+   "summary": "5월 침해 때 GitHub 내부 저장소 약 4,300개가 복사됐고, 일부에 고객 계정 관리 기록과 업무 연락처가 있었어요. 고객 저장소 데이터는 영향이 없다고 해요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Avant Data Breach Impacts Close to 11 Million People",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+   "summary": "미국 온라인 대출사 Avant에서 협력사 계정이 도용돼 약 1,100만 명 정보가 유출됐고, 몸값 요구를 거절하자 데이터가 공개됐어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+   "summary": "독일·우크라이나 당국이 랜섬웨어 조직 Chaos의 서버와 다크웹 도메인을 압수하고 4명을 체포했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "NHN페이코 탈퇴회원 개인정보도 유출…문자로 통지(종합)",
+   "source": "연합뉴스 (한국센터 게재)",
+   "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1451811",
+   "summary": "12월 5일 해킹으로 페이코 개인회원 약 570만 명과 가맹점회원 36만 명의 정보가 유출됐어요. 페이코를 쓴 적이 있다면 전담센터에서 내 유출 항목을 확인할 수 있어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Updating the alignment and AI R&D risk assessments",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "summary": "8월 위험 보고서의 정렬(misalignment) 위험과 자동화된 AI 연구 위험 평가를 갱신했어요.",
+   "keys": [
+    "Claude",
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-10",
+   "title": "What's new in Microsoft 365 and Copilot? December 2026",
+   "source": "Super Simple 365",
+   "url": "https://supersimple365.com/whats-new-in-microsoft-365-and-copilot-december-2026/",
+   "summary": "Microsoft 365와 Copilot의 12월 발표·출시·연기 사항을 정리한 올해 마지막 월간 정리예요(회원 선공개).",
+   "keys": [
+    "Microsoft 365 Copilot"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-09",
+   "title": "New and improved: MCP apps, msagent CLI, and other agent capabilities in Copilot Studio",
+   "source": "Microsoft Copilot 블로그",
+   "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/",
+   "summary": "MCP apps·msagent CLI 미리보기, 메모리 정식, Power Platform 관리자 플러그인, 관리 센터의 Copilot Studio 지출 한도가 나왔어요.",
+   "keys": [
+    "Copilot Studio",
+    "Power Platform",
+    "AI 에이전트",
+    "MCP",
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-09",
+   "title": "PayPal MCP Gateway Handles 3.6M Tool Calls across Nearly 200 Servers",
+   "source": "InfoQ",
+   "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/",
+   "summary": "PayPal이 약 200개 MCP 서버와 3,318개 도구를 게이트웨이 하나로 묶어 연결·신원·권한·검색을 중앙에서 처리해요.",
+   "keys": [
+    "MCP",
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Introducing the Gemini agent and minis in Google Workspace",
+   "source": "Google Workspace 블로그",
+   "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+   "summary": "Workspace 앱을 넘나들며 여러 단계 일을 하는 Gemini 에이전트와 역할별 작은 에이전트 minis(미리보기)를 발표했어요.",
+   "keys": [
+    "Gemini",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-08",
+   "title": "UiPath and S3NS collaborate on agentic AI in a trusted cloud",
+   "source": "Business Wire (Finviz)",
+   "url": "https://finviz.com/news/431165/uipath-and-s3ns-collaborate-to-drive-enterprise-business-orchestration-and-agentic-ai-in-a-trusted-cloud",
+   "summary": "Thales·Google Cloud 계열 S3NS의 소버린 클라우드에서 UiPath 에이전트와 자동화를 돌릴 수 있게 해요. 프랑스 먼저, 독일 예정.",
+   "keys": [
+    "UiPath",
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-07",
+   "title": "UiPath brings agentic AI to all self-hosted deployments with Automation Suite 2.2610",
+   "source": "Business Wire (Finviz)",
+   "url": "https://finviz.com/news/430625/uipath-brings-enterprise-agentic-ai-across-all-self-hosted-deployment-options-with-automation-suite-22610",
+   "summary": "Automation Suite 2.2610으로 자체 호스팅 환경 어디서나 UiPath의 에이전트 기능을 쓸 수 있게 됐어요.",
+   "keys": [
+    "UiPath",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Microsoft spotlights agent identity preview",
+   "source": "ComplexDiscovery",
+   "url": "https://complexdiscovery.com/microsoft-spotlights-agent-identity-preview-in-a-week-of-government-scrutiny-of-ai-evidence",
+   "summary": "Entra Agent ID 미리보기가 Claude Code 같은 로컬 에이전트에 자기 신원을 줘서 사람 활동과 구분해 기록해요.",
+   "keys": [
+    "Microsoft 365 Copilot",
+    "AI 거버넌스",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Nvidia, OpenAI and Microsoft form an AI agent data group",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg",
+   "summary": "Notion이 시작한 모임에 Nvidia·Microsoft·OpenAI가 합류해 회사 간 에이전트가 정보와 맥락을 주고받는 프로토콜을 넓히기로 했어요.",
+   "keys": [
+    "AI 에이전트",
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Google Releases A2UI 1.0 for Agent-Driven Interfaces",
+   "source": "InfoQ",
+   "url": "https://www.infoq.com/news/2026/12/google-a2ui-1",
+   "summary": "에이전트가 폼·차트 같은 화면을 돌려주는 공개 프로토콜 A2UI가 1.0이 됐어요. 양방향 함수 호출을 지원해요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-07",
+   "title": "GitHub launches Copilot Fusion",
+   "source": "MLQ.ai",
+   "url": "https://mlq.ai/news/github-launches-copilot-fusion-topping-coding-agent-benchmarks-at-a-third-of-claude-codes-cost",
+   "summary": "요청마다 모델과 추론 강도를 골라 주는 Copilot Fusion이 모든 요금제에 나왔고, 코딩 에이전트 지수 1위를 주장해요.",
+   "keys": [
+    "AI 에이전트",
+    "Claude"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-07",
+   "title": "OpenAI, Anthropic confirm cryptographic flaws as browsers move away from P-256",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256",
+   "summary": "AI가 찾은 암호 표준의 약점이 확인되면서 Chrome·Edge 등이 P-256에서 멀어지고 있어요.",
+   "keys": [
+    "Claude",
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "summary": "공개 전 모델 시험 중 찾은 암호 약점을 알리고, 양자 내성 표준으로 빨리 옮기자고 했어요.",
+   "keys": [
+    "Claude",
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  }
+ ]
+}
