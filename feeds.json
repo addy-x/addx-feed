@@ -3,15 +3,37 @@
   "max_age_hours": 48,
   "search": "https://www.bing.com/news/search?format=rss&q=",
   "feeds": [
-    {"name": "Microsoft Power Platform 블로그", "url": "https://www.microsoft.com/en-us/power-platform/blog/feed/"},
-    {"name": "Microsoft Copilot 블로그", "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/feed/"},
-    {"name": "Microsoft 365 블로그", "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/"},
-    {"name": "Microsoft 보안 블로그", "url": "https://www.microsoft.com/en-us/security/blog/feed/"},
-    {"name": "Google AI 블로그", "url": "https://blog.google/technology/ai/rss/"},
-    {"name": "InfoQ", "url": "https://www.infoq.com/ai-ml-data-eng/news/rss/"},
-    {"name": "SecurityWeek", "url": "https://www.securityweek.com/feed/"},
-    {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/"},
-    {"name": "The Hacker News", "url": "https://feeds.feedburner.com/TheHackersNews"},
-    {"name": "보안뉴스", "url": "https://www.boannews.com/media/news_rss.xml"}
+    {
+      "name": "Microsoft Power Platform 블로그",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/feed/"
+    },
+    {
+      "name": "Microsoft 365 블로그",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/"
+    },
+    {
+      "name": "Microsoft 보안 블로그",
+      "url": "https://www.microsoft.com/en-us/security/blog/feed/"
+    },
+    {
+      "name": "Google AI 블로그",
+      "url": "https://blog.google/technology/ai/rss/"
+    },
+    {
+      "name": "SecurityWeek",
+      "url": "https://www.securityweek.com/feed/"
+    },
+    {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/"
+    },
+    {
+      "name": "The Hacker News",
+      "url": "https://feeds.feedburner.com/TheHackersNews"
+    },
+    {
+      "name": "보안뉴스",
+      "url": "https://www.boannews.com/media/news_rss.xml"
+    }
   ]
 }

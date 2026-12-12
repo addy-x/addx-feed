@@ -92,8 +92,21 @@ def fetch(url):
         return r.read()
 
 
+def to_root(raw):
+    # expat은 EUC-KR 같은 멀티바이트 인코딩을 못 읽으니 직접 풀어서 넘긴다
+    m = re.match(rb"\s*<\?xml[^>]*encoding=[\"']([A-Za-z0-9_\-]+)", raw)
+    enc = m.group(1).decode() if m else "utf-8"
+    try:
+        txt = raw.decode(enc, errors="replace")
+    except LookupError:
+        txt = raw.decode("utf-8", errors="replace")
+    txt = re.sub(r"^\s*<\?xml[^>]*\?>", "", txt)
+    txt = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", txt)
+    return ET.fromstring(txt)
+
+
 def parse_feed(raw, name, limit, search=False):
-    root = ET.fromstring(raw)
+    root = to_root(raw)
     out = []
     for el in root.iter():
         t = local(el.tag)
