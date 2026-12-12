@@ -1,0 +1,27 @@
+name: 아침 날씨 알림
+on:
+  schedule:
+    - cron: "15 21 * * *"  # 06:15 KST, 예약이 늦어져도 6시 반 전후에 오게
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: weather
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: 오늘 날씨 정리하기
+        env:
+          WEATHER_LOCATIONS: ${{ secrets.WEATHER_LOCATIONS }}
+        run: python3 -I scripts/weather.py
+      - name: 디스코드로 보내기
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: python3 -I scripts/discord.py notify /tmp/addx/weather.json
+      - name: 실패하면 알리기
+        if: failure()
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: python3 -I scripts/discord.py fail "⚠️ 아침 날씨 알림을 만들지 못했어요. GitHub Actions 실행 기록을 확인해 주세요."
