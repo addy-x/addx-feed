@@ -1,6 +1,6 @@
 """오늘 날씨를 Open-Meteo에서 받아 디스코드 알림 JSON(/tmp/addx/weather.json)을 만든다.
 
-위치는 시크릿 WEATHER_LOCATIONS(JSON: [{"label": "집", "lat": 37.5, "lon": 127.0}, ...])에서만 읽는다.
+위치는 시크릿 WEATHER_LOCATIONS(JSON: [{"label": "집", "lat": 0.00, "lon": 0.00}, ...])에서만 읽는다.
 저장소가 공개라서 좌표와 요청 주소는 화면·파일·로그 어디에도 남기지 않는다.
 """
 import json, os, sys, time, urllib.parse, urllib.request
