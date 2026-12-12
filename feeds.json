@@ -30,10 +30,6 @@
     {
       "name": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews"
-    },
-    {
-      "name": "보안뉴스",
-      "url": "https://www.boannews.com/media/news_rss.xml"
     }
   ]
 }
