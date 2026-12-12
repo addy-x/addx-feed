@@ -1,0 +1,31 @@
+name: 알림 리마인더
+on:
+  schedule:
+    - cron: "30 12 * * *"  # 매일 21:30 KST 하루 정리
+    - cron: "0 1 1 * *"    # 매달 1일 10:00 KST 플러그인 정리
+  workflow_dispatch:
+    inputs:
+      which:
+        description: 보낼 알림
+        type: choice
+        options: [daily, monthly]
+        default: daily
+permissions:
+  contents: read
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: 디스코드로 보내기
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          WHICH: ${{ github.event.schedule == '0 1 1 * *' && 'monthly' || inputs.which || 'daily' }}
+        run: |
+          if [ "$WHICH" = "monthly" ]; then
+            msg='🧹 이번 달 플러그인 정리할 때예요. Claude에게 "플러그인 정리해 줘"라고 하면 돼요.'
+          else
+            msg='🌙 오늘 하루 정리할까요? Claude에게 "하루 정리해 줘"라고 하면 정리해요.'
+          fi
+          python3 -I scripts/discord.py fail "$msg"
