@@ -5,6 +5,7 @@ IT 용어와 IT 뉴스 데이터입니다. 하루 네 번 자동으로 갱신합
 - `terms.json`: `{updated, items: [{name, area, meaning, why, added, sources: [{title, url}]}]}`
 - `news.json`: `{updated, items: [{date, title, source, url, summary, keys, section: "main" | "security", topic}]}`, 최근 7일
 - `notify.json`: `{id, text}`. 올리면 GitHub Actions가 `text`를 디스코드로 보냅니다. `id`가 바로 앞 알림과 같으면 보내지 않으니, 알릴 때마다 새 `id`를 씁니다(예: `2026-12-12-1200`).
+- `digest.json`: `{id, date, items: [{title, summary, source, url, tag}]}`. 매일 아침 그날 주요 뉴스 10개 정도를 한국어로 올리면 GitHub Actions가 디스코드로 보냅니다. `title`은 한국어 제목, `summary`는 한국어 요약 2~3문장, `source`는 출처, `url`은 원문 링크(`https://`), `tag`는 키워드 또는 `보안·해킹`입니다. 기사마다 카드(임베드) 하나로, 5개씩 나눠 보냅니다. `id`는 `YYYY-MM-DD-digest`처럼 날마다 새로 쓰고, 바로 앞과 같으면 보내지 않습니다.
 
 ## 지킬 것
 - 공개된 기사와 문서에서 나온 내용만 씁니다. 요약은 직접 쓰고, 주소는 `https://`만 씁니다.

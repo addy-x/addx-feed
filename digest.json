@@ -1,0 +1,27 @@
+{
+  "id": "test-digest-1",
+  "date": "2026-12-12",
+  "items": [
+    {
+      "title": "Copilot Studio에 MCP 앱·msagent CLI 등 새 에이전트 기능",
+      "summary": "MCP apps·msagent CLI 미리보기, 메모리 정식, Power Platform 관리자 플러그인, 관리 센터의 Copilot Studio 지출 한도가 나왔어요.",
+      "source": "Microsoft Copilot 블로그",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/",
+      "tag": "Copilot Studio"
+    },
+    {
+      "title": "Microsoft 365·Copilot 12월 새 소식 정리",
+      "summary": "Microsoft 365와 Copilot의 12월 발표·출시·연기 사항을 정리한 올해 마지막 월간 정리예요(회원 선공개).",
+      "source": "Super Simple 365",
+      "url": "https://supersimple365.com/whats-new-in-microsoft-365-and-copilot-december-2026/",
+      "tag": "Microsoft 365 Copilot"
+    },
+    {
+      "title": "마이크로소프트, 실제 공격에 쓰이는 IIS 취약점 긴급 패치",
+      "summary": "실제 공격에 쓰이는 IIS 취약점(CVE-2026-105519)에 정기 일정 밖 긴급 업데이트가 나왔어요. IIS 서버를 운영한다면 이 업데이트와 최신 Windows·.NET 보안 업데이트를 바로 적용하는 게 좋아요.",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+      "tag": "보안·해킹"
+    }
+  ]
+}

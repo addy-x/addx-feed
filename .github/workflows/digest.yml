@@ -1,0 +1,52 @@
+name: 디스코드 오늘의 뉴스
+on:
+  push:
+    branches: [main]
+    paths: [digest.json]
+permissions:
+  contents: read
+concurrency: digest
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 새 뉴스 묶음이면 디스코드로 보내기
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          get() { gh api -H "Accept: application/vnd.github.raw+json" "repos/$GITHUB_REPOSITORY/contents/digest.json?ref=$1"; }
+          get "$GITHUB_SHA" > new.json
+          get "$BEFORE" > old.json 2>/dev/null || echo '{}' > old.json
+          new=$(jq -r '.id // ""' new.json)
+          old=$(jq -r '.id // ""' old.json 2>/dev/null || true)
+          if [ -z "$new" ]; then echo "digest.json에 id가 없어요"; exit 1; fi
+          if [ "$new" = "$old" ]; then echo "이미 보낸 뉴스 묶음이에요"; exit 0; fi
+          count=$(jq '.items | length' new.json)
+          if [ "$count" -lt 1 ]; then echo "digest.json에 기사가 없어요"; exit 1; fi
+          url=$(printf '%s' "$WEBHOOK" | grep -aoE 'https://([a-z]+\.)?discord(app)?\.com/api/(v[0-9]+/)?webhooks/[0-9]+/[A-Za-z0-9_-]+' | head -n 1 || true)
+          if [ -z "$url" ]; then echo "DISCORD_WEBHOOK 시크릿이 없거나 디스코드 웹후크 주소가 아니에요"; exit 1; fi
+          echo "::add-mask::$url"
+          # 기사마다 임베드 하나. 디스코드는 한 메시지에 임베드 10개·글자 6000자까지라 5개씩 나눠 보낸다.
+          jq -c '
+            def cut(n): tostring | if length > n then .[0:n-1] + "…" else . end;
+            (.date // "" | tostring) as $date
+            | [ .items[:20][]
+                | { title: (.title // "제목 없음" | cut(250)),
+                    description: (.summary // "" | cut(700)),
+                    footer: { text: ([.source, .tag] | map(select(. != null and . != "") | tostring) | join(" · ") | cut(200)) },
+                    color: (if (.tag // "") == "보안·해킹" then 15158332 else 3447003 end) }
+                  + (if ((.url // "") | tostring | test("^https://[^\\s]+$")) then {url: .url} else {} end) ]
+            | [ range(0; length; 5) as $i | .[$i:$i+5] ]
+            | to_entries[]
+            | { embeds: .value, allowed_mentions: {parse: []} }
+              + (if .key == 0 then {content: ("📰 오늘의 IT 뉴스 (" + $date + ")")} else {} end)
+          ' new.json > bodies.jsonl
+          while IFS= read -r body; do
+            printf '%s' "$body" > body.json
+            curl --silent --show-error --fail --retry 3 --output /dev/null -H "Content-Type: application/json" --data @body.json "$url"
+            sleep 1
+          done < bodies.jsonl
+          echo "기사 ${count}개를 보냈어요"
