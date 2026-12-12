@@ -2,6 +2,52 @@
  "updated": "2026-12-12",
  "items": [
   {
+   "date": "2026-12-12",
+   "title": "Microsoft gives Copilot Studio customers until December 23 to preserve real-time AI agent protections",
+   "source": "Computerworld",
+   "url": "https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html",
+   "summary": "코파일럿 스튜디오 실시간 에이전트 보호를 유지하려면 12월 23일까지 온보딩을 변경해야 해요.",
+   "keys": [
+    "Copilot Studio",
+    "AI 에이전트",
+    "AI 거버넌스"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "source": "Microsoft 보안 블로그",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+   "summary": "공격자가 인공지능 기반 침투 테스트 도구를 악용함에 따라 에이전트 위협 방어 필요성이 커졌어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Unpatched critical orjson Python library flaws allow code execution",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "summary": "파이썬 JSON 처리 라이브러리 orjson에서 임의 코드 실행이 가능한 고위험 취약점이 발견됐어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Data breach hits European airlines including Ryanair and Wizz Air",
+   "source": "Reuters on MSN",
+   "url": "https://www.msn.com/en-us/money/general/data-breach-hits-european-airlines-including-ryanair-and-wizz-air/ar-AA2jo9f7",
+   "summary": "유럽 주요 저가 항공사들의 결제 대행사가 해킹되어 승객 57만 명의 개인정보가 유출됐어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
    "date": "2026-12-11",
    "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
    "source": "SecurityWeek",
@@ -42,11 +88,126 @@
    "topic": "침해·유출"
   },
   {
-   "date": "2026-12-09",
-   "title": "NHN페이코 탈퇴회원 개인정보도 유출…문자로 통지(종합)",
-   "source": "연합뉴스 (한국센터 게재)",
-   "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1451811",
-   "summary": "12월 5일 해킹으로 페이코 개인회원 약 570만 명과 가맹점회원 36만 명의 정보가 유출됐어요. 페이코를 쓴 적이 있다면 전담센터에서 내 유출 항목을 확인할 수 있어요.",
+   "date": "2026-12-11",
+   "title": "Anthropic drops the waitlist for Claude Duet AI agent and expands access to over 150 countries",
+   "source": "Android Headlines on MSN",
+   "url": "https://www.msn.com/en-us/news/other/anthropic-drops-the-waitlist-for-claude-duet-ai-agent-and-expands-access-to-over-150-countries/ar-AA2jmypk",
+   "summary": "앤트로픽이 클로드 듀엣 AI 에이전트의 대기자 명단을 없애고 150여 개국에 정식 출시했어요.",
+   "keys": [
+    "Claude",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Gemini in Chrome Skills Now Apply Automatically, Google Says",
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-gemini-chrome-automatic-skills-update/",
+   "summary": "크롬 브라우저의 제미나이가 대화로부터 재사용 가능한 스킬을 자동 생성하고 적용하기 시작했어요.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Google's Gemini Transcribe models target phone calls and 8-hour audio",
+   "source": "BetaNews",
+   "url": "https://betanews.com/article/gemini-transcribe-speech-to-text/",
+   "summary": "구글이 장시간 통화와 음성 인식을 지원하는 제미나이 전사용 인공지능 모델 2종을 발표했어요.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-11",
+   "title": "ProjectTeam, Inc. Extends AI-Powered Construction Management to Microsoft 365 Copilot",
+   "source": "The Indianapolis Star",
+   "url": "https://www.indystar.com/press-release/story/161264/projectteam-inc-extends-ai-powered-construction-management-to-microsoft-365-copilot/",
+   "summary": "프로젝트팀이 건설 현장 관리 플랫폼을 마이크로소프트 365 코파일럿과 연동 지원해요.",
+   "keys": [
+    "Microsoft 365 Copilot"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-11",
+   "title": "HP expands workforce platform with AI governance tools",
+   "source": "Engineering.com",
+   "url": "https://www.engineering.com/hp-expands-workforce-platform-with-ai-governance-tools/",
+   "summary": "HP가 기업 내 인공지능 사용 현황을 감시하고 관리하는 AI 거버넌스 도구를 공개했어요.",
+   "keys": [
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-11",
+   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "summary": "깃랩 이슈 페이지에 인공지능 코딩 에이전트를 유도하는 숨김 지시어가 포함된 것으로 드러났어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+   "summary": "팔로알토 네트웍스가 PAN-OS의 SAML 인증 취약점에 대한 실제 공격 시도를 경고했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "summary": "F5가 BIG-IP APM과 AI Guardrails 등을 노린 제로데이 공격을 확인하고 패치를 권고했어요.",
+   "keys": [
+    "AI 거버넌스"
+   ],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+   "summary": "시트릭스가 넷스케일러 장비에서 원격 코드 실행을 유발할 수 있는 취약점을 패치했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+   "summary": "포티넷이 포티매니저와 포티애널라이저 관리 인터페이스의 우회 취약점 악용을 경고했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Passports Of Royals, US Politicians And Celebrities Exposed In Global Data Breach",
+   "source": "HuffPost",
+   "url": "https://www.huffpost.com/entry/passports-of-royals-us-politicians-and-celebrities-exposed-in-global-data-breach_n_6b1c4986e4b09299d3497cb1",
+   "summary": "출입국 시스템 보안 결함으로 영국 왕실과 고위 정치인 등 다수 여행객의 여권 정보가 유출됐어요.",
    "keys": [],
    "section": "security",
    "topic": "침해·유출"
@@ -75,6 +236,29 @@
    ],
    "section": "main",
    "topic": ""
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Harness Dec 2026: 81% Hit by AI Agent Security Incidents, 59% Face Repeat Issues",
+   "source": "CXOtoday",
+   "url": "https://cxotoday.com/cybersecurity/harness-dec-2026-81-hit-by-ai-agent-security-incidents-59-face-repeat-issues/",
+   "summary": "기업 81%가 AI 에이전트 보안 침해를 겪었다는 조사 결과가 나오며 대책 마련이 요구돼요.",
+   "keys": [
+    "AI 에이전트",
+    "AI 거버넌스"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "NHN페이코 탈퇴회원 개인정보도 유출…문자로 통지(종합)",
+   "source": "연합뉴스 (한국센터 게재)",
+   "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1451811",
+   "summary": "12월 5일 해킹으로 페이코 개인회원 약 570만 명과 가맹점회원 36만 명의 정보가 유출됐어요. 페이코를 쓴 적이 있다면 전담센터에서 내 유출 항목을 확인할 수 있어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
   },
   {
    "date": "2026-12-09",

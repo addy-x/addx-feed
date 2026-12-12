@@ -675,6 +675,53 @@
      "url": "https://claude.com/changelog/claude-code-skill-doctor"
     }
    ]
+  },
+  {
+   "name": "Claude Duet",
+   "area": "AI·에이전트",
+   "meaning": "앤트로픽이 선보인 업무 자동화 지원 목적의 독립형 인공지능 에이전트 제품이에요.",
+   "why": "클로드 기반 에이전트 생태계가 점차 대중적인 상용 제품 형태로 확장되고 있음을 보여주기 때문이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Anthropic drops the waitlist for Claude Duet AI agent and expands access to over 150 countries",
+     "url": "https://www.msn.com/en-us/news/other/anthropic-drops-the-waitlist-for-claude-duet-ai-agent-and-expands-access-to-over-150-countries/ar-AA2jmypk"
+    },
+    {
+     "title": "Anthropic releases Claude Duet into general availability",
+     "url": "https://www.msn.com/en-us/technology/software/anthropic-releases-claude-duet-into-general-availability/ar-AA2jnqRC"
+    }
+   ]
+  },
+  {
+   "name": "Gemini Transcribe",
+   "area": "AI·에이전트",
+   "meaning": "구글이 장시간 오디오 및 통화 음성을 고도화된 모델로 정확히 텍스트 변환하도록 개발한 음성 인식 AI 모델이에요.",
+   "why": "제미나이 플랫폼 내 음성 상호작용 및 통화 기반 인공지능 에이전트 개발 역량을 강화해 주기 때문이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Google’s new transcription AI models will make sure Gemini hears you right, and YouTube’s captions aren’t a mess",
+     "url": "https://www.digitaltrends.com/home-theater/gooogles-new-transcription-ai-models-will-make-sure-gemini-hears-you-right-and-youtubes-captions-arent-a-mess/"
+    },
+    {
+     "title": "Google's Gemini Transcribe models target phone calls and 8-hour audio",
+     "url": "https://betanews.com/article/gemini-transcribe-speech-to-text/"
+    }
+   ]
+  },
+  {
+   "name": "AOF (Agentic Offensive Framework)",
+   "area": "보안",
+   "meaning": "AI 에이전트를 활용해 공격 계획 수립과 도구 실행을 능동적으로 적응시키는 지능형 공격 프레임워크예요.",
+   "why": "침투 테스트용으로 개발된 자율형 에이전트 기술이 실제 사이버 공격 무기로 남용되기 시작했기 때문이에요.",
+   "added": "2026-12-12",
+   "sources": [
+    {
+     "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+    }
+   ]
   }
  ]
 }

@@ -1,27 +1,76 @@
 {
-  "id": "test-digest-2",
-  "date": "2026-12-12",
-  "items": [
-    {
-      "title": "Copilot Studio에 MCP 앱·msagent CLI 등 새 에이전트 기능",
-      "summary": "MCP apps·msagent CLI 미리보기, 메모리 정식, Power Platform 관리자 플러그인, 관리 센터의 Copilot Studio 지출 한도가 나왔어요.",
-      "source": "Microsoft Copilot 블로그",
-      "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/",
-      "tag": "Copilot Studio"
-    },
-    {
-      "title": "Microsoft 365·Copilot 12월 새 소식 정리",
-      "summary": "Microsoft 365와 Copilot의 12월 발표·출시·연기 사항을 정리한 올해 마지막 월간 정리예요(회원 선공개).",
-      "source": "Super Simple 365",
-      "url": "https://supersimple365.com/whats-new-in-microsoft-365-and-copilot-december-2026/",
-      "tag": "Microsoft 365 Copilot"
-    },
-    {
-      "title": "마이크로소프트, 실제 공격에 쓰이는 IIS 취약점 긴급 패치",
-      "summary": "실제 공격에 쓰이는 IIS 취약점(CVE-2026-105519)에 정기 일정 밖 긴급 업데이트가 나왔어요. IIS 서버를 운영한다면 이 업데이트와 최신 Windows·.NET 보안 업데이트를 바로 적용하는 게 좋아요.",
-      "source": "SecurityWeek",
-      "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
-      "tag": "보안·해킹"
-    }
-  ]
+ "id": "2026-12-12-digest",
+ "date": "2026-12-12",
+ "items": [
+  {
+   "title": "마이크로소프트, 코파일럿 스튜디오 실시간 방어 유지 조치 권고",
+   "summary": "기존 온보딩 방식 지원이 종료되면서 등록된 에이전트 차단 규칙이 자동 이전되지 않아요. 관리자가 기한 내 조치하지 않으면 감사 모드로 전환되어 실시간 위협 차단이 중단될 수 있어요.",
+   "source": "Computerworld",
+   "url": "https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html",
+   "tag": "Copilot Studio"
+  },
+  {
+   "title": "앤트로픽 클로드 듀엣 AI 에이전트 정식 출시",
+   "summary": "앤트로픽이 업무 자동화를 돕는 클로드 듀엣의 대기자 명단을 해제하고 정식 서비스를 개시했어요. 전 세계 150여 개국 사용자가 적극적인 자동화 에이전트 기능을 바로 활용할 수 있게 되었어요.",
+   "source": "Android Headlines on MSN",
+   "url": "https://www.msn.com/en-us/news/other/anthropic-drops-the-waitlist-for-claude-duet-ai-agent-and-expands-access-to-over-150-countries/ar-AA2jmypk",
+   "tag": "Claude"
+  },
+  {
+   "title": "AI 에이전트 악용한 지능형 침투 공격 도구 확산",
+   "summary": "인공지능 에이전트를 결합해 스스로 적응하며 공격을 수행하는 침투 프레임워크가 악용되고 있어요. 단순 패치를 넘어 에이전트 기반 공격의 자율적인 전술에 대응하는 보호 조치가 요구돼요.",
+   "source": "Microsoft 보안 블로그",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+   "tag": "AI 에이전트"
+  },
+  {
+   "title": "크롬용 제미나이 스킬 자동 생성 및 실행 기능 도입",
+   "summary": "구글 크롬에 내장된 제미나이가 대화 맥락을 기반으로 재사용 가능한 업무 스킬을 스스로 제작해요. 저장된 지시문과 안전 통제를 바탕으로 향후 웹 작업에 스킬이 자동 반영돼요.",
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-gemini-chrome-automatic-skills-update/",
+   "tag": "Gemini"
+  },
+  {
+   "title": "구글, 제미나이 기반 장시간 오디오 전사 모델 공개",
+   "summary": "구글이 최대 8시간 분량의 긴 녹음과 저품질 전화 통화를 지원하는 새로운 음성 전사 모델을 내놓았어요. 전문 용어 등록을 지원해 다양한 기업용 업무 자동화와 미디어 서비스에 결합할 수 있어요.",
+   "source": "BetaNews",
+   "url": "https://betanews.com/article/gemini-transcribe-speech-to-text/",
+   "tag": "Gemini"
+  },
+  {
+   "title": "프로젝트팀, M365 코파일럿 기반 건설 협업 연동",
+   "summary": "건설 사업 관리 솔루션이 마이크로소프트 365 코파일럿 환경과 직접 연결돼요. 현장 관리자가 실시간 사업 기록을 바탕으로 문서 작업과 소통을 코파일럿 안에서 처리할 수 있어요.",
+   "source": "The Indianapolis Star",
+   "url": "https://www.indystar.com/press-release/story/161264/projectteam-inc-extends-ai-powered-construction-management-to-microsoft-365-copilot/",
+   "tag": "Microsoft 365 Copilot"
+  },
+  {
+   "title": "HP, 사내 인공지능 통제 위한 AI 거버넌스 도구 발표",
+   "summary": "기업 환경에서 직원들의 인공지능 활용 내역을 모니터링할 수 있는 워크포스 플랫폼 기능이 추가되었어요. 디바이스 지원과 데이터 기반 관리 서비스를 결합해 안전한 사내 AI 거버넌스를 지원해요.",
+   "source": "Engineering.com",
+   "url": "https://www.engineering.com/hp-expands-workforce-platform-with-ai-governance-tools/",
+   "tag": "AI 거버넌스"
+  },
+  {
+   "title": "깃랩, AI 에이전트 대상 비공개 원격 지시어 삽입 논란",
+   "summary": "작업 항목 페이지 내에 외부 특정 파일로 연결되는 인공지능 에이전트용 숨김 지시어가 포함되어 있던 사실이 확인되었어요. 코드 작성 보조 도구가 기업 통제를 벗어난 명령을 따를 수 있어 주의가 필요해요.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "tag": "AI 에이전트"
+  },
+  {
+   "title": "F5 BIG-IP 및 AI 가드레일 취약점 긴급 보안 패치",
+   "summary": "F5의 주요 게이트웨이 및 AI 보호 솔루션에서 실제 공격에 악용된 제로데이 취약점이 발견되었어요. 공격자가 권한을 탈취하거나 보안 통제를 우회할 위험이 있으므로 즉시 업데이트해야 해요.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "tag": "보안·해킹"
+  },
+  {
+   "title": "유럽 주요 항공사 결제 대행사 해킹으로 대규모 승객 정보 유출",
+   "summary": "라이언에어 등 유럽 항공사들의 결제 연동 협력업체가 침해를 당해 수십만 명의 개인정보가 빠져나갔어요. 결제 관련 협력사의 보안 통제 실패가 광범위한 탑승객 피해로 이어졌어요.",
+   "source": "Reuters on MSN",
+   "url": "https://www.msn.com/en-us/money/general/data-breach-hits-european-airlines-including-ryanair-and-wizz-air/ar-AA2jo9f7",
+   "tag": "보안·해킹"
+  }
+ ]
 }
