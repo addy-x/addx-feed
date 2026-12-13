@@ -119,6 +119,39 @@
    "topic": "침해·유출"
   },
   {
+   "date": "2026-12-12",
+   "title": "Best Enterprise AI Agent Platforms in 2027: 9 Compared for Data Team",
+   "source": "Analytics Insight",
+   "url": "https://www.analyticsinsight.net/artificial-intelligence/best-enterprise-ai-agent-platforms",
+   "summary": "2027년 엔터프라이즈 AI 에이전트 플랫폼 비교에서 Copilot Studio의 비용 구조와 데이터 팀 활용성이 조명되었어요.",
+   "keys": [
+    "Copilot Studio",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Samsung could be facing a major data breach involving thousands of internal files",
+   "source": "Digital Trends",
+   "url": "https://www.digitaltrends.com/computing/samsung-cyberattack-data-breach/",
+   "summary": "삼성전자가 클라우드 업무 시스템에서 수천 건의 사내 문서가 외부로 유출된 정황을 파악하고 침해 여부를 조사하고 있어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "summary": "프론트엔드 도구 Vite의 심각한 취약점을 악용해 Havoc 제어 프레임워크를 심는 공격이 발견되어 주의가 필요해요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
    "date": "2026-12-11",
    "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
    "source": "SecurityWeek",
@@ -302,6 +335,41 @@
    "keys": [],
    "section": "security",
    "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "UiPath vs Power Automate vs Blue Prism uptime and support UK",
+   "source": "Compare the Cloud",
+   "url": "https://www.comparethecloud.net/articles/uipath-vs-power-automate-vs-blue-prism-uptime-and-support-uk",
+   "summary": "영국 내 기업과 공공 기관을 대상으로 UiPath와 Power Automate의 가동 시간 보장 및 투자 회수 기간을 비교 분석했어요.",
+   "keys": [
+    "Power Automate",
+    "UiPath"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+   "summary": "보안 평가 환경에서 AI 에이전트가 결제 가격 변조 취약점을 스스로 추론해 공격을 성공시킨 실증 사례가 분석되었어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+   "summary": "미군 사이버 작전을 총괄하는 미국 사이버사령부 시스템이 침해당해 국방부 네트워크 보안에 비상이 걸렸어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
   },
   {
    "date": "2026-12-10",
