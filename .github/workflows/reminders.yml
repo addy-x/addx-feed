@@ -1,8 +1,6 @@
 name: 알림 리마인더
 on:
-  schedule:
-    - cron: "30 12 * * *"  # 매일 21:30 KST 하루 정리
-    - cron: "0 1 1 * *"    # 매달 1일 10:00 KST 플러그인 정리
+  # 예약 실행은 Apps Script(apps-script/Code.gs)가 시각에 맞춰 workflow_dispatch로 불러요
   workflow_dispatch:
     inputs:
       which:

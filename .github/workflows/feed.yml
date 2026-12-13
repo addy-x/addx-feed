@@ -1,8 +1,6 @@
 name: Gemini 뉴스·용어 갱신
 on:
-  schedule:
-    - cron: "50 21 * * *"      # 06:50 KST, 오늘의 뉴스 포함
-    - cron: "50 2,8,11 * * *"  # 11:50, 17:50, 20:50 KST
+  # 예약 실행은 Apps Script(apps-script/Code.gs)가 시각에 맞춰 workflow_dispatch로 불러요
   workflow_dispatch:
     inputs:
       digest:

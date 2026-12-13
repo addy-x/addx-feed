@@ -1,6 +1,6 @@
 # addx-feed
 
-IT 용어와 IT 뉴스 데이터입니다. 하루 네 번(06:50, 11:50, 17:50, 20:50 KST) GitHub Actions가 Gemini로 갱신합니다.
+IT 용어와 IT 뉴스 데이터입니다. 하루 네 번(06:50, 11:50, 17:50, 20:50 KST) GitHub Actions가 Gemini로 갱신합니다. 정해진 시각의 실행은 GitHub 예약 실행 대신 구글 Apps Script(`apps-script/Code.gs`)가 5분마다 확인해 workflow_dispatch로 부릅니다.
 
 - `terms.json`: `{updated, items: [{name, area, meaning, why, added, sources: [{title, url}]}]}`
 - `news.json`: `{updated, items: [{date, title, source, url, summary, keys, section: "main" | "security", topic}]}`, 최근 7일
@@ -22,3 +22,12 @@ IT 용어와 IT 뉴스 데이터입니다. 하루 네 번(06:50, 11:50, 17:50, 2
 ## 지킬 것
 - 공개된 기사와 문서에서 나온 내용만 씁니다. 요약은 직접 쓰고, 주소는 `https://`만 씁니다.
 - 개인 이야기(경력, 쓰는 도구, 일하는 곳), 고객사, 업무 내부 정보는 적지 않습니다. `why`는 누구에게나 맞는 말로 씁니다.
+
+## 예약 실행(Apps Script)
+
+GitHub Actions의 예약 실행은 늦어지거나 빠질 때가 있어서 워크플로에서 cron을 뺐습니다. 대신 `apps-script/Code.gs`가 5분마다 돌며 시각이 된 작업(날씨 06:15·20:45, 오늘의 뉴스 06:50, 뉴스 갱신 11:50·17:50·20:50, 하루 정리 21:30, 매달 1일 10:00 플러그인 정리)을 한 번씩 실행합니다. 시각에서 60분이 넘게 지났으면 보내지 않습니다.
+
+1. GitHub에서 fine-grained 토큰을 만듭니다. 저장소는 `addx-feed` 하나만, 권한은 Actions 읽기·쓰기만 줍니다.
+2. script.google.com에서 새 프로젝트를 만들고 `Code.gs` 내용을 붙여 넣습니다.
+3. 프로젝트 설정의 스크립트 속성에 `GITHUB_TOKEN`으로 토큰을 넣습니다.
+4. `checkToken`을 실행해 응답 200을 확인하고, `setup`을 한 번 실행합니다.

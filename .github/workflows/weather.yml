@@ -1,8 +1,6 @@
 name: 날씨 알림
 on:
-  schedule:
-    - cron: "15 21 * * *"  # 06:15 KST 오늘 날씨, 예약이 늦어져도 6시 반 전후에 오게
-    - cron: "45 11 * * *"  # 20:45 KST 내일 날씨
+  # 예약 실행은 Apps Script(apps-script/Code.gs)가 시각에 맞춰 workflow_dispatch로 불러요
   workflow_dispatch:
     inputs:
       tomorrow:
