@@ -13,17 +13,29 @@ permissions:
 jobs:
   send:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - name: 하루 정리 초안 만들기
+        if: inputs.which != 'monthly'
+        env:
+          READ_TOKEN: ${{ secrets.ADDX_READ_TOKEN || github.token }}
+          READ_TOKEN_IS_PAT: ${{ secrets.ADDX_READ_TOKEN != '' && '1' || '0' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python3 -I scripts/daywrap.py
       - name: 디스코드로 보내기
         env:
           WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
-          WHICH: ${{ github.event.schedule == '0 1 1 * *' && 'monthly' || inputs.which || 'daily' }}
+          WHICH: ${{ inputs.which || 'daily' }}
         run: |
           if [ "$WHICH" = "monthly" ]; then
-            msg='🧹 이번 달 플러그인 정리할 때예요. Claude에게 "플러그인 정리해 줘"라고 하면 돼요.'
+            python3 -I scripts/discord.py fail '🧹 이번 달 플러그인 정리할 때예요. Claude에게 "플러그인 정리해 줘"라고 하면 돼요.'
           else
-            msg='🌙 오늘 하루 정리할까요? Claude에게 "하루 정리해 줘"라고 하면 정리해요.'
+            python3 -I scripts/discord.py fail "$(cat /tmp/addx/daywrap.txt)"
           fi
-          python3 -I scripts/discord.py fail "$msg"
+      - name: 실패하면 알리기
+        if: failure()
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: python3 -I scripts/discord.py fail '🌙 오늘 하루 정리할까요? 초안을 만들지 못해서 묻기만 해요. Claude에게 "하루 정리해 줘"라고 하면 돼요.'

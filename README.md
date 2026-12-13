@@ -31,3 +31,9 @@ GitHub Actions의 예약 실행은 늦어지거나 빠질 때가 있어서 워�
 2. script.google.com에서 새 프로젝트를 만들고 `Code.gs` 내용을 붙여 넣습니다.
 3. 프로젝트 설정의 스크립트 속성에 `GITHUB_TOKEN`으로 토큰을 넣습니다.
 4. `checkToken`을 실행해 응답 200을 확인하고, `setup`을 한 번 실행합니다.
+
+## 하루 정리 초안(21:30)
+
+`.github/workflows/reminders.yml`의 하루 정리는 `scripts/daywrap.py`가 오늘(한국 시간) addy-x 저장소들의 커밋 메시지 첫 줄을 모아 Gemini에게 짧은 초안을 쓰게 하고 디스코드로 보냅니다. 파일 내용이나 바뀐 코드는 읽지 않고, 자동 갱신 커밋은 빼며, 비밀값처럼 보이는 글자는 가립니다. 이 저장소는 공개라 실행 기록에는 개수만 남깁니다.
+
+비공개 저장소까지 보려면 fine-grained 토큰(저장소 전체, Contents 읽기 전용)을 `ADDX_READ_TOKEN` 시크릿으로 넣습니다. 없으면 공개 저장소만 봅니다.
