@@ -1,6 +1,6 @@
 # addx-feed
 
-IT 용어와 IT 뉴스 데이터입니다. 하루 네 번(06:50, 11:50, 17:50, 20:50 KST) GitHub Actions가 Gemini로 갱신합니다. 정해진 시각의 실행은 GitHub 예약 실행 대신 구글 Apps Script(`apps-script/Code.gs`)가 5분마다 확인해 workflow_dispatch로 부릅니다.
+IT 용어와 IT 뉴스 데이터입니다. 하루 네 번(06:50, 11:50, 17:50, 20:50 KST) GitHub Actions가 Gemini로 갱신합니다. 정해진 시각의 실행은 GitHub 예약 실행 대신 구글 Apps Script(`apps-script/Code.gs`)가 그 시각에 깨어나 workflow_dispatch로 부릅니다.
 
 - `terms.json`: `{updated, items: [{name, area, meaning, why, added, sources: [{title, url}]}]}`
 - `news.json`: `{updated, items: [{date, title, source, url, summary, keys, section: "main" | "security", topic}]}`, 최근 7일
@@ -25,7 +25,7 @@ IT 용어와 IT 뉴스 데이터입니다. 하루 네 번(06:50, 11:50, 17:50, 2
 
 ## 예약 실행(Apps Script)
 
-GitHub Actions의 예약 실행은 늦어지거나 빠질 때가 있어서 워크플로에서 cron을 뺐습니다. 대신 `apps-script/Code.gs`가 5분마다 돌며 시각이 된 작업(날씨 06:15·20:45, 오늘의 뉴스 06:50, 뉴스 갱신 11:50·17:50·20:50, 하루 정리 21:30, 매달 1일 10:00 플러그인 정리)을 한 번씩 실행합니다. 시각에서 60분이 넘게 지났으면 보내지 않습니다.
+GitHub Actions의 예약 실행은 늦어지거나 빠질 때가 있어서 워크플로에서 cron을 뺐습니다. 대신 `apps-script/Code.gs`가 작업 시각에만 1회용 트리거로 깨어나 그 시각의 작업(날씨 06:15·20:45, 오늘의 뉴스 06:50, 뉴스 갱신 11:50·17:50·20:50, 하루 정리 21:30, 매달 1일 10:00 플러그인 정리)을 한 번씩 실행하고, 다음 작업 시각에 트리거를 다시 겁니다. 실패하면 5분 뒤에 다시 시도하고, 시각에서 60분이 넘게 지났으면 보내지 않습니다. 매일 새벽 5시쯤 도는 안전장치 트리거가 끊긴 트리거를 다시 겁니다.
 
 1. GitHub에서 fine-grained 토큰을 만듭니다. 저장소는 `addx-feed` 하나만, 권한은 Actions 읽기·쓰기만 줍니다.
 2. script.google.com에서 새 프로젝트를 만들고 `Code.gs` 내용을 붙여 넣습니다.
