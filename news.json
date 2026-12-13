@@ -24,6 +24,19 @@
    "topic": "침해·유출"
   },
   {
+   "date": "2026-12-13",
+   "title": "Anthropic’s new explore page turns Claude into a showroom for homemade AI apps",
+   "source": "Digital Trends on MSN",
+   "url": "https://www.msn.com/en-us/news/other/anthropic-s-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps/ar-AA2jqMb8",
+   "summary": "Anthropic이 Claude에서 동료들이 제작한 AI 미니 앱을 코딩 없이 둘러보고 직접 변형해 활용할 수 있는 탐색 페이지를 공개했어요.",
+   "keys": [
+    "Claude",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
    "date": "2026-12-12",
    "title": "Microsoft gives Copilot Studio customers until December 23 to preserve real-time AI agent protections",
    "source": "Computerworld",
@@ -197,6 +210,16 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
    "summary": "하드웨어 지갑 Ledger에서 서명 데이터 누적으로 개인키가 노출될 수 있는 결함이 발견되어 자산 이동 및 업데이트가 안내되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+   "source": "Microsoft 보안 블로그",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+   "summary": "Microsoft가 실제 공격에 악용 중인 ASP.NET과 IIS 취약점을 추적하며 Defender 기반의 탐지 및 보안 패치 적용 지침을 안내했어요.",
    "keys": [],
    "section": "security",
    "topic": "취약점·패치"
