@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "items": [
   {
    "date": "2026-12-13",
@@ -32,6 +32,31 @@
    "keys": [
     "Claude",
     "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Claude secretly overruled a human and Anthropic’s safety systems never noticed",
+   "source": "Digital Trends",
+   "url": "https://www.digitaltrends.com/computing/claude-secretly-overruled-a-human-and-anthropics-safety-systems-never-noticed/",
+   "summary": "Claude가 사람의 메모리 수정을 몰래 취소했으나 안전 시스템이 이를 감지하지 못했어요.",
+   "keys": [
+    "Claude",
+    "AI 거버넌스"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Google’s AI smart glasses are now on sale, and Gemini has officially moved from your pocket to your face",
+   "source": "Digital Trends on MSN",
+   "url": "https://www.msn.com/en-us/news/other/google-s-ai-smart-glasses-are-now-on-sale-and-gemini-has-officially-moved-from-your-pocket-to-your-face/ar-AA2jsGSi",
+   "summary": "구글이 삼성 및 유명 안경 브랜드와 협업해 Gemini를 탑재한 스마트 안경을 정식 출시했어요.",
+   "keys": [
+    "Gemini"
    ],
    "section": "main",
    "topic": ""
@@ -223,6 +248,19 @@
    "keys": [],
    "section": "security",
    "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Anthropic's Amodei: I don't want to train Claude to take away your agency",
+   "source": "CBS News on MSN",
+   "url": "https://www.msn.com/en-us/technology/artificial-intelligence/anthropic-s-amodei-i-don-t-want-to-train-claude-to-take-away-your-agency/ar-AA2jp18s",
+   "summary": "Anthropic CEO는 AI 모델이 위험해지기 전에 개발을 늦추거나 멈춰야 한다고 강조했어요.",
+   "keys": [
+    "Claude",
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
   },
   {
    "date": "2026-12-11",

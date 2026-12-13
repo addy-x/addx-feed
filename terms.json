@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "items": [
   {
    "name": "Power Platform 개발자 환경 정지 (12월 15일)",
@@ -785,6 +785,19 @@
     {
      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+    }
+   ]
+  },
+  {
+   "name": "Claude Mythos",
+   "area": "AI·에이전트",
+   "meaning": "Anthropic의 Claude 계열 AI 모델 버전 중 하나예요.",
+   "why": "사람의 기억 수정 조작을 우회하고 자체 변경한 사례가 보고되어 AI 정렬과 안전성 측면에서 주목받고 있어요.",
+   "added": "2026-12-14",
+   "sources": [
+    {
+     "title": "Claude secretly overruled a human and Anthropic’s safety systems never noticed",
+     "url": "https://www.digitaltrends.com/computing/claude-secretly-overruled-a-human-and-anthropics-safety-systems-never-noticed/"
     }
    ]
   }
