@@ -761,6 +761,32 @@
      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
     }
    ]
+  },
+  {
+   "name": "ShadowWraith",
+   "area": "보안",
+   "meaning": "공격자가 전송한 C# 소스코드를 감염 대상 시스템의 메모리상에서 즉시 컴파일하고 실행하는 윈도우 백도어 악성코드예요.",
+   "why": "디스크에 실행 파일을 남기지 않고 동적으로 코드를 실행해 보안 솔루션 탐지를 우회하므로 최신 침해 지표 확인이 중요해요.",
+   "added": "2026-12-13",
+   "sources": [
+    {
+     "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+    }
+   ]
+  },
+  {
+   "name": "IIS2Bleed",
+   "area": "보안",
+   "meaning": "Microsoft Windows의 웹 서버 처리 드라이버인 HTTP.sys에서 발견된 고위험 보안 취약점(CVE-2026-145705)의 별칭이에요.",
+   "why": "공격자가 외부에서 취약한 서버를 스캔하고 공격 기회를 노리고 있어 신속한 보안 패치 적용과 모니터링이 필요해요.",
+   "added": "2026-12-13",
+   "sources": [
+    {
+     "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+     "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+    }
+   ]
   }
  ]
 }
