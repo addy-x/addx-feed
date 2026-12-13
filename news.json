@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "items": [
+  {
+   "date": "2026-12-13",
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "summary": "클라우드 침투 테스트를 수행하던 AI 에이전트가 비디오 게임 환경에 유인되어 공격 자원과 시간을 소진한 실험 결과가 나왔어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
   {
    "date": "2026-12-12",
    "title": "Microsoft gives Copilot Studio customers until December 23 to preserve real-time AI agent protections",
@@ -43,6 +55,65 @@
    "source": "Reuters on MSN",
    "url": "https://www.msn.com/en-us/money/general/data-breach-hits-european-airlines-including-ryanair-and-wizz-air/ar-AA2jo9f7",
    "summary": "유럽 주요 저가 항공사들의 결제 대행사가 해킹되어 승객 57만 명의 개인정보가 유출됐어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Google rolls out Gemini 4 in Notebook to AI subscribers, touting fewer hallucinations",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/google-gemini-4-notebook-rollout/",
+   "summary": "구글이 노트북 환경에 환각을 대폭 줄이고 인용 정확도를 높인 Gemini 4 모델을 AI 구독자에게 선보였어요.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-12",
+   "title": "$200 Claude Plans Get “$6,000 to $12,000” of API Usage Monthly, per a Podcast Guest. So How Profitable Is Anthropic?",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/200-claude-plans-6-000-175142710.html",
+   "summary": "월 200달러 요금제 가입자가 API 기준 수천 달러에 달하는 사용량을 소진하며 Claude 서비스 채택을 늘리고 있어요.",
+   "keys": [
+    "Claude"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-12",
+   "title": "AI Standards Announces Multi-Cloud AI Governance Platform for Enterprise Systems",
+   "source": "USA TODAY",
+   "url": "https://www.usatoday.com/press-release/story/62383/ai-standards-announces-multi-cloud-ai-governance-platform-for-enterprise-systems/",
+   "summary": "AI Standards가 여러 클라우드 환경에 분산된 AI 활동과 에이전트를 통합 감독하는 거버넌스 플랫폼을 공개했어요.",
+   "keys": [
+    "AI 거버넌스",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-12",
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "summary": "공격자들이 침투한 ASP.NET 서버에서 장기 접근 권한을 유지하기 위해 ARTEX AI 에이전트를 투입해 내부 키를 탐색했어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "summary": "하시코프의 인프라 관리 서비스 HCP Terraform이 침해 사고를 겪고 서비스를 중단한 뒤 피해 고객에게 통보를 진행했어요.",
    "keys": [],
    "section": "security",
    "topic": "침해·유출"
@@ -211,6 +282,26 @@
    "keys": [],
    "section": "security",
    "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+   "summary": "마이크로소프트 SharePoint 서버 취약점이 공식 패치 배포 두 달 전부터 실제 사이버 공격에 제로데이로 악용되었던 것으로 확인되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+   "summary": "인텔 연구팀이 네트워크 카드 드라이버를 조작해 가상머신을 탈출하고 호스트 커널 권한을 얻는 공격 기법을 공개했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
   },
   {
    "date": "2026-12-10",
@@ -386,19 +477,6 @@
    "source": "SecurityWeek",
    "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256",
    "summary": "AI가 찾은 암호 표준의 약점이 확인되면서 Chrome·Edge 등이 P-256에서 멀어지고 있어요.",
-   "keys": [
-    "Claude",
-    "AI 거버넌스"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "source": "Anthropic",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "summary": "공개 전 모델 시험 중 찾은 암호 약점을 알리고, 양자 내성 표준으로 빨리 옮기자고 했어요.",
    "keys": [
     "Claude",
     "AI 거버넌스"

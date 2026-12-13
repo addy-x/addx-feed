@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "items": [
   {
    "name": "Power Platform 개발자 환경 정지 (12월 15일)",
@@ -720,6 +720,19 @@
     {
      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+    }
+   ]
+  },
+  {
+   "name": "Etherscape",
+   "area": "보안",
+   "meaning": "가상머신(VM) 환경에서 네트워크 인터페이스 카드(NIC) 드라이버를 조작해 격리 경계를 뚫고 호스트 시스템의 커널 권한을 획득하는 탈출 공격 기법이에요.",
+   "why": "멀티 테넌트 클라우드 인프라의 기본인 가상화 격리 체계를 무력화할 수 있어 하드웨어 드라이버 수준의 방어 대책 점검에 중요해요.",
+   "added": "2026-12-13",
+   "sources": [
+    {
+     "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+     "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/"
     }
    ]
   }
