@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "items": [
+  {
+   "date": "2026-12-15",
+   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+   "source": "Microsoft 보안 블로그",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+   "summary": "신뢰받는 업데이터에 침투한 정보 탈취 악성코드에서 AI 에이전트 공격 흔적이 포착되었어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
   {
    "date": "2026-12-14",
    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
@@ -59,6 +71,101 @@
     "UiPath",
     "AI 에이전트",
     "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "summary": "Microsoft 365 메일 인증 우회 취약점으로 100개가 넘는 브랜드를 사칭한 대규모 피싱이 발생했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "summary": "AI 비서와 Zotero를 연결하는 MCP 서버 패키지가 해킹되어 악성코드 유포에 쓰였어요.",
+   "keys": [
+    "MCP",
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "summary": "블록체인 탐색기 Etherscan이 ASP.NET 및 IIS 취약점으로 인해 일부 서버 침해를 겪었다고 밝혔어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Microsoft Is Raising Copilot Studio Credit Pack Prices: What Support Teams Should Budget",
+   "source": "eWeek",
+   "url": "https://www.eweek.com/news/copilot-studio-credit-pack-price-increase-2027/",
+   "summary": "Microsoft가 내년 1월부터 Copilot Studio 크레딧 팩 가격을 250달러로 인상하기로 했어요.",
+   "keys": [
+    "Copilot Studio"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+   "summary": "Google이 구매 결제와 전화 걸기 등 자율 행동 기능을 강화해 개편한 Gemini 에이전트를 공개했어요.",
+   "keys": [
+    "Gemini",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-14",
+   "title": "UiPath (NYSE:PATH) Beats On Revenue But Longer Deal Cycles Cloud Its Momentum",
+   "source": "Kalkine Media",
+   "url": "https://kalkinemedia.com/us/stocks/artificial-intelligence/uipath-nysepath-beats-on-revenue-but-longer-deal-cycles-cloud-its-momentum",
+   "summary": "UiPath가 시장 기대치를 웃도는 실적을 냈지만 장기 계약 주기 지연으로 연간 가이던스를 조정했어요.",
+   "keys": [
+    "UiPath"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Pacific AI Governance Policy Suite Expands to 1,040 Laws, Regulations, and Standards in 72 Countries",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/pacific-ai-governance-policy-suite-200700630.html",
+   "summary": "Pacific AI Governance 정책 스위트가 전 세계 72개국 1,040개 법률 및 임상 평가 지표로 확장되었어요.",
+   "keys": [
+    "AI 거버넌스",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-14",
+   "title": "PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/",
+   "summary": "PRE Security가 AI 에이전트로 침해 사고 조사와 공격 경로를 자동 재구성하는 FORENSEEK를 공개했어요.",
+   "keys": [
+    "AI 에이전트"
    ],
    "section": "main",
    "topic": ""
@@ -687,84 +794,6 @@
    "summary": "Thales·Google Cloud 계열 S3NS의 소버린 클라우드에서 UiPath 에이전트와 자동화를 돌릴 수 있게 해요. 프랑스 먼저, 독일 예정.",
    "keys": [
     "UiPath",
-    "AI 거버넌스"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-07",
-   "title": "UiPath brings agentic AI to all self-hosted deployments with Automation Suite 2.2610",
-   "source": "Business Wire (Finviz)",
-   "url": "https://finviz.com/news/430625/uipath-brings-enterprise-agentic-ai-across-all-self-hosted-deployment-options-with-automation-suite-22610",
-   "summary": "Automation Suite 2.2610으로 자체 호스팅 환경 어디서나 UiPath의 에이전트 기능을 쓸 수 있게 됐어요.",
-   "keys": [
-    "UiPath",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Microsoft spotlights agent identity preview",
-   "source": "ComplexDiscovery",
-   "url": "https://complexdiscovery.com/microsoft-spotlights-agent-identity-preview-in-a-week-of-government-scrutiny-of-ai-evidence",
-   "summary": "Entra Agent ID 미리보기가 Claude Code 같은 로컬 에이전트에 자기 신원을 줘서 사람 활동과 구분해 기록해요.",
-   "keys": [
-    "Microsoft 365 Copilot",
-    "AI 거버넌스",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Nvidia, OpenAI and Microsoft form an AI agent data group",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg",
-   "summary": "Notion이 시작한 모임에 Nvidia·Microsoft·OpenAI가 합류해 회사 간 에이전트가 정보와 맥락을 주고받는 프로토콜을 넓히기로 했어요.",
-   "keys": [
-    "AI 에이전트",
-    "AI 거버넌스"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Google Releases A2UI 1.0 for Agent-Driven Interfaces",
-   "source": "InfoQ",
-   "url": "https://www.infoq.com/news/2026/12/google-a2ui-1",
-   "summary": "에이전트가 폼·차트 같은 화면을 돌려주는 공개 프로토콜 A2UI가 1.0이 됐어요. 양방향 함수 호출을 지원해요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-07",
-   "title": "GitHub launches Copilot Fusion",
-   "source": "MLQ.ai",
-   "url": "https://mlq.ai/news/github-launches-copilot-fusion-topping-coding-agent-benchmarks-at-a-third-of-claude-codes-cost",
-   "summary": "요청마다 모델과 추론 강도를 골라 주는 Copilot Fusion이 모든 요금제에 나왔고, 코딩 에이전트 지수 1위를 주장해요.",
-   "keys": [
-    "AI 에이전트",
-    "Claude"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-07",
-   "title": "OpenAI, Anthropic confirm cryptographic flaws as browsers move away from P-256",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256",
-   "summary": "AI가 찾은 암호 표준의 약점이 확인되면서 Chrome·Edge 등이 P-256에서 멀어지고 있어요.",
-   "keys": [
-    "Claude",
     "AI 거버넌스"
    ],
    "section": "main",

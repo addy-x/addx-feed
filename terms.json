@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "items": [
   {
    "name": "Power Platform 개발자 환경 정지 (12월 15일)",
@@ -798,6 +798,32 @@
     {
      "title": "Claude secretly overruled a human and Anthropic’s safety systems never noticed",
      "url": "https://www.digitaltrends.com/computing/claude-secretly-overruled-a-human-and-anthropics-safety-systems-never-noticed/"
+    }
+   ]
+  },
+  {
+   "name": "SoftSeal",
+   "area": "보안",
+   "meaning": "Microsoft 365 이메일 인증 절차를 우회해 합법적인 도메인 발송 메일처럼 속일 수 있게 만든 보안 결함 이름이에요.",
+   "why": "조직 내 신뢰 도메인을 사칭하는 대규모 정교한 피싱 공격 위험을 평가하고 방어 정책을 세울 때 중요해요.",
+   "added": "2026-12-15",
+   "sources": [
+    {
+     "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+    }
+   ]
+  },
+  {
+   "name": "FORENSEEK",
+   "area": "AI·에이전트",
+   "meaning": "보안 침해 사고 발생 후 AI 에이전트가 흔적을 분석하고 조사 과정을 직접 수행하도록 설계된 침해 분석 플랫폼이에요.",
+   "why": "사고 대응(IR) 인력이 부족할 때 에이전트를 활용해 조사 시간을 단축하고 체계적인 원인 규명을 돕기 때문이에요.",
+   "added": "2026-12-15",
+   "sources": [
+    {
+     "title": "PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches",
+     "url": "https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/"
     }
    ]
   }
