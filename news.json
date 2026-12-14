@@ -62,6 +62,16 @@
    "topic": ""
   },
   {
+   "date": "2026-12-13",
+   "title": "Pulmuone reports data breach affecting 570,000 customers",
+   "source": "UPI",
+   "url": "https://www.upi.com/Top_News/World-News/2026/12/13/Pulmuone-data-breach-cybersecurity/8081797197711/",
+   "summary": "풀무원에서 고객 57만 명의 연락처와 배송지 주소, 공동현관 비밀번호가 노출되는 개인정보 유출 사고가 발생했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
    "date": "2026-12-12",
    "title": "Microsoft gives Copilot Studio customers until December 23 to preserve real-time AI agent protections",
    "source": "Computerworld",
@@ -261,6 +271,18 @@
    ],
    "section": "main",
    "topic": ""
+  },
+  {
+   "date": "2026-12-12",
+   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+   "summary": "GitHub의 연간 버그 바운티 지급액이 AI 보조 도구를 활용한 취약점 발굴 증가에 힘입어 100만 달러에 근접했어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "취약점·패치"
   },
   {
    "date": "2026-12-11",
