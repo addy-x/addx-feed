@@ -2,6 +2,68 @@
  "updated": "2026-12-14",
  "items": [
   {
+   "date": "2026-12-14",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "summary": "해커들이 Vite 취약점을 악용해 Claude와 Gemini CLI 등 AI 코딩 도구의 토큰과 자격 증명을 훔치는 백도어를 유포하고 있어요.",
+   "keys": [
+    "Claude",
+    "Gemini",
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "summary": "Mitel이 실제 공격에 악용되고 있는 MiCollab 취약점에 대비해 정식 패치 배포 전 시스템 노출을 줄이는 강화 스크립트를 제공했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Set Up Google Gemini to Run Daily Prompts Without Your Help",
+   "source": "Geeky Gadgets",
+   "url": "https://www.geeky-gadgets.com/google-gemini-recurring-tasks-guide/",
+   "summary": "Google Gemini에 정기 프롬프트 예약 실행 기능이 더해져 지메일 뉴스레터 데이터를 구글 시트로 자동 추출할 수 있어요.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Gemini Will Soon Connect To Apple Health, Google Adds 7 New Connected Apps: What You Can Do",
+   "source": "Gizbot",
+   "url": "https://www.gizbot.com/artificial-intelligence/gemini-connected-apps-apple-health-support-coming-soon-130331.html",
+   "summary": "Google Gemini가 신규 연결 앱 7개를 추가해 연동 서비스를 70개 이상으로 늘렸고 Apple Health 지원도 준비 중이에요.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-14",
+   "title": "AI agents, bigger ambitions: How UiPath plans to transform the future of business in the Middle East",
+   "source": "Gulf Business on MSN",
+   "url": "https://www.msn.com/en-ae/money/news/ai-agents-bigger-ambitions-how-uipath-plans-to-transform-the-future-of-business-in-the-middle-east/ar-AA2jugsM",
+   "summary": "UiPath가 에이전트 AI 기반 기업 자동화와 거버넌스 관리 역량을 앞세워 중동 지역 투자를 빠르게 확대하고 있어요.",
+   "keys": [
+    "UiPath",
+    "AI 에이전트",
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
    "date": "2026-12-13",
    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
    "source": "BleepingComputer",
@@ -70,6 +132,19 @@
    "keys": [],
    "section": "security",
    "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "When Anthropic reports your Claude chats to the police",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/When-Anthropic-reports-your-Claude-chats-to-the-police.1478364.0.html",
+   "summary": "Anthropic이 Claude 대화에서 확인된 실제 테러 위협을 미국 연방수사국에 신고해 용의자가 하루 만에 체포되었어요.",
+   "keys": [
+    "Claude",
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
   },
   {
    "date": "2026-12-12",
