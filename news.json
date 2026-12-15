@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "items": [
+  {
+   "date": "2026-12-16",
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "summary": "스페인 결제 대행사 Redsys가 해킹 공격을 받아 결제 카드 50만 건의 정보가 유출되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "summary": "피싱 키트를 통해 2,800개가 넘는 Microsoft 365 계정이 자동 탈취되는 대규모 공격이 발생했어요.",
+   "keys": [
+    "Microsoft 365 Copilot"
+   ],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "summary": "트렌드마이크로가 Microsoft IIS의 NemesIIS 취약점 공격으로 고객 포털 정보가 유출되었다고 밝혔어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
   {
    "date": "2026-12-15",
    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
@@ -32,6 +64,109 @@
    "keys": [],
    "section": "security",
    "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Use Application Insights for Monitoring Power Pages Server Activity (Preview)",
+   "source": "Microsoft Power Platform 블로그",
+   "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/use-application-insights-for-monitoring-power-pages-server-activity-preview/",
+   "summary": "Power Pages 서버 활동 모니터링을 위한 Application Insights 연동 기능이 프리뷰로 공개되었어요.",
+   "keys": [
+    "Power Platform"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Anthropic brings Claude Science beta to paid Claude plans",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/anthropic-claude-science-beta-paid-plans/",
+   "summary": "Anthropic이 유료 플랜 사용자를 대상으로 과학 연구 도구를 통합한 Claude Science 베타를 출시했어요.",
+   "keys": [
+    "Claude"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Anthropic's Claude can now build custom home screen widgets for iPhone, iPad and Android",
+   "source": "The Times of India on MSN",
+   "url": "https://www.msn.com/en-in/news/other/anthropics-claude-can-now-build-custom-home-screen-widgets-for-iphone-ipad-and-android/ar-AA2jBb98",
+   "summary": "Anthropic Claude 앱에서 대화식으로 모바일 맞춤 홈 화면 위젯을 제작할 수 있는 베타 기능이 추가되었어요.",
+   "keys": [
+    "Claude"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Google Adds Free New Features to Gemini Desktop App for Windows and MacOS",
+   "source": "CNET",
+   "url": "https://www.cnet.com/tech/services-and-software/google-free-features-gemini-desktop-app-windows-mac/",
+   "summary": "Google이 Gemini 데스크톱 앱을 업데이트하며 무료 사용자에게도 컴퓨터 제어 기능을 개방했어요.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Google Introduces New Agentic Features for Gemini and Gemini Live",
+   "source": "CNET",
+   "url": "https://www.cnet.com/tech/services-and-software/google-introduces-new-agentic-features-for-gemini-and-gemini-live/",
+   "summary": "Google이 Gemini 및 Gemini Live에 연속 대화 기반의 능동적 작업 처리를 지원하는 에이전트 기능을 선보였어요.",
+   "keys": [
+    "Gemini",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+   "summary": "Microsoft IIS 및 ASP.NET의 NemesIIS 취약점을 자동 악용해 확산하는 악성코드가 발견되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "summary": "AI 에이전트로 추정되는 공격자가 Citrix NetScaler 보안 취약점을 악용해 6시간 만에 설정을 탈취했어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "MetLife confirms data breach after November cyberattack",
+   "source": "TechCrunch on MSN",
+   "url": "https://www.msn.com/en-us/news/other/metlife-confirms-data-breach-after-november-cyberattack/ar-AA2jBNbg",
+   "summary": "미국 보험 대기업 메트라이프가 사이버 공격으로 단체 복지 포털 내 정보 유출을 확인했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?googsrc=ai-uk",
+   "summary": "영국 대형 슈퍼마켓 세인즈버리의 음식 주문 웹사이트가 해킹되어 고객 정보가 유출되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
   },
   {
    "date": "2026-12-14",
@@ -838,19 +973,6 @@
    "keys": [
     "Gemini",
     "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-08",
-   "title": "UiPath and S3NS collaborate on agentic AI in a trusted cloud",
-   "source": "Business Wire (Finviz)",
-   "url": "https://finviz.com/news/431165/uipath-and-s3ns-collaborate-to-drive-enterprise-business-orchestration-and-agentic-ai-in-a-trusted-cloud",
-   "summary": "Thales·Google Cloud 계열 S3NS의 소버린 클라우드에서 UiPath 에이전트와 자동화를 돌릴 수 있게 해요. 프랑스 먼저, 독일 예정.",
-   "keys": [
-    "UiPath",
-    "AI 거버넌스"
    ],
    "section": "main",
    "topic": ""

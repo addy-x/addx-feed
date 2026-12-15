@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "items": [
   {
    "name": "Power Platform 개발자 환경 정지 (12월 15일)",
@@ -837,6 +837,40 @@
     {
      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
+    }
+   ]
+  },
+  {
+   "name": "Claude Science",
+   "area": "AI·에이전트",
+   "meaning": "Claude 서비스 내에 연구 및 과학 데이터 분석 도구를 직접 통합한 유료 사용자용 기능이에요.",
+   "why": "별도 앱 설치 없이 AI 모델 안에서 직접 복잡한 과학적 계산과 분석을 수행할 수 있게 해 줘요.",
+   "added": "2026-12-16",
+   "sources": [
+    {
+     "title": "Anthropic brings Claude Science beta to paid Claude plans",
+     "url": "https://cryptobriefing.com/anthropic-claude-science-beta-paid-plans/"
+    }
+   ]
+  },
+  {
+   "name": "NemesIIS (CVE-2026-142748)",
+   "area": "보안",
+   "meaning": "Microsoft IIS 및 ASP.NET 환경에서 원격 코드 실행을 허용하는 치명적인 보안 취약점이에요.",
+   "why": "스스로 전파되는 악성코드나 데이터 탈취 공격에 악용되고 있어 즉각적인 패치가 필요해요.",
+   "added": "2026-12-16",
+   "sources": [
+    {
+     "title": "Trend Micro discloses data breach after NemesIIS attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+    },
+    {
+     "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+    },
+    {
+     "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+     "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
     }
    ]
   }
