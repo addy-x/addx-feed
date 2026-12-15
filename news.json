@@ -14,6 +14,26 @@
    "topic": "AI·에이전트 보안"
   },
   {
+   "date": "2026-12-15",
+   "title": "Official Windows Mailbird installer compromised to push malware",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+   "summary": "윈도우용 이메일 클라이언트 Mailbird의 공식 설치 및 업데이트 파일이 변조되어 악성코드가 유포되는 공급망 공격이 발생했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+   "summary": "데이터 과학 및 머신러닝 생태계에서 널리 쓰이는 파이썬 fastcore 라이브러리의 치명적 취약점이 5개월간 미패치 상태로 방치되어 있어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
    "date": "2026-12-14",
    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
    "source": "The Hacker News",
@@ -169,6 +189,42 @@
    ],
    "section": "main",
    "topic": ""
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Anthropic expands Claude’s reach through Samsung, LG partnerships",
+   "source": "The Korea Herald",
+   "url": "https://www.koreaherald.com/article/10969846",
+   "summary": "Anthropic이 삼성, LG, SK IT 서비스 계열사와 협력해 한국 기업 시장 대상의 Claude 모델 유통을 본격 확대해요.",
+   "keys": [
+    "Claude"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Microsoft 365, Copilot, OneDrive, Outlook now facing issues; tech giant says it found what caused the Azure outage",
+   "source": "The Economic Times",
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/microsoft-365-copilot-onedrive-outlook-face-issues-microsoft-identifies-cause-of-latest-disruption/articleshow/136735048.cms",
+   "summary": "Azure 프론트도어 네트워크 오류로 인해 서유럽 지역의 Microsoft 365와 Copilot 등 주요 클라우드 서비스 접속에 장애가 발생했어요.",
+   "keys": [
+    "Microsoft 365 Copilot"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-14",
+   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+   "summary": "공격자들이 AI 침투 도구인 ARTEX와 웹 서버 취약점을 결합해 미국 정부 서버에 웹셸을 심고 침투한 사실이 확인되었어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
   },
   {
    "date": "2026-12-13",
