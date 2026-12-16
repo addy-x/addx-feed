@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "items": [
+  {
+   "date": "2026-12-17",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "source": "Google AI 블로그",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "summary": "구글이 새로운 Gemini Titanium 모델을 선보이며 사이버 보안 방어 역량을 강화해요.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "summary": "숙박 예약 플랫폼 Hostelworld가 IT 시스템 취약점으로 인해 고객 예약 및 연락처 정보를 유출당했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Resy dining reservation service taken offline after security incident",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "summary": "레스토랑 예약 서비스 Resy가 보안 침해 사고 조사로 인해 7시간 넘게 서비스가 중단되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "summary": "시스코가 ASA 및 FTD 방화벽에서 활발히 악용 중인 최고 위험도의 원격 코드 실행 취약점을 경고했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+   "summary": "Windows CHKDSK 검사로 위장해 드라이브 데이터를 삭제하는 Rust 기반 RandReaper 와이퍼가 발견되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "summary": "리눅스 커널의 kTLS 취약점인 'Dirty Wrap'으로 일반 사용자가 루트 권한을 탈취할 수 있는 문제가 공개되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "summary": "줄리아 프로그래밍 언어의 CI 빌드 시스템이 해킹되어 AWS 접근 키와 PyPI 배포 토큰이 유출되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
   {
    "date": "2026-12-16",
    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
@@ -161,6 +233,193 @@
    ],
    "section": "main",
    "topic": ""
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+   "summary": "패치된 FortiWeb 취약점을 악용해 관리자 계정을 만들고 인증 정보를 탈취하는 공격이 늘고 있어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+   "summary": "데이터 보안 기업 Cyera가 10억 달러 투자를 유치하며 AI 에이전트 보안 분야 확장에 나섰어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+   "summary": "CISA가 원격 명령 실행이 가능한 OnlyOffice 제로데이 취약점에 대해 긴급 패치를 권고했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+   "summary": "AI 사칭 및 사기 방지 플랫폼을 제공하는 Doppel이 1억 5천만 달러 규모의 시리즈 D 투자를 유치했어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "summary": "랜섬웨어 조직들이 VMware Tools의 인증 우회 취약점을 실제 공격에 악용하고 있어 주의가 필요해요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "summary": "DEUTZ 엔진 진단 소프트웨어의 업데이트 체계가 AI 기반 공급망 공격에 뚫려 악성코드가 유포되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "summary": "Redis 엔지니어 2명의 GitHub 계정이 탈취되어 패키지 서명 키를 노린 악성 워크플로가 삽입되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+   "summary": "GitLab이 조작된 이미지로 임의 코드를 실행할 수 있는 ExifTool 라이브러리의 치명적 취약점을 패치했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "summary": "Bex 저장소의 CI 스크립트를 변조해 빌드 로그로 운영 비밀키를 유출하는 공급망 공격이 확인되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+   "summary": "서명 소프트웨어 결함으로 인해 103개의 비트코인을 보유한 678개 탭루트 개인키가 노출되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Anthropic says 43,000 Claude agents now lead 26% of its AI R&D",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/anthropic-claude-agents-lead-26-percent-ai-rd/",
+   "summary": "앤트로픽은 4만 3천 개의 Claude 에이전트가 자체 AI 연구개발의 26%를 주도하고 있다고 밝혔어요.",
+   "keys": [
+    "Claude",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Anthropic says Claude agents flagged a potentially novel gene system, now in lab testing",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/anthropic-claude-agents-novel-gene-system/",
+   "summary": "Claude 에이전트 군집이 유전자 가위와 유사한 새로운 유전자 시스템을 탐지해 실험실 검증에 들어갔어요.",
+   "keys": [
+    "Claude",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Anthropic adds voice conversations to Claude Code, lets developers give coding instructions using voice",
+   "source": "Gadgets 360 on MSN",
+   "url": "https://www.msn.com/en-in/news/other/anthropic-adds-voice-conversations-to-claude-code-lets-developers-give-coding-instructions-using-voice/ar-AA2jGzK5",
+   "summary": "Claude Code에 음성 대화 기능이 추가되어 말로 코딩 명령을 전달하고 음성으로 답을 들을 수 있어요.",
+   "keys": [
+    "Claude"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Anthropic launches Sign in with Claude, but it won’t share your plan",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps",
+   "summary": "앤트로픽이 Claude 계정으로 외부 플러그인에 간편하게 로그인할 수 있는 신규 인증 기능을 공개했어요.",
+   "keys": [
+    "Claude"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Google Gemini Agent Arrives, iOS 27.3 Update Drops and Meta’s Project Vellum to Destroy Books | Tech Today",
+   "source": "CNET",
+   "url": "https://www.cnet.com/videos/google-gemini-agent-arrives-ios-27-3-update-drops-and-metas-project-vellum-to-destroy-books-tech-today/",
+   "summary": "구글이 여러 앱에 걸쳐 능동적으로 작업을 돕는 새로운 Gemini 에이전트를 선보였어요.",
+   "keys": [
+    "Gemini",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-16",
+   "title": "DoorDash Data Breach Lawsuit Says Info of Millions of Users Impacted in 2026 Cyberattack",
+   "source": "ClassAction.org",
+   "url": "https://www.classaction.org/news/doordash-data-breach-lawsuit-says-info-of-millions-of-users-impacted-in-2026-cyberattack",
+   "summary": "도어대시가 수백만 이용자의 정보가 유출된 침해 사고와 관련해 집단 소송에 직면했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Bybit Card processor Thredd hit by data breach exposing some cardholder info",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/bybit-card-thredd-data-breach/",
+   "summary": "바이비트 카드 결제 대행사 Thredd의 보안 침해로 일부 고객의 이름과 이메일 정보가 노출되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
   },
   {
    "date": "2026-12-15",
@@ -335,6 +594,36 @@
    ],
    "section": "main",
    "topic": ""
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "summary": "애플 iOS 27.3 업데이트에서 실제 IP 주소를 노출시키는 비공개 릴레이 버그가 다시 발생했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Barnes & Noble confirms data breach — US bookseller giant says customer info was exposed",
+   "source": "TechRadar Pro on MSN",
+   "url": "https://www.msn.com/en-gb/money/technology/barnes-noble-confirms-data-breach-us-bookseller-giant-says-customer-info-was-exposed/ar-AA2jC7vv",
+   "summary": "미국 대형 서점 반스앤노블이 협력업체 시스템 침해 사고로 고객 정보가 노출되었다고 밝혔어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Liberty Mutual data breach may expose photos of your home",
+   "source": "Fox News on MSN",
+   "url": "https://www.msn.com/en-us/news/other/liberty-mutual-data-breach-may-expose-photos-of-your-home/ar-AA2jC8Y9",
+   "summary": "보험사 리버티 뮤추얼의 외주업체가 해킹되어 16만여 건의 주택 사진과 기록이 다크웹에 유출되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
   },
   {
    "date": "2026-12-14",
@@ -1092,58 +1381,6 @@
    ],
    "section": "security",
    "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "NHN페이코 탈퇴회원 개인정보도 유출…문자로 통지(종합)",
-   "source": "연합뉴스 (한국센터 게재)",
-   "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1451811",
-   "summary": "12월 5일 해킹으로 페이코 개인회원 약 570만 명과 가맹점회원 36만 명의 정보가 유출됐어요. 페이코를 쓴 적이 있다면 전담센터에서 내 유출 항목을 확인할 수 있어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "New and improved: MCP apps, msagent CLI, and other agent capabilities in Copilot Studio",
-   "source": "Microsoft Copilot 블로그",
-   "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/",
-   "summary": "MCP apps·msagent CLI 미리보기, 메모리 정식, Power Platform 관리자 플러그인, 관리 센터의 Copilot Studio 지출 한도가 나왔어요.",
-   "keys": [
-    "Copilot Studio",
-    "Power Platform",
-    "AI 에이전트",
-    "MCP",
-    "AI 거버넌스"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-09",
-   "title": "PayPal MCP Gateway Handles 3.6M Tool Calls across Nearly 200 Servers",
-   "source": "InfoQ",
-   "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/",
-   "summary": "PayPal이 약 200개 MCP 서버와 3,318개 도구를 게이트웨이 하나로 묶어 연결·신원·권한·검색을 중앙에서 처리해요.",
-   "keys": [
-    "MCP",
-    "AI 거버넌스"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Introducing the Gemini agent and minis in Google Workspace",
-   "source": "Google Workspace 블로그",
-   "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
-   "summary": "Workspace 앱을 넘나들며 여러 단계 일을 하는 Gemini 에이전트와 역할별 작은 에이전트 minis(미리보기)를 발표했어요.",
-   "keys": [
-    "Gemini",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
   }
  ]
 }

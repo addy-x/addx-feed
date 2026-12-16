@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "items": [
   {
    "name": "Power Platform 개발자 환경 정지 (12월 15일)",
@@ -910,6 +910,62 @@
     {
      "title": "Google rolls out Gemini Decision 2 model with faster response times and multimodal input support",
      "url": "https://www.moneycontrol.com/technology/google-rolls-out-gemini-decision-2-model-with-faster-response-times-and-multimodal-input-support-article-14105130.html"
+    }
+   ]
+  },
+  {
+   "name": "Gemini Titanium",
+   "area": "AI·에이전트",
+   "meaning": "구글이 사이버 보안 및 프런티어 위협 방어를 전담하도록 고도화한 보안 특화 Gemini 모델이에요.",
+   "why": "AI 모델을 활용한 사이버 방어가 본격화되는 흐름 속에서 주요 플랫폼의 보안 전략을 이해하는 데 유용해요.",
+   "added": "2026-12-17",
+   "sources": [
+    {
+     "title": "Advancing frontier cyber defense with Gemini Titanium",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    }
+   ]
+  },
+  {
+   "name": "RandReaper",
+   "area": "보안",
+   "meaning": "Windows의 CHKDSK 디스크 검사 프로그램으로 위장해 연결된 저장 장치 데이터를 파괴하는 Rust 기반 UEFI 와이퍼 악성코드예요.",
+   "why": "공격자가 정상 시스템 도구를 흉내 내어 파괴 공작을 감추는 최신 위협 사례를 파악할 때 참고할 수 있어요.",
+   "added": "2026-12-17",
+   "sources": [
+    {
+     "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+     "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
+    },
+    {
+     "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+     "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
+    }
+   ]
+  },
+  {
+   "name": "Dirty Wrap",
+   "area": "보안",
+   "meaning": "리눅스 커널의 커널 모드 TLS(kTLS) 구현 결함을 이용해 일반 로컬 사용자가 루트 권한을 획득하게 해주는 취약점이에요.",
+   "why": "컨테이너 격리 환경을 뚫고 호스트 시스템 권한을 빼앗길 수 있어 리눅스 기반 클라우드 인프라 관리에 중요해요.",
+   "added": "2026-12-17",
+   "sources": [
+    {
+     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+     "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+    }
+   ]
+  },
+  {
+   "name": "Sign in with Claude",
+   "area": "AI·에이전트",
+   "meaning": "앤트로픽이 제공하는 간편 로그인 서비스로, 외부 플러그인이나 연동 앱에 Claude 계정으로 손쉽게 가입하고 인증하게 해줘요.",
+   "why": "Claude 중심의 외부 소프트웨어 생태계와 개발자 연동을 손쉽게 구성하는 표준 인증 방식을 이해할 수 있어요.",
+   "added": "2026-12-17",
+   "sources": [
+    {
+     "title": "Anthropic launches Sign in with Claude, but it won’t share your plan",
+     "url": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps"
     }
    ]
   }
