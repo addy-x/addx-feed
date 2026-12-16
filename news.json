@@ -34,6 +34,135 @@
    "topic": "침해·유출"
   },
   {
+   "date": "2026-12-16",
+   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+   "source": "Microsoft 보안 블로그",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+   "summary": "Microsoft가 KuppingerCole의 2026 AI 보안 태세 관리 리더십 평가에서 종합 리더로 선정되었어요.",
+   "keys": [
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-16",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "source": "Google AI 블로그",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "summary": "Google이 과학 연구 가속화에 기여하는 Gemini 4의 실제 활용 방식과 연구 성과 사례를 소개했어요.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+   "summary": "최고 심각도를 기록한 SAP NetWeaver의 인증 누락 취약점이 실제 해킹 공격에 악용되고 있어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+   "summary": "공격자가 VMware vCenter 취약점을 AI 지원 공격 기법으로 악용해 내부망에 침투한 사실이 확인되었어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+   "summary": "미국 대형 보험사 Allstate가 최근 발생한 전사 서비스 중단 원인으로 AI 기반 사이버 공격을 지목했어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+   "summary": "로그인 없이 서버 명령을 실행할 수 있는 Oracle 데이터베이스의 24년 된 취약점 Oracle24Shell이 패치되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Claude Cowork Plugins Let You Automate Monthly Data Checks",
+   "source": "Geeky Gadgets",
+   "url": "https://www.geeky-gadgets.com/anthropic-claude-cowork-5-5-tutorial/",
+   "summary": "Anthropic Claude Cowork의 커스텀 플러그인을 활용해 데이터 검증과 월간 보고서 생성을 한 번에 자동화할 수 있어요.",
+   "keys": [
+    "Claude",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Claude Code users report requests routed to unreleased Anthropic model ‘Fable Next’",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/claude-code-users-report-fable-next/",
+   "summary": "Claude Code 개발 도구 사용자의 요청이 Anthropic의 미공개 신규 모델인 Fable Next로 라우팅되는 현상이 포착되었어요.",
+   "keys": [
+    "Claude"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Google rolls out Gemini Decision 2 model with faster response times and multimodal input support",
+   "source": "Moneycontrol",
+   "url": "https://www.moneycontrol.com/technology/google-rolls-out-gemini-decision-2-model-with-faster-response-times-and-multimodal-input-support-article-14105130.html",
+   "summary": "Google이 생성 텍스트 대신 확률 점수를 반환하며 다양한 입력을 지원하는 고속 모델 Gemini Decision 2를 선보였어요.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-16",
+   "title": "The Fragrance Shop joins forces with UiPath to deliver AI forecasting at scale",
+   "source": "Retail Times",
+   "url": "https://retailtimes.co.uk/the-fragrance-shop-joins-forces-with-uipath-to-deliver-ai-forecasting-at-scale/",
+   "summary": "더 프래그런스 샵이 매장 재고 예측과 공급망 운영을 대규모로 고도화하기 위해 UiPath의 AI 자동화를 채택했어요.",
+   "keys": [
+    "UiPath"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-16",
+   "title": "India advocates for equal role of developing nations in AI governance at UN",
+   "source": "Newspoint on MSN",
+   "url": "https://www.msn.com/en-in/news/other/india-advocates-for-equal-role-of-developing-nations-in-ai-governance-at-un/ar-AA2jEyQo",
+   "summary": "인도가 유엔에서 개발도상국도 글로벌 AI 거버넌스 프레임워크 수립 과정에 동등한 권한으로 참여해야 한다고 주장했어요.",
+   "keys": [
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
    "date": "2026-12-15",
    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
    "source": "Microsoft 보안 블로그",
@@ -167,6 +296,45 @@
    "keys": [],
    "section": "security",
    "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "How to recover from AI agent errors in enterprise systems",
+   "source": "TechTarget",
+   "url": "https://www.techtarget.com/news/how-to-recover-from-ai-agent-errors-in-enterprise-systems/877272/",
+   "summary": "기업 환경에서 동작하는 AI 에이전트가 잘못된 결정을 내렸을 때 시스템 피해를 수습하고 복구하는 가이드가 공개되었어요.",
+   "keys": [
+    "AI 에이전트",
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Pipe17 Becomes the First Anthropic-Verified OMS, Giving Claude Full Context of Every Order",
+   "source": "The Indianapolis Star",
+   "url": "https://www.indystar.com/press-release/story/161912/pipe17-becomes-the-first-anthropic-verified-oms-giving-claude-full-context-of-every-order/",
+   "summary": "Pipe17이 전용 MCP 서버를 구축해 상거래 운영자가 실시간 주문 및 물류 현황을 Claude에 직접 질의하도록 지원해요.",
+   "keys": [
+    "Claude",
+    "MCP"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Google’s Free Gemini Agent: What You Can Automate Without Paying",
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-google-gemini-agent-rollout/",
+   "summary": "Google이 무료 Gemini Agent를 일부 국가에 출시하며 유료 구독 없이 활용 가능한 크로스 앱 자동화 기능을 공개했어요.",
+   "keys": [
+    "Gemini",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
   },
   {
    "date": "2026-12-14",
