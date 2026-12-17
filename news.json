@@ -74,6 +74,84 @@
    "topic": "침해·유출"
   },
   {
+   "date": "2026-12-17",
+   "title": "Anthropic and Arm extend AI agent control of physical devices to sensor chips and robot fleets",
+   "source": "Tech Times on MSN",
+   "url": "https://www.msn.com/en-us/technology/artificial-intelligence/anthropic-and-arm-extend-ai-agent-control-of-physical-devices-to-sensor-chips-and-robot-fleets/ar-AA2jMbCp",
+   "summary": "Anthropic과 Arm이 하드웨어 표준을 확장해 AI 에이전트가 센서 칩과 로봇을 제어하도록 지원해요.",
+   "keys": [
+    "Claude",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Netzilo Extends AIDR to Claude Cowork and Integrates Claude Mythos 5.2 for Autonomous Detection and Response",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/netzilo-extends-aidr-claude-cowork-110000895.html",
+   "summary": "Netzilo가 Claude Cowork 환경을 모니터링하고 위협을 방어하는 자율 탐지·대응 솔루션을 연동했어요.",
+   "keys": [
+    "Claude",
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Anthropic Faces Backlash as Claude Users Report Sudden Bans: What’s Going On?",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-faces-backlash-claude-users-234835121.html",
+   "summary": "Anthropic이 최근 일어난 Claude 사용자 계정의 비정상 차단 문제를 인정하고 복구에 나섰어요.",
+   "keys": [
+    "Claude"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-17",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "summary": "미국 법무부가 AI 해킹 도구와 NemesIIS 취약점을 결합한 사이버 공격으로 긴급 통신망을 침해당했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "summary": "Microsoft가 윈도우 커널 드라이버의 고위험 취약점인 IIS2Bleed가 실제 공격에 쓰이고 있다고 알렸어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "summary": "공격자들이 Barracuda 이메일 보안 게이트웨이의 취약점을 악용해 권한 탈취와 로그 삭제를 시도하고 있어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+   "summary": "의료 기업 애보트의 암 진단 부문이 침해 공격을 받아 1,450만 명의 개인정보가 유출되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
    "date": "2026-12-16",
    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
    "source": "BleepingComputer",
@@ -420,6 +498,18 @@
    "keys": [],
    "section": "security",
    "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "A more helpful creative agent in Google Flow",
+   "source": "Google AI 블로그",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "summary": "Google이 사용자의 창작 작업을 돕는 새로운 AI 에이전트를 Google Flow에 추가했어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
   },
   {
    "date": "2026-12-15",

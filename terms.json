@@ -968,6 +968,32 @@
      "url": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps"
     }
    ]
+  },
+  {
+   "name": "MHS (Model Hardware Standard)",
+   "area": "AI·에이전트",
+   "meaning": "AI 모델이나 에이전트가 센서나 로봇 같은 실제 하드웨어 장비와 원활히 통신하도록 만든 제어 규격이에요.",
+   "why": "AI 에이전트의 역할이 소프트웨어 작업을 넘어 사물인터넷(IoT) 기기와 물리적 로봇 관리까지 빠르게 넓어지고 있기 때문이에요.",
+   "added": "2026-12-17",
+   "sources": [
+    {
+     "title": "Anthropic and Arm extend AI agent control of physical devices to sensor chips and robot fleets",
+     "url": "https://www.msn.com/en-us/technology/artificial-intelligence/anthropic-and-arm-extend-ai-agent-control-of-physical-devices-to-sensor-chips-and-robot-fleets/ar-AA2jMbCp"
+    }
+   ]
+  },
+  {
+   "name": "AIDR (AI Detection & Response)",
+   "area": "AI·에이전트 보안",
+   "meaning": "AI 에이전트와 대규모 언어 모델이 동작하는 엔드포인트 환경에서 발생하는 비정상 행위를 탐지하고 자동으로 격리·대응하는 보안 체계예요.",
+   "why": "업무용 PC에서 직접 권한을 갖고 작업을 수행하는 자율 에이전트가 늘어나면서 전용 감시와 방어가 필수적이 되었기 때문이에요.",
+   "added": "2026-12-17",
+   "sources": [
+    {
+     "title": "Netzilo Extends AIDR to Claude Cowork and Integrates Claude Mythos 5.2 for Autonomous Detection and Response",
+     "url": "https://finance.yahoo.com/technology/ai/articles/netzilo-extends-aidr-claude-cowork-110000895.html"
+    }
+   ]
   }
  ]
 }
