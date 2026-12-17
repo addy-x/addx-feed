@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
   {
    "name": "Power Platform 개발자 환경 정지 (12월 15일)",
@@ -992,6 +992,32 @@
     {
      "title": "Netzilo Extends AIDR to Claude Cowork and Integrates Claude Mythos 5.2 for Autonomous Detection and Response",
      "url": "https://finance.yahoo.com/technology/ai/articles/netzilo-extends-aidr-claude-cowork-110000895.html"
+    }
+   ]
+  },
+  {
+   "name": "Enterprise Frontier Safeguards",
+   "area": "AI·에이전트",
+   "meaning": "Anthropic이 기업 고객에게 제공하는 보안 계층으로, 모델 API 호출 시 서버에 데이터를 전혀 보관하지 않는 제로 데이터 보존 정책을 지원해요.",
+   "why": "규제 준수가 엄격한 금융이나 공공 분야 기업이 민감 데이터를 안전하게 다루며 Claude를 도입할 수 있도록 보장해 줘요.",
+   "added": "2026-12-18",
+   "sources": [
+    {
+     "title": "Anthropic lets Claude developers offer zero data retention to eligible customers",
+     "url": "https://cryptobriefing.com/anthropic-claude-zero-data-retention-customers/"
+    }
+   ]
+  },
+  {
+   "name": "Quick write",
+   "area": "AI·에이전트",
+   "meaning": "데스크톱 환경의 여러 일반 애플리케이션에서 음성을 통해 즉각적으로 텍스트를 받아쓰고 작성할 수 있도록 돕는 Claude 전용 도구예요.",
+   "why": "타이핑 없이도 일상 업무 도구 전반에 Claude 음성 제어를 연결해 생산성을 대폭 끌어올릴 수 있어요.",
+   "added": "2026-12-18",
+   "sources": [
+    {
+     "title": "Anthropic launches Claude dictation tool, adds live translation and expands language support",
+     "url": "https://www.thehindubusinessline.com/info-tech/anthropic-launches-claude-dictation-tool-adds-live-translation-and-expands-language-support/article71828539.ece"
     }
    ]
   }
