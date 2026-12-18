@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": [
   {
    "name": "Power Platform 개발자 환경 정지 (12월 15일)",
@@ -1070,6 +1070,45 @@
     {
      "title": "GPT-6.3 Astra is now available in Microsoft Copilot",
      "url": "https://www.neowin.net/news/gpt-63-astra-is-now-available-in-microsoft-copilot/"
+    }
+   ]
+  },
+  {
+   "name": "Gemini Helium",
+   "area": "AI·에이전트",
+   "meaning": "Google이 기존 Hydrogen 모델을 대체해 공개한 AI 모델로 코딩 작업 속도와 비용 효율성을 크게 높인 점이 특징이에요.",
+   "why": "대규모 에이전트 작업을 병렬로 수행할 때 연산 비용을 대폭 줄여주어 실무 자동화 워크플로 구현에 유용해요.",
+   "added": "2026-12-19",
+   "sources": [
+    {
+     "title": "Google launches Gemini Helium AI model that can cut coding costs",
+     "url": "https://www.msn.com/en-us/news/other/google-launches-gemini-helium-ai-model-that-can-cut-coding-costs/vi-AA2jSot5"
+    }
+   ]
+  },
+  {
+   "name": "ISO/IEC 42001",
+   "area": "AI 거버넌스",
+   "meaning": "인공지능 시스템의 책임 있는 개발, 배포 및 운영을 보장하기 위해 국제표준화기구가 제정한 AI 경영시스템 표준이에요.",
+   "why": "기업이 AI 윤리, 위험 관리, 규제 준수를 체계적으로 증명할 수 있는 글로벌 거버넌스 인증 기준으로 주목받고 있어요.",
+   "added": "2026-12-19",
+   "sources": [
+    {
+     "title": "Repario Completes ISO/IEC 42001 Certification Spanning AI Governance and Information Security",
+     "url": "https://www.desmoinesregister.com/press-release/story/165691/repario-achieves-iso-iec-42001-certification-spanning-ai-governance-and-information-security/"
+    }
+   ]
+  },
+  {
+   "name": "LiteLLM",
+   "area": "AI·에이전트",
+   "meaning": "100여 개가 넘는 다양한 거대언어모델(LLM) API 호출을 일관된 규격으로 중계해 주는 오픈소스 AI 게이트웨이예요.",
+   "why": "AI 에이전트 개발 시 모델 연동을 간소화해 주지만 보안 결함 발생 시 연동된 클라우드 키 전체가 노출될 수 있어 철저한 관리가 필요해요.",
+   "added": "2026-12-19",
+   "sources": [
+    {
+     "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+     "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
     }
    ]
   }

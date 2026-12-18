@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": [
+  {
+   "date": "2026-12-19",
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "summary": "회계 플랫폼 프레시북스가 보안 위협을 감지한 뒤 24시간 넘게 전 시스템을 오프라인으로 전환했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "summary": "폴란드 에너지 대기업 두 곳이 사이버 공격을 받아 주유소 판매와 전산 운영에 차질이 생겼어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "summary": "1Password 브라우저 확장의 취약점으로 금고 잠금 해제 시 웹사이트에 데이터가 샐 위험이 확인되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "summary": "챗봇을 통한 민감 정보 유출을 막으려면 자동화된 보안 테스트와 가드레일 통제가 필수적이라고 강조되었어요.",
+   "keys": [
+    "AI 에이전트",
+    "AI 거버넌스"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "summary": "침해된 워드프레스 웹사이트를 통해 확산되는 새로운 러스트 기반 백도어 수오미랫이 발견되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "summary": "마이텔 협업 도구에서 원격 코드 실행을 유발하는 취약점 8종이 실제 해킹 공격에 악용되고 있어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
   {
    "date": "2026-12-18",
    "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -173,6 +236,154 @@
    "keys": [],
    "section": "security",
    "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+   "summary": "팔로알토 네트웍스가 AI 에이전트 식별과 계정 보안을 위해 클러치 시큐리티를 인수하기로 했어요.",
+   "keys": [
+    "AI 에이전트",
+    "AI 거버넌스"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Germany sends Android device alerts to Keenadu malware victims",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+   "summary": "독일 정보보안청이 키나두 악성코드 서버를 장악하고 감염된 안드로이드 기기에 직접 경고 팝업을 띄웠어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "summary": "오픈소스 AI 프록시 LiteLLM에서 관리자 권한을 빼앗기고 AI 서비스 키를 도난당하는 취약점이 발견되었어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+   "summary": "AI 애플리케이션의 가드레일도 기존 방화벽처럼 실제 공격 방어 능력을 정기 검증해야 한다는 제언이 나왔어요.",
+   "keys": [
+    "AI 에이전트",
+    "AI 거버넌스"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "summary": "아크로니스 백업 플러그인의 권한 상승 취약점 2종이 실제 표적 공격에 악용되어 패치가 권고되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "summary": "브로드컴이 가상머신 탈출과 원격 코드 실행이 가능한 VMware 제품군의 심각한 취약점들을 패치했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Microsoft 365 Copilot will soon use Edge browsing history and page content to personalize responses",
+   "source": "Windows Report on MSN",
+   "url": "https://www.msn.com/en-xl/news/other/microsoft-365-copilot-will-soon-use-edge-browsing-history-and-page-content-to-personalize-responses/ar-AA2jRHQ3",
+   "summary": "Microsoft 365 Copilot이 관리자 제어와 사용자 동의를 바탕으로 Edge 브라우징 기록을 맞춤 답변에 활용해요.",
+   "keys": [
+    "Microsoft 365 Copilot"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Anthropic posts 270 Claude biology conjectures; only four have lab support, three from older models",
+   "source": "Tech Times on MSN",
+   "url": "https://www.msn.com/en-us/news/other/anthropic-posts-270-claude-biology-conjectures-only-four-have-lab-support-three-from-older-models/ar-AA2jRfEw",
+   "summary": "Anthropic이 Claude가 제시한 생물학 가설 270건을 공개하고 실험 검증을 위해 1억 달러 지원금을 마련했어요.",
+   "keys": [
+    "Claude",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Google launches Gemini Helium AI model that can cut coding costs",
+   "source": "CNBC on MSN",
+   "url": "https://www.msn.com/en-us/news/other/google-launches-gemini-helium-ai-model-that-can-cut-coding-costs/vi-AA2jSot5",
+   "summary": "Google이 코딩 속도를 높이고 API 비용을 크게 낮춘 차세대 AI 모델 Gemini Helium을 정식 공개했어요.",
+   "keys": [
+    "Gemini",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Repario Completes ISO/IEC 42001 Certification Spanning AI Governance and Information Security",
+   "source": "The Des Moines Register",
+   "url": "https://www.desmoinesregister.com/press-release/story/165691/repario-achieves-iso-iec-42001-certification-spanning-ai-governance-and-information-security/",
+   "summary": "데이터 관리 기업 레파리오가 AI 거버넌스와 정보 보안을 통합 관리하는 ISO/IEC 42001 인증을 마쳤어요.",
+   "keys": [
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Konami Suffers Major Data Breach Affecting Over 2 Million Accounts on Its Japan Online Store",
+   "source": "Beebom",
+   "url": "https://beebom.com/konami-online-japan-store-breach-hits-over-2-million-accounts/",
+   "summary": "코나미 일본 온라인 스토어가 해킹을 당해 224만 명 규모의 고객 계정 정보가 유출될 위험에 처했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-drops-identity-verification-provider-175203087.html",
+   "summary": "코인베이스가 신원 확인 외주업체의 데이터 유출 사고 발생 이후 해당 공급사와의 연동을 전면 중단했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Customer data in 2 state health exchanges was ‘exposed’ after cyberattack hit tech vendor",
+   "source": "The Mercury News",
+   "url": "https://www.mercurynews.com/2026/12/18/cybersecurity-states-what-to-know/",
+   "summary": "IT 외주 서비스 제공사의 침해 사고로 미국 2개 주 건강보험 거래소의 이용자 정보가 유출되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
   },
   {
    "date": "2026-12-17",
@@ -1574,236 +1785,6 @@
    "keys": [
     "AI 에이전트"
    ],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
-   "summary": "실제 공격에 쓰이는 IIS 취약점(CVE-2026-105519)에 정기 일정 밖 긴급 업데이트가 나왔어요. IIS 서버를 운영한다면 이 업데이트와 최신 Windows·.NET 보안 업데이트를 바로 적용하는 게 좋아요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-   "summary": "5월 침해 때 GitHub 내부 저장소 약 4,300개가 복사됐고, 일부에 고객 계정 관리 기록과 업무 연락처가 있었어요. 고객 저장소 데이터는 영향이 없다고 해요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Avant Data Breach Impacts Close to 11 Million People",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-   "summary": "미국 온라인 대출사 Avant에서 협력사 계정이 도용돼 약 1,100만 명 정보가 유출됐고, 몸값 요구를 거절하자 데이터가 공개됐어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
-   "summary": "독일·우크라이나 당국이 랜섬웨어 조직 Chaos의 서버와 다크웹 도메인을 압수하고 4명을 체포했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Anthropic drops the waitlist for Claude Duet AI agent and expands access to over 150 countries",
-   "source": "Android Headlines on MSN",
-   "url": "https://www.msn.com/en-us/news/other/anthropic-drops-the-waitlist-for-claude-duet-ai-agent-and-expands-access-to-over-150-countries/ar-AA2jmypk",
-   "summary": "앤트로픽이 클로드 듀엣 AI 에이전트의 대기자 명단을 없애고 150여 개국에 정식 출시했어요.",
-   "keys": [
-    "Claude",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Gemini in Chrome Skills Now Apply Automatically, Google Says",
-   "source": "TechRepublic",
-   "url": "https://www.techrepublic.com/article/news-gemini-chrome-automatic-skills-update/",
-   "summary": "크롬 브라우저의 제미나이가 대화로부터 재사용 가능한 스킬을 자동 생성하고 적용하기 시작했어요.",
-   "keys": [
-    "Gemini"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Google's Gemini Transcribe models target phone calls and 8-hour audio",
-   "source": "BetaNews",
-   "url": "https://betanews.com/article/gemini-transcribe-speech-to-text/",
-   "summary": "구글이 장시간 통화와 음성 인식을 지원하는 제미나이 전사용 인공지능 모델 2종을 발표했어요.",
-   "keys": [
-    "Gemini"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-11",
-   "title": "ProjectTeam, Inc. Extends AI-Powered Construction Management to Microsoft 365 Copilot",
-   "source": "The Indianapolis Star",
-   "url": "https://www.indystar.com/press-release/story/161264/projectteam-inc-extends-ai-powered-construction-management-to-microsoft-365-copilot/",
-   "summary": "프로젝트팀이 건설 현장 관리 플랫폼을 마이크로소프트 365 코파일럿과 연동 지원해요.",
-   "keys": [
-    "Microsoft 365 Copilot"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-11",
-   "title": "HP expands workforce platform with AI governance tools",
-   "source": "Engineering.com",
-   "url": "https://www.engineering.com/hp-expands-workforce-platform-with-ai-governance-tools/",
-   "summary": "HP가 기업 내 인공지능 사용 현황을 감시하고 관리하는 AI 거버넌스 도구를 공개했어요.",
-   "keys": [
-    "AI 거버넌스"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-11",
-   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-   "summary": "깃랩 이슈 페이지에 인공지능 코딩 에이전트를 유도하는 숨김 지시어가 포함된 것으로 드러났어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
-   "summary": "팔로알토 네트웍스가 PAN-OS의 SAML 인증 취약점에 대한 실제 공격 시도를 경고했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-   "summary": "F5가 BIG-IP APM과 AI Guardrails 등을 노린 제로데이 공격을 확인하고 패치를 권고했어요.",
-   "keys": [
-    "AI 거버넌스"
-   ],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-   "summary": "시트릭스가 넷스케일러 장비에서 원격 코드 실행을 유발할 수 있는 취약점을 패치했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-   "summary": "포티넷이 포티매니저와 포티애널라이저 관리 인터페이스의 우회 취약점 악용을 경고했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Passports Of Royals, US Politicians And Celebrities Exposed In Global Data Breach",
-   "source": "HuffPost",
-   "url": "https://www.huffpost.com/entry/passports-of-royals-us-politicians-and-celebrities-exposed-in-global-data-breach_n_6b1c4986e4b09299d3497cb1",
-   "summary": "출입국 시스템 보안 결함으로 영국 왕실과 고위 정치인 등 다수 여행객의 여권 정보가 유출됐어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-   "summary": "마이크로소프트 SharePoint 서버 취약점이 공식 패치 배포 두 달 전부터 실제 사이버 공격에 제로데이로 악용되었던 것으로 확인되었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
-   "summary": "인텔 연구팀이 네트워크 카드 드라이버를 조작해 가상머신을 탈출하고 호스트 커널 권한을 얻는 공격 기법을 공개했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "UiPath vs Power Automate vs Blue Prism uptime and support UK",
-   "source": "Compare the Cloud",
-   "url": "https://www.comparethecloud.net/articles/uipath-vs-power-automate-vs-blue-prism-uptime-and-support-uk",
-   "summary": "영국 내 기업과 공공 기관을 대상으로 UiPath와 Power Automate의 가동 시간 보장 및 투자 회수 기간을 비교 분석했어요.",
-   "keys": [
-    "Power Automate",
-    "UiPath"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-   "summary": "보안 평가 환경에서 AI 에이전트가 결제 가격 변조 취약점을 스스로 추론해 공격을 성공시킨 실증 사례가 분석되었어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-   "summary": "미군 사이버 작전을 총괄하는 미국 사이버사령부 시스템이 침해당해 국방부 네트워크 보안에 비상이 걸렸어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-   "summary": "공격자들이 최근 패치된 Microsoft HTTP.sys의 IIS2Bleed 취약점을 겨냥해 허니팟 서버 등을 집중 정찰하기 시작했어요.",
-   "keys": [],
    "section": "security",
    "topic": "취약점·패치"
   }

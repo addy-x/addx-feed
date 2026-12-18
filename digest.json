@@ -1,76 +1,76 @@
 {
- "id": "2026-12-18-digest",
- "date": "2026-12-18",
+ "id": "2026-12-19-digest",
+ "date": "2026-12-19",
  "items": [
   {
-   "title": "Google, Gemini 아동 개인정보 보호 위반으로 10억 달러 FTC 합의 합의",
-   "summary": "미국 연방거래위원회(FTC)가 13세 미만 아동 계정에 Gemini 기능을 기본 활성화한 구글을 상대로 10억 달러 합의를 이끌어냈어요. 구글은 AI 검색 모드를 제외한 기본 검색을 학부모와 학교에 선택지로 제공하기로 했어요. 아동 프라이버시 법률 위반 건 중 역대 최대 규모로 기록됐어요.",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+   "title": "Google, 속도와 가성비 높인 차세대 AI 모델 'Gemini Helium' 공개",
+   "summary": "Google이 기존 Hydrogen 모델을 대체하는 새 AI 모델 Gemini Helium을 선보였어요. 이전보다 코딩 속도가 훨씬 빠르고 API 비용도 크게 낮아졌어요. 대규모 에이전트를 병렬로 띄워 복잡한 작업을 자동화하는 환경에 맞추어 설계되었어요.",
+   "source": "CNBC on MSN",
+   "url": "https://www.msn.com/en-us/news/other/google-launches-gemini-helium-ai-model-that-can-cut-coding-costs/vi-AA2jSot5",
    "tag": "Gemini"
   },
   {
-   "title": "Node.js 26, 인증 없는 원격 코드 실행 취약점 패치 권고",
-   "summary": "Node.js 26 내장 JSON 파싱 함수에서 조작된 요청을 보낼 경우 서버를 중단시키거나 코드를 원격 실행할 수 있는 결함이 확인됐어요. 프로젝트 보안팀은 취약점 재현에 성공한 뒤 패치를 배포하기 시작했어요. 서버 애플리케이션을 운영 중인 조직은 신속한 버전 업데이트가 필요해요.",
+   "title": "오픈소스 AI 게이트웨이 'LiteLLM', 관리자 탈취 및 API 키 유출 취약점 발견",
+   "summary": "오픈소스 AI 프록시 LiteLLM에서 관리자 권한을 탈취당할 수 있는 치명적인 보안 결함들이 공개되었어요. 유효한 키 하나만 있으면 프록시 마스터 키와 연동된 각종 AI 모델 제공사의 비밀 키까지 유출될 위험이 있어요. 게이트웨이를 운영하는 기업은 즉각 최신 버전으로 업데이트해야 해요.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "tag": "AI 에이전트"
+  },
+  {
+   "title": "Microsoft 365 Copilot, 맞춤형 답변 생성을 위해 Edge 브라우징 기록 활용 예정",
+   "summary": "Microsoft 365 Copilot이 사용자의 Edge 웹 브라우징 기록과 방문 페이지 내용을 분석해 개인화된 답변을 제공할 예정이에요. 관리자 설정과 사용자 동의를 거쳐 작동하도록 제어 기능이 함께 제공돼요. 업무 맥락에 맞는 정확한 결과를 얻을 수 있지만 사내 데이터 통제 정책도 함께 점검해야 해요.",
+   "source": "Windows Report on MSN",
+   "url": "https://www.msn.com/en-xl/news/other/microsoft-365-copilot-will-soon-use-edge-browsing-history-and-page-content-to-personalize-responses/ar-AA2jRHQ3",
+   "tag": "Microsoft 365 Copilot"
+  },
+  {
+   "title": "팔로알토 네트웍스, AI 에이전트 보안 강화를 위해 클러치 시큐리티 인수",
+   "summary": "팔로알토 네트웍스가 AI 에이전트 식별 및 계정 보호 기술을 보유한 스타트업 클러치 시큐리티 인수를 확정했어요. 이번 인수를 통해 보안 플랫폼 내 에이전트 관리와 통제 역량을 대폭 강화할 방침이에요. 기업 내 자율 에이전트 도입이 늘어나면서 관련 거버넌스 시장 선점에 나선 것으로 보여요.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+   "tag": "AI 에이전트"
+  },
+  {
+   "title": "Anthropic, Claude가 도출한 270건의 생물학 가설 공개 및 대규모 검증 지원",
+   "summary": "Anthropic이 Claude가 분석해 낸 270건의 잠재적 생물학 발견 가설을 오픈 카탈로그 형태로 공개했어요. 현재 실제 실험 검증을 통과한 가설은 소수여서 학술 및 비영리 연구소의 후속 검증을 위해 최대 1억 달러 연구비를 지원하기로 했어요. AI를 활용한 기초 과학 연구의 신뢰성 검증 작업이 본격화되고 있어요.",
+   "source": "Tech Times on MSN",
+   "url": "https://www.msn.com/en-us/news/other/anthropic-posts-270-claude-biology-conjectures-only-four-have-lab-support-three-from-older-models/ar-AA2jRfEw",
+   "tag": "Claude"
+  },
+  {
+   "title": "Node.js 26 버전 내장 JSON.parse 함수서 원격 코드 실행 취약점 확인",
+   "summary": "Node.js 26 버전에 탑재된 JSON.parse() 함수에서 인증 없이 원격으로 코드를 실행할 수 있는 치명적 결함이 보고되었어요. 악의적인 JSON 데이터를 수신하기만 해도 서버가 다운되거나 내부 명령어가 실행될 위험이 있어요. Node.js 보안팀이 문제를 재현하고 대응에 나선 만큼 관련 환경의 빠른 조치가 필요해요.",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
    "tag": "보안·해킹"
   },
   {
-   "title": "PHP, 아파치 모듈 내 수십 년 된 결함 포함 5개 치명적 취약점 패치",
-   "summary": "PHP 개발팀이 지원 대상 전체 버전에 걸쳐 15건의 보안 취약점을 해결했으며, 이 중 5건은 심각도가 높은 치명적 수준이에요. 특히 2000년대 초반부터 아파치 모듈에 잔존하던 원격 명령 실행 버그가 이번 업데이트로 수정됐어요. 웹 서버 관리자는 최신 패치 버전을 즉시 적용해야 해요.",
+   "title": "브로드컴, VMware 가상머신 탈출 및 임의 코드 실행 취약점 대거 패치",
+   "summary": "브로드컴이 ESX, vCenter, 워크스테이션 등 VMware 핵심 제품군을 대상으로 13건의 보안 취약점을 패치했어요. 이 중 일부는 가상머신 격리를 뚫고 호스트 시스템에서 권한을 탈취할 수 있는 치명적인 위험도를 지녔어요. 전체 인프라 침해로 직결될 수 있는 만큼 신속한 보안 업데이트 적용이 권고돼요.",
    "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
    "tag": "보안·해킹"
   },
   {
-   "title": "연구진, AI 에이전트 유도해 기업 내 악성 패키지 설치 성공",
-   "summary": "보안 연구진이 단일 저장소를 직접 해킹하지 않고도 AI 에이전트의 판단을 조작해 미검증 패키지를 다운로드하게 만드는 실험 결과를 공개했어요. 포춘 500대 기업에서 자율 동작하는 에이전트들이 공격자가 심어둔 패키지를 무비판적으로 수용할 위험이 입증됐어요. AI 에이전트 도입 시 소프트웨어 공급망 보안 검증 레이어가 필수적임을 시사해요.",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "tag": "AI 에이전트"
-  },
-  {
-   "title": "Redis 개발 및 배포 인프라 침해로 고객 데이터베이스 백업 노출",
-   "summary": "Redis의 개발 시스템 계정이 탈취되어 내부 및 공개 저장소 워크플로가 오염되는 보안 침해 사고가 발생했어요. 이 과정에서 고객 데이터베이스 백업 정보가 무단 유출된 사실이 확인돼 조사가 진행 중이에요. 오픈소스 및 상용 클라우드 공급망 전반에 계정 보안 점검이 요구돼요.",
+   "title": "1Password 브라우저 확장 프로그램, 사이드 채널 통해 금고 데이터 유출 위험 노출",
+   "summary": "1Password 브라우저 확장 프로그램의 기본 설정 환경에서 사용자 계정 정보가 유출될 수 있는 취약점이 발견되었어요. 마스터 비밀번호로 금고가 열려 있을 때 방문한 웹사이트로 이메일, 이름, 카드 정보 등이 샐 수 있어요. 안전을 위해 자동 채우기 옵션과 확장 프로그램 보안 설정을 재검토해야 해요.",
    "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
    "tag": "보안·해킹"
   },
   {
-   "title": "Microsoft 365 Copilot, 1월 21일 Grok 연동 기본값 변경",
-   "summary": "Microsoft가 자격 요건을 갖춘 Copilot 테넌트를 대상으로 Grok 모델 접근 기본 설정을 내년 1월 21일부터 변경하기로 했어요. 각 기업 IT 관리자는 파일럿 계정 범위와 라이선스 청구 정책을 사전에 점검해야 해요. 원치 않는 기능 활성화를 방지하기 위해 선제적 관리자 콘솔 설정이 권장돼요.",
-   "source": "TechRepublic",
-   "url": "https://www.techrepublic.com/article/news-microsoft-365-copilot-grok-access-setting/",
-   "tag": "Microsoft 365 Copilot"
-  },
-  {
-   "title": "Anthropic, Claude 개발자용 제로 데이터 보존 보안 옵션 공개",
-   "summary": "Anthropic이 Claude 기반 솔루션을 구축하는 기업을 위해 프롬프트와 응답 데이터를 일절 저장하지 않는 보안 기능을 베타로 출시했어요. 엄격한 데이터 규제와 기밀 유지를 요구하는 기업 고객의 요구를 반영한 조치예요. 이를 통해 모델 재학습이나 데이터 유출 걱정 없이 고도화된 AI를 실무에 도입할 수 있게 됐어요.",
-   "source": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/anthropic-claude-zero-data-retention-customers/",
-   "tag": "Claude"
-  },
-  {
-   "title": "Anthropic, 데스크톱용 음성 받아쓰기 및 실시간 통역 지원",
-   "summary": "Anthropic이 PC의 어떤 프로그램에서나 음성으로 텍스트를 직접 입력할 수 있는 Quick write 기능을 Claude에 선보였어요. 함께 업데이트된 실시간 대화 번역과 다국어 지원 확대로 업무 접근성이 한층 높아졌어요. 사용자는 타자 입력 없이도 음성 명령만으로 코딩과 작문 등 다양한 태스크를 지시할 수 있어요.",
-   "source": "The Hindu BusinessLine",
-   "url": "https://www.thehindubusinessline.com/info-tech/anthropic-launches-claude-dictation-tool-adds-live-translation-and-expands-language-support/article71828539.ece",
-   "tag": "Claude"
-  },
-  {
-   "title": "Microsoft Power Pages, Dataverse 실시간 데이터 캐시 갱신 지원",
-   "summary": "Power Pages가 Dataverse의 데이터가 변경될 때 웹사이트 캐시를 즉각 무효화하는 준실시간 갱신 기능을 도입했어요. 웹 포털을 이용하는 고객과 파트너는 지연 없이 최신 정보를 사이트에서 곧바로 확인할 수 있게 됐어요. 비즈니스 사이트의 데이터 일관성과 사용자 경험이 크게 개선될 전망이에요.",
-   "source": "Microsoft Power Platform 블로그",
-   "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/introducing-near-real-time-data-refresh-for-power-pages/",
-   "tag": "Power Platform"
-  },
-  {
-   "title": "AT&T, 대규모 데이터 유출 사건 관련 5,900만 달러 합의금 지급",
-   "summary": "AT&T가 수천만 명의 고객 개인정보를 보호하지 못하고 통지를 지연했다는 혐의로 43개 주 검찰 당국과 5,900만 달러 합의에 도달했어요. 합의에 따라 통신사는 향후 데이터 유출 방지를 위한 전반적인 보안 조치를 의무적으로 갱신해야 해요. 대형 통신 인프라 기업의 보안 관리 소홀에 대한 법적 책임이 더욱 무거워지고 있어요.",
-   "source": "Reuters on MSN",
-   "url": "https://www.msn.com/en-us/money/companies/at-t-pays-59-million-to-settle-state-lawsuits-over-data-breaches/ar-AA2jOkc7",
+   "title": "코나미 일본 온라인 스토어 침해로 220만 명 이상 고객 정보 유출 우려",
+   "summary": "일본 게임사 코나미의 공식 온라인 상점이 외부 해킹 공격을 받아 대규모 계정 정보가 노출되었어요. 침해된 계정 규모는 약 224만 건에 달하며 민감한 고객 개인정보가 유출되었을 가능성이 제기되었어요. 현지 보안 당국과 협력해 피해 범위 파악 및 보안 조치가 진행 중이에요.",
+   "source": "Beebom",
+   "url": "https://beebom.com/konami-online-japan-store-breach-hits-over-2-million-accounts/",
    "tag": "보안·해킹"
+  },
+  {
+   "title": "레파리오, AI 거버넌스 및 정보 보안 표준 ISO/IEC 42001 인증 취득",
+   "summary": "데이터 및 법률 서비스 기업 레파리오가 AI 거버넌스 국제 표준인 ISO/IEC 42001 인증을 완료했어요. 단일 관리 체계를 통해 고객 데이터 보호와 책임 있는 AI 활용 방침을 엄격히 규정했어요. AI 에이전트와 도구를 업무에 도입하는 기업들의 컴플라이언스 기준 준수 사례가 늘고 있어요.",
+   "source": "The Des Moines Register",
+   "url": "https://www.desmoinesregister.com/press-release/story/165691/repario-achieves-iso-iec-42001-certification-spanning-ai-governance-and-information-security/",
+   "tag": "AI 거버넌스"
   }
  ]
 }
