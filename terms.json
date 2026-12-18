@@ -1059,6 +1059,19 @@
      "url": "https://www.msn.com/en-in/news/other/mark-zuckerberg-wants-big-companies-to-use-muse-ai-agent-plans-enterprise-launch-for-2027/ar-AA2jPoEW"
     }
    ]
+  },
+  {
+   "name": "GPT-6.3 Astra",
+   "area": "AI·에이전트",
+   "meaning": "Microsoft Copilot에 새롭게 통합된 고성능 AI 추론 모델이에요.",
+   "why": "일상적인 업무 자동화와 대규모 작업 처리 성능을 크게 개선해 주므로 도입 효과를 파악해야 해요.",
+   "added": "2026-12-18",
+   "sources": [
+    {
+     "title": "GPT-6.3 Astra is now available in Microsoft Copilot",
+     "url": "https://www.neowin.net/news/gpt-63-astra-is-now-available-in-microsoft-copilot/"
+    }
+   ]
   }
  ]
 }

@@ -108,6 +108,73 @@
    "topic": "침해·유출"
   },
   {
+   "date": "2026-12-18",
+   "title": "GPT-6.3 Astra is now available in Microsoft Copilot",
+   "source": "Neowin",
+   "url": "https://www.neowin.net/news/gpt-63-astra-is-now-available-in-microsoft-copilot/",
+   "summary": "마이크로소프트가 일상 업무 생산성을 크게 높여줄 고성능 AI 모델 GPT-6.3 Astra를 Copilot에 공식 적용했어요.",
+   "keys": [
+    "Microsoft 365 Copilot"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Microsoft Copilot Cowork Tests Reveal the Real Cost of Your Tasks",
+   "source": "Geeky Gadgets",
+   "url": "https://www.geeky-gadgets.com/microsoft-copilot-cowork-credit-costs/",
+   "summary": "Microsoft Copilot Cowork의 슬라이드 제작과 메일 회신 등 자동화 작업별 크레딧 청구 비용이 구체적으로 공개되었어요.",
+   "keys": [
+    "Microsoft 365 Copilot",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Modulos named in the 2026 Gartner® Market Overview for AI Governance Platforms",
+   "source": "azcentral.com",
+   "url": "https://www.azcentral.com/press-release/story/164015/modulos-named-in-the-2026-gartner-market-overview-for-ai-governance-platforms/",
+   "summary": "가트너가 발간한 2026년 AI 거버넌스 플랫폼 시장 보고서에 Modulos가 주요 대표 벤더로 등재되었어요.",
+   "keys": [
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+   "summary": "Ping Identity의 신원 인증 솔루션인 PingAM에서 관리자 권한 상승을 허용하는 심각한 취약점이 공격에 악용되고 있어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "summary": "글로벌 회계법인 딜로이트에서 해킹 공격으로 인해 직원 약 39만 명의 급여 및 개인정보가 유출되는 사고가 발생했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+   "summary": "아파치 소프트웨어 재단이 캐싱 프록시 서버의 접근 통제를 우회할 수 있는 최고 위험도 결함 등 취약점 39개를 패치했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
    "date": "2026-12-17",
    "title": "Advancing frontier cyber defense with Gemini Titanium",
    "source": "Google AI 블로그",
