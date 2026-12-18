@@ -1020,6 +1020,19 @@
      "url": "https://www.thehindubusinessline.com/info-tech/anthropic-launches-claude-dictation-tool-adds-live-translation-and-expands-language-support/article71828539.ece"
     }
    ]
+  },
+  {
+   "name": "Project Hyenas",
+   "area": "보안",
+   "meaning": "Microsoft 연구진이 리눅스 커널 등 복잡한 시스템 내부의 메모리 취약점을 자동으로 식별하고 검증하기 위해 구축한 보안 연구 프로젝트예요.",
+   "why": "운영체제 핵심 영역의 미세한 버그를 선제적으로 찾아내 치명적인 원격 코드 실행 공격을 예방하는 데 도움을 줘요.",
+   "added": "2026-12-18",
+   "sources": [
+    {
+     "title": "How Project Hyenas found a missing reference in ksmbd",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
+    }
+   ]
   }
  ]
 }

@@ -44,6 +44,16 @@
    "topic": "취약점·패치"
   },
   {
+   "date": "2026-12-18",
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "source": "Microsoft 보안 블로그",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+   "summary": "Microsoft 연구팀이 자체 개발한 분석 툴 Project Hyenas로 리눅스 SMB 커널의 메모리 취약점을 찾아냈어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
    "date": "2026-12-17",
    "title": "Advancing frontier cyber defense with Gemini Titanium",
    "source": "Google AI 블로그",
@@ -319,6 +329,55 @@
    "keys": [],
    "section": "security",
    "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "summary": "명품 시계 제조사 OMEGA가 서드파티 구성 요소의 취약점으로 인해 고객 개인정보가 유출되는 사고를 겪었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Identity Intelligence Powered by Senzing Now Available in Microsoft 365 Copilot",
+   "source": "Rutland Herald",
+   "url": "https://www.rutlandherald.com/news/business/identity-intelligence-powered-by-senzing-now-available-in-microsoft-365-copilot/article_ae4e2039-5ead-5d6b-abbc-3723240f1ec8.html",
+   "summary": "Senzing의 신원 인텔리전스 솔루션이 마켓플레이스를 통해 Microsoft 365 Copilot 연동 앱으로 출시되었어요.",
+   "keys": [
+    "Microsoft 365 Copilot"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Google’s Gemini Agent Reaches Existing Workspace Accounts: What Changes When You Opt In?",
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-google-workspace-gemini-agent-controls/",
+   "summary": "Google Workspace에 도입되는 Gemini 에이전트 활성화에 따라 권한 및 지출 제어 등 거버넌스 점검이 필요해요.",
+   "keys": [
+    "Gemini",
+    "AI 에이전트",
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Waxell Announces Quantum-Resistant AI Governance for the Agent Era",
+   "source": "Milwaukee Journal Sentinel",
+   "url": "https://www.jsonline.com/press-release/story/280900/waxell-announces-quantum-resistant-ai-governance-for-the-agent-era/",
+   "summary": "Waxell이 기업용 AI 에이전트 환경의 보안 강화를 위한 양자 내성 암호 기반 AI 거버넌스 솔루션을 공개했어요.",
+   "keys": [
+    "AI 에이전트",
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
   },
   {
    "date": "2026-12-16",
