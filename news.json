@@ -54,6 +54,60 @@
    "topic": "취약점·패치"
   },
   {
+   "date": "2026-12-18",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "summary": "ServiceNow가 AI 플랫폼 인스턴스에서 원격 코드를 실행할 수 있는 심각한 샌드박스 탈출 취약점을 해결했어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "summary": "1Password는 공격자가 위장 채용 면접을 통해 개발자 토큰을 훔치고 고객 계정 정보를 탈취했다고 밝혔어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "summary": "소닉월이 실제 악용 시도가 포착된 SMA 1000 기기의 치명적인 인증 우회 취약점에 대한 보안 패치를 발표했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Mark Zuckerberg wants big companies to use Muse AI agent, plans enterprise launch for 2027",
+   "source": "India Today on MSN",
+   "url": "https://www.msn.com/en-in/news/other/mark-zuckerberg-wants-big-companies-to-use-muse-ai-agent-plans-enterprise-launch-for-2027/ar-AA2jPoEW",
+   "summary": "메타가 기업용 업무 자동화 시장을 공략하기 위해 비즈니스용 AI 에이전트인 Muse를 선보일 계획이에요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-18",
+   "title": "State Department takes systems offline over potential data breach: Report",
+   "source": "The Hill",
+   "url": "https://thehill.com/policy/technology/6289554-state-department-systems-offline-potential-breach/",
+   "summary": "미국 국무부가 정부 기관을 겨냥한 사이버 침해 시도를 조사하기 위해 내부 시스템 일부를 오프라인으로 전환했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
    "date": "2026-12-17",
    "title": "Advancing frontier cyber defense with Gemini Titanium",
    "source": "Google AI 블로그",
@@ -374,6 +428,30 @@
    "summary": "Waxell이 기업용 AI 에이전트 환경의 보안 강화를 위한 양자 내성 암호 기반 AI 거버넌스 솔루션을 공개했어요.",
    "keys": [
     "AI 에이전트",
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Kiro adds Anthropic’s Claude Fable 5.2 for enterprise coding work",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/kiro-adds-claude-fable-5-2-enterprise/",
+   "summary": "개발 도구 Kiro가 대규모 코딩 작업을 위해 100만 컨텍스트를 지원하는 Claude Fable 5.2를 적용했어요.",
+   "keys": [
+    "Claude"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Demand for AI governance training boomed in 2026",
+   "source": "CIO Dive",
+   "url": "https://www.ciodive.com/news/AI-training-datacamp-cybersecurity-governance/886229/",
+   "summary": "사내 AI 오남용과 보안 우려가 커지면서 직원 대상 AI 거버넌스 교육을 도입하려는 기업 수요가 크게 늘었어요.",
+   "keys": [
     "AI 거버넌스"
    ],
    "section": "main",

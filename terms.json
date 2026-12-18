@@ -1033,6 +1033,32 @@
      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
     }
    ]
+  },
+  {
+   "name": "Claude Fable 5.2",
+   "area": "AI·에이전트",
+   "meaning": "Anthropic 제품군에서 복잡한 다단계 코딩과 대규모 문맥 처리에 특화된 인공지능 모델이에요.",
+   "why": "방대한 코드베이스를 한 번에 검토하고 정밀한 소프트웨어 엔지니어링 작업을 자동화할 때 유용해요.",
+   "added": "2026-12-18",
+   "sources": [
+    {
+     "title": "Kiro adds Anthropic’s Claude Fable 5.2 for enterprise coding work",
+     "url": "https://cryptobriefing.com/kiro-adds-claude-fable-5-2-enterprise/"
+    }
+   ]
+  },
+  {
+   "name": "Muse",
+   "area": "AI·에이전트",
+   "meaning": "Meta가 기업 생산성과 비즈니스 업무 처리를 지원하기 위해 개발 중인 기업용 AI 에이전트예요.",
+   "why": "엔터프라이즈 환경에서 일상 업무를 대행하고 협업을 돕는 차세대 비즈니스 솔루션으로 주목받고 있어요.",
+   "added": "2026-12-18",
+   "sources": [
+    {
+     "title": "Mark Zuckerberg wants big companies to use Muse AI agent, plans enterprise launch for 2027",
+     "url": "https://www.msn.com/en-in/news/other/mark-zuckerberg-wants-big-companies-to-use-muse-ai-agent-plans-enterprise-launch-for-2027/ar-AA2jPoEW"
+    }
+   ]
   }
  ]
 }
