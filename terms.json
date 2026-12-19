@@ -1111,6 +1111,19 @@
      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
     }
    ]
+  },
+  {
+   "name": "MDASH",
+   "area": "보안",
+   "meaning": "개발자가 작성한 소스 코드 내 암호화 구현을 자동으로 검사하고 취약성을 분석해 주는 Microsoft의 정적 분석 도구예요.",
+   "why": "양자 컴퓨팅 위협에 대비해 조직 내 노후 암호 알고리즘을 찾아내고 현대적인 포스트 양자 암호로 원활히 이행하는 데 필요해요.",
+   "added": "2026-12-19",
+   "sources": [
+    {
+     "title": "MDASH helps teams strengthen cryptography in source code",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/"
+    }
+   ]
   }
  ]
 }
