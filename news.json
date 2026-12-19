@@ -132,6 +132,29 @@
    "topic": ""
   },
   {
+   "date": "2026-12-19",
+   "title": "Make space for smarter AI: curate, clean, and optimize your Dataverse data",
+   "source": "Microsoft Power Platform 블로그",
+   "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/12/18/curate-clean-optimize-dataverse-data/",
+   "summary": "AI 에이전트의 효율적인 동작을 위해 Dataverse 데이터를 보관 목적에 맞춰 정리하고 최적화하는 방안을 안내해요.",
+   "keys": [
+    "Power Platform",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Football association reports data breach after cyber incident at site provider",
+   "source": "NL Times",
+   "url": "https://nltimes.nl/2026/12/19/football-association-reports-data-breach-cyber-incident-site-provider",
+   "summary": "네덜란드 축구협회의 웹사이트 위탁 관리 업체가 침해 공격을 받아 120만 회원 관련 데이터가 유출되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
    "date": "2026-12-18",
    "title": "Booking.com warns of third-party breach exposing ID verification data",
    "source": "BleepingComputer",
@@ -451,6 +474,42 @@
    "keys": [],
    "section": "security",
    "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Power Platform Git integration support for Power Pages",
+   "source": "Microsoft Power Platform 블로그",
+   "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/power-platform-git-integration-support-for-power-pages/",
+   "summary": "Power Pages 개발 환경을 Azure DevOps Git 저장소와 연동해 솔루션 소스 관리를 수행하는 기능이 정식 출시되었어요.",
+   "keys": [
+    "Power Platform"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-18",
+   "title": "How IT Leaders Can Lead AI Governance Without Owning Every Ticket",
+   "source": "Forbes",
+   "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/18/how-it-leaders-can-lead-ai-governance-without-owning-every-ticket/",
+   "summary": "IT 리더가 인력 추가 없이도 전사적 AI 거버넌스 체계를 효율적으로 관리할 수 있는 역할 모델과 전략을 제시해요.",
+   "keys": [
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-18",
+   "title": "NOL8 CEO says AI governance stalls at risk sign-off, not compute",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/nol8-jason-brushe-ai-governance-guardrails-interview",
+   "summary": "AI 거버넌스의 실질적인 병목은 연산 성능 한계가 아니라 복잡해지는 가드레일 관리 비용과 위험 승인 절차에 있다고 분석해요.",
+   "keys": [
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
   },
   {
    "date": "2026-12-17",
@@ -797,6 +856,19 @@
    "url": "https://www.ciodive.com/news/AI-training-datacamp-cybersecurity-governance/886229/",
    "summary": "사내 AI 오남용과 보안 우려가 커지면서 직원 대상 AI 거버넌스 교육을 도입하려는 기업 수요가 크게 늘었어요.",
    "keys": [
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Percepture Defines Three Rules AI Agents Need to Clear Before Enterprise Adoption",
+   "source": "Milwaukee Journal Sentinel",
+   "url": "https://www.jsonline.com/press-release/story/281288/percepture-defines-three-rules-ai-agents-need-to-clear-before-enterprise-adoption/",
+   "summary": "기업이 AI 에이전트를 도입하려면 명확한 관리 주체, 완료 정의, 사람의 검토 단계라는 세 가지 기준을 충족해야 한다고 강조해요.",
+   "keys": [
+    "AI 에이전트",
     "AI 거버넌스"
    ],
    "section": "main",
