@@ -125,6 +125,23 @@ class GenerateTest(unittest.TestCase):
             self.run_with(se)
         self.assertEqual(set(calls), {"gemini-3.8-flash"})
 
+    def test_timeout_moves_to_next_model(self):
+        (res, model), calls = self.run_with(lambda m, n: TimeoutError("read timed out") if m == "gemini-3.8-flash" else ok(m))
+        self.assertEqual(calls, ["gemini-3.8-flash", "gemini-flash-latest"])
+
+    def test_budget_stops(self):
+        t = [0]
+
+        def fake(req, timeout=0):
+            t[0] += timeout  # 매번 제한 시간을 다 쓰고 멈춘 것처럼
+            raise TimeoutError("read timed out")
+
+        with mock.patch("urllib.request.urlopen", fake):
+            with self.assertRaises(geminiapi.GeminiError):
+                geminiapi.generate({}, "k", "gemini-a-1", timeout=240, budget=600, lister=lambda k: LIST,
+                                   sleep=lambda s: None, clock=lambda: t[0])
+        self.assertLessEqual(t[0], 600)
+
     def test_all_fail(self):
         with self.assertRaises(geminiapi.GeminiError):
             self.run_with(lambda m, n: http(404))

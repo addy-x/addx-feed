@@ -94,7 +94,7 @@ def gemini(commits):
         "contents": [{"role": "user", "parts": [{"text": json.dumps(commits, ensure_ascii=False)}]}],
     }
     try:
-        res, model = geminiapi.generate(body, key, os.environ.get("GEMINI_MODEL", "").strip(), timeout=120, attempts=3, wait=15)
+        res, model = geminiapi.generate(body, key, os.environ.get("GEMINI_MODEL", "").strip(), timeout=120, attempts=3, wait=15, budget=300)
         txt = "".join(p.get("text", "") for p in res["candidates"][0]["content"]["parts"] if not p.get("thought"))
     except geminiapi.GeminiError as e:
         print(f"Gemini가 답하지 않았어요: {str(e)[:300]}")

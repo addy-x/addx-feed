@@ -255,7 +255,7 @@ def ask():
         "generationConfig": {"responseMimeType": "application/json", "responseSchema": SCHEMA},
     }
     try:
-        res, model = geminiapi.generate(body, key, os.environ.get("GEMINI_MODEL", "").strip(), timeout=240, attempts=4, wait=20)
+        res, model = geminiapi.generate(body, key, os.environ.get("GEMINI_MODEL", "").strip(), timeout=240, attempts=4, wait=20, budget=600)
     except geminiapi.GeminiError as e:
         sys.exit(f"Gemini가 답하지 않았어요: {e}")
     try:
