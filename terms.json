@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
   {
    "name": "Power Platform 개발자 환경 정지 (12월 15일)",
@@ -1135,6 +1135,19 @@
     {
      "title": "Power Platform Git integration support for Power Pages",
      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/power-platform-git-integration-support-for-power-pages/"
+    }
+   ]
+  },
+  {
+   "name": "Claude Code",
+   "area": "AI·에이전트",
+   "meaning": "Anthropic이 개발한 터미널 환경 기반의 자율형 AI 코딩 도구예요. 개발 환경에서 파일 편집, 디버깅, 명령어 실행 등의 작업을 스스로 수행해요.",
+   "why": "개발 환경과 직접 연동되는 AI 에이전트 도구가 널리 쓰이면서 이를 표적으로 삼은 악성코드 유포 공격이 늘고 있어 주의가 필요해요.",
+   "added": "2026-12-20",
+   "sources": [
+    {
+     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+     "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
     }
    ]
   }

@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
+  {
+   "date": "2026-12-20",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "summary": "OpenAI와 Claude Code 등 유명 AI 프로젝트 깃허브 이슈에 가짜 해결책을 달아 악성 파워쉘 명령을 실행시키는 공격이 확산되고 있어요.",
+   "keys": [
+    "Claude"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
   {
    "date": "2026-12-19",
    "title": "FreshBooks takes accounting platform offline after security threat",
@@ -153,6 +165,19 @@
    "keys": [],
    "section": "security",
    "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Google just gave the Gemini app a voice upgrade to make conversations feel more human",
+   "source": "Digital Trends on MSN",
+   "url": "https://www.msn.com/en-us/technology/software/google-just-gave-the-gemini-app-a-voice-upgrade-to-make-conversations-feel-more-human/ar-AA2jX1LF",
+   "summary": "구글이 Gemini 앱의 음성 대화 품질을 높이고 백그라운드에서 멀티태스킹을 맡아 처리할 수 있는 에이전트 기능을 강화했어요.",
+   "keys": [
+    "Gemini",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
   },
   {
    "date": "2026-12-18",
@@ -510,6 +535,42 @@
    ],
    "section": "main",
    "topic": ""
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Is Your Data Safe in Microsoft 365 Copilot? What Stays in Your Tenant, and What You Still Have to Set Up",
+   "source": "Analytics Insight",
+   "url": "https://www.analyticsinsight.net/cybersecurity/is-your-data-safe-in-microsoft-365-copilot-what-stays-in-your-tenant-and-what-you-still-have-to-set-up",
+   "summary": "Microsoft 365 Copilot 도입 기업을 위해 테넌트 내부 데이터 보호 경계와 관리자가 추가로 구성해야 할 필수 보안 통제 항목을 정리했어요.",
+   "keys": [
+    "Microsoft 365 Copilot",
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Public Sector Agentic AI Governance Platform Market 2026-2031 | Set to Hit $44.09 Billion as AI Accountability Fuels 32.22% CAGR",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/public-sector-agentic-ai-governance-150700787.html",
+   "summary": "공공 부문 내 AI의 책임성과 규제 준수 요구가 급증하면서 에이전틱 AI 거버넌스 플랫폼 시장이 가파르게 성장할 것으로 전망돼요.",
+   "keys": [
+    "AI 거버넌스",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-18",
+   "title": "MetLife sat on a data breach for a month, suit alleges",
+   "source": "Insurance Business America",
+   "url": "https://www.insurancebusinessmag.com/us/news/risk-compliance-legal/metlife-sat-on-a-data-breach-for-a-month-suit-alleges-601654.aspx",
+   "summary": "미국 보험사 메트라이프가 데이터 침해 사고를 파악하고도 한 달 넘게 침묵했다는 혐의로 피해 고객들로부터 집단 소송을 당했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
   },
   {
    "date": "2026-12-17",
@@ -1713,219 +1774,6 @@
    ],
    "section": "main",
    "topic": ""
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Microsoft gives Copilot Studio customers until December 23 to preserve real-time AI agent protections",
-   "source": "Computerworld",
-   "url": "https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html",
-   "summary": "코파일럿 스튜디오 실시간 에이전트 보호를 유지하려면 12월 23일까지 온보딩을 변경해야 해요.",
-   "keys": [
-    "Copilot Studio",
-    "AI 에이전트",
-    "AI 거버넌스"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-   "source": "Microsoft 보안 블로그",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-   "summary": "공격자가 인공지능 기반 침투 테스트 도구를 악용함에 따라 에이전트 위협 방어 필요성이 커졌어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Unpatched critical orjson Python library flaws allow code execution",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-   "summary": "파이썬 JSON 처리 라이브러리 orjson에서 임의 코드 실행이 가능한 고위험 취약점이 발견됐어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Data breach hits European airlines including Ryanair and Wizz Air",
-   "source": "Reuters on MSN",
-   "url": "https://www.msn.com/en-us/money/general/data-breach-hits-european-airlines-including-ryanair-and-wizz-air/ar-AA2jo9f7",
-   "summary": "유럽 주요 저가 항공사들의 결제 대행사가 해킹되어 승객 57만 명의 개인정보가 유출됐어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Google rolls out Gemini 4 in Notebook to AI subscribers, touting fewer hallucinations",
-   "source": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/google-gemini-4-notebook-rollout/",
-   "summary": "구글이 노트북 환경에 환각을 대폭 줄이고 인용 정확도를 높인 Gemini 4 모델을 AI 구독자에게 선보였어요.",
-   "keys": [
-    "Gemini"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-12",
-   "title": "$200 Claude Plans Get “$6,000 to $12,000” of API Usage Monthly, per a Podcast Guest. So How Profitable Is Anthropic?",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/ai/articles/200-claude-plans-6-000-175142710.html",
-   "summary": "월 200달러 요금제 가입자가 API 기준 수천 달러에 달하는 사용량을 소진하며 Claude 서비스 채택을 늘리고 있어요.",
-   "keys": [
-    "Claude"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-12",
-   "title": "AI Standards Announces Multi-Cloud AI Governance Platform for Enterprise Systems",
-   "source": "USA TODAY",
-   "url": "https://www.usatoday.com/press-release/story/62383/ai-standards-announces-multi-cloud-ai-governance-platform-for-enterprise-systems/",
-   "summary": "AI Standards가 여러 클라우드 환경에 분산된 AI 활동과 에이전트를 통합 감독하는 거버넌스 플랫폼을 공개했어요.",
-   "keys": [
-    "AI 거버넌스",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-12",
-   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-   "summary": "공격자들이 침투한 ASP.NET 서버에서 장기 접근 권한을 유지하기 위해 ARTEX AI 에이전트를 투입해 내부 키를 탐색했어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-   "summary": "하시코프의 인프라 관리 서비스 HCP Terraform이 침해 사고를 겪고 서비스를 중단한 뒤 피해 고객에게 통보를 진행했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Best Enterprise AI Agent Platforms in 2027: 9 Compared for Data Team",
-   "source": "Analytics Insight",
-   "url": "https://www.analyticsinsight.net/artificial-intelligence/best-enterprise-ai-agent-platforms",
-   "summary": "2027년 엔터프라이즈 AI 에이전트 플랫폼 비교에서 Copilot Studio의 비용 구조와 데이터 팀 활용성이 조명되었어요.",
-   "keys": [
-    "Copilot Studio",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Samsung could be facing a major data breach involving thousands of internal files",
-   "source": "Digital Trends",
-   "url": "https://www.digitaltrends.com/computing/samsung-cyberattack-data-breach/",
-   "summary": "삼성전자가 클라우드 업무 시스템에서 수천 건의 사내 문서가 외부로 유출된 정황을 파악하고 침해 여부를 조사하고 있어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-   "summary": "프론트엔드 도구 Vite의 심각한 취약점을 악용해 Havoc 제어 프레임워크를 심는 공격이 발견되어 주의가 필요해요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
-   "source": "Microsoft 보안 블로그",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-   "summary": "러시아 위협 조직 Secret Blizzard가 메모리에서 C# 코드를 직접 컴파일해 실행하는 윈도우 백도어 ShadowWraith를 사용하고 있어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Czech government shuts down IT systems to contain cyberattack",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-   "summary": "체코 내무부가 강력한 사이버 공격을 탐지하고 선제적 피해 확산을 방지하기 위해 내부 IT 시스템을 긴급 중단했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "FL Studio tells users 'please update' to fix code execution flaw",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "summary": "FL Studio에서 조작된 프로젝트 파일 열람 시 임의 코드가 실행되는 심각한 취약점이 확인되어 긴급 패치 설치가 권고되었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-   "summary": "하드웨어 지갑 Ledger에서 서명 데이터 누적으로 개인키가 노출될 수 있는 결함이 발견되어 자산 이동 및 업데이트가 안내되었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-   "source": "Microsoft 보안 블로그",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-   "summary": "Microsoft가 실제 공격에 악용 중인 ASP.NET과 IIS 취약점을 추적하며 Defender 기반의 탐지 및 보안 패치 적용 지침을 안내했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Anthropic's Amodei: I don't want to train Claude to take away your agency",
-   "source": "CBS News on MSN",
-   "url": "https://www.msn.com/en-us/technology/artificial-intelligence/anthropic-s-amodei-i-don-t-want-to-train-claude-to-take-away-your-agency/ar-AA2jp18s",
-   "summary": "Anthropic CEO는 AI 모델이 위험해지기 전에 개발을 늦추거나 멈춰야 한다고 강조했어요.",
-   "keys": [
-    "Claude",
-    "AI 거버넌스"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-12",
-   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
-   "summary": "GitHub의 연간 버그 바운티 지급액이 AI 보조 도구를 활용한 취약점 발굴 증가에 힘입어 100만 달러에 근접했어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "취약점·패치"
   }
  ]
 }
