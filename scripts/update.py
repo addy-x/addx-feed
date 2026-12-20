@@ -12,6 +12,9 @@ import email.utils, json, os, re, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I로 실행해도 같은 폴더의 geminiapi를 읽게
+import geminiapi
+
 KST = timezone(timedelta(hours=9))
 WORK = "/tmp/addx"
 UA = "Mozilla/5.0 (compatible; addx-feed/1.0; +https://github.com)"
@@ -231,9 +234,6 @@ def ask():
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         sys.exit("GEMINI_API_KEY가 없어요")
-    model = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-3.8-flash"
-    if not re.fullmatch(r"[a-z0-9.\-]+", model):
-        sys.exit("GEMINI_MODEL 이름이 이상해요")
     cands = load(f"{WORK}/candidates.json", [])
     kw = load("keywords.json", {})
     news = load("news.json", {"items": []})
@@ -254,26 +254,10 @@ def ask():
         "contents": [{"role": "user", "parts": [{"text": json.dumps(payload, ensure_ascii=False)}]}],
         "generationConfig": {"responseMimeType": "application/json", "responseSchema": SCHEMA},
     }
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-    data = json.dumps(body, ensure_ascii=False).encode()
-    last = ""
-    for attempt in range(4):
-        req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json", "x-goog-api-key": key})
-        try:
-            with urllib.request.urlopen(req, timeout=240) as r:
-                res = json.load(r)
-            break
-        except urllib.error.HTTPError as e:
-            last = f"{e.code} {e.read()[:400].decode(errors='replace')}".replace(key, "***")
-            if e.code in (429, 500, 503, 504):
-                time.sleep(20 * (attempt + 1))
-                continue
-            sys.exit(f"Gemini가 거절했어요: {last}")
-        except urllib.error.URLError as e:
-            last = str(e.reason)
-            time.sleep(10)
-    else:
-        sys.exit(f"Gemini에 연결하지 못했어요: {last}")
+    try:
+        res, model = geminiapi.generate(body, key, os.environ.get("GEMINI_MODEL", "").strip(), timeout=240, attempts=4, wait=20)
+    except geminiapi.GeminiError as e:
+        sys.exit(f"Gemini가 답하지 않았어요: {e}")
     try:
         txt = "".join(p.get("text", "") for p in res["candidates"][0]["content"]["parts"] if not p.get("thought"))
         answer = json.loads(txt)
@@ -281,7 +265,7 @@ def ask():
         sys.exit(f"Gemini 답을 읽지 못했어요: {type(e).__name__}")
     save(f"{WORK}/answer.json", answer)
     u = res.get("usageMetadata", {})
-    print(f"모델 {model}, 토큰 입력 {u.get('promptTokenCount')} 출력 {u.get('candidatesTokenCount')}")
+    print(f"모델 {geminiapi.used_model(res, model)}, 토큰 입력 {u.get('promptTokenCount')} 출력 {u.get('candidatesTokenCount')}")
 
 
 def clean(s, n):

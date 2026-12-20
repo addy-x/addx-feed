@@ -10,7 +10,7 @@ IT 용어와 IT 뉴스 데이터입니다. 하루 네 번(06:50, 11:50, 17:50, 2
 - `feeds.json`: `{per_feed, max_age_hours, search, feeds: [{name, url}]}`. 기사 후보를 모을 RSS 피드와 키워드 검색 RSS.
 
 ## 자동 갱신
-- `.github/workflows/feed.yml`이 피드와 검색 RSS에서 최근 48시간 기사를 모으고, Gemini(`GEMINI_API_KEY` 시크릿, 모델은 `GEMINI_MODEL` 변수, 기본 `gemini-3.8-flash`)가 키워드에 맞는 기사를 골라 한국어로 요약합니다. Gemini는 후보 번호로만 기사를 가리키므로 없는 주소는 들어가지 않습니다.
+- `.github/workflows/feed.yml`이 피드와 검색 RSS에서 최근 48시간 기사를 모으고, Gemini(`GEMINI_API_KEY` 시크릿, 모델은 아래 "Gemini 모델 고르기")가 키워드에 맞는 기사를 골라 한국어로 요약합니다. Gemini는 후보 번호로만 기사를 가리키므로 없는 주소는 들어가지 않습니다.
 - 새 기사는 `news.json`에, 새 용어는 `terms.json`에 더합니다. 새 용어나 긴급 보안 소식이 있으면 `notify.json`을, 06:50 실행에서는 `digest.json`을 쓰고 디스코드로 보냅니다. 실패하면 디스코드에 한 줄로 알립니다.
 - `GEMINI_API_KEY`가 없으면 피드만 모으고 끝냅니다. 손으로 돌릴 때는 Actions에서 `Gemini 뉴스·용어 갱신`을 실행합니다(`dry_run`은 피드만 확인).
 
@@ -37,3 +37,14 @@ GitHub Actions의 예약 실행은 늦어지거나 빠질 때가 있어서 워�
 `.github/workflows/reminders.yml`의 하루 정리는 `scripts/daywrap.py`가 오늘(한국 시간) addy-x 저장소들의 커밋 메시지 첫 줄을 모아 Gemini에게 짧은 초안을 쓰게 하고 디스코드로 보냅니다. 파일 내용이나 바뀐 코드는 읽지 않고, 자동 갱신 커밋은 빼며, 비밀값처럼 보이는 글자는 가립니다. 이 저장소는 공개라 실행 기록에는 개수만 남깁니다.
 
 비공개 저장소까지 보려면 fine-grained 토큰(저장소 전체, Contents 읽기 전용)을 `ADDX_READ_TOKEN` 시크릿으로 넣습니다. 없으면 공개 저장소만 봅니다.
+
+## Gemini 모델 고르기
+
+새 모델이 나오거나 이름이 바뀌어도 멈추지 않게 `scripts/geminiapi.py`가 아래 순서로 시도합니다. 같은 이름은 한 번만 시도합니다.
+
+1. `GEMINI_MODEL` 변수 값(설정했을 때만)
+2. Gemini 모델 목록에서 고른 최신 안정판 Flash(이름이 정확히 `gemini-<버전>-flash`인 것, lite·tts·preview·latest 등 제외)
+3. 고정 이름 `gemini-3.8-flash`
+4. 별칭 `gemini-flash-latest`(미리보기 모델을 가리킬 수 있어 맨 마지막)
+
+모델 없음(404)이나 재시도해도 안 풀리는 한도·서버 오류면 다음 후보로 넘어가고, API 키 거절(401·403)이나 연결 실패면 바로 멈춥니다. 실제로 쓴 모델은 실행 기록에 `모델 …`으로 남습니다. 시험은 `python3 -I -m unittest discover -s tests`(키·네트워크 필요 없음).

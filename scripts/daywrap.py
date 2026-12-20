@@ -6,6 +6,9 @@
 """
 import datetime as dt, json, os, re, sys, time, urllib.parse, urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I로 실행해도 같은 폴더의 geminiapi를 읽게
+import geminiapi
+
 OWNER = os.environ.get("OWNER", "addy-x")
 KST = dt.timezone(dt.timedelta(hours=9))
 OUT = "/tmp/addx/daywrap.txt"
@@ -86,33 +89,22 @@ def gemini(commits):
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         return None
-    model = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-3.8-flash"
-    if not re.fullmatch(r"[a-z0-9.\-]+", model):
-        return None
     body = {
         "systemInstruction": {"parts": [{"text": RULES}]},
         "contents": [{"role": "user", "parts": [{"text": json.dumps(commits, ensure_ascii=False)}]}],
     }
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-    data = json.dumps(body, ensure_ascii=False).encode()
-    for attempt in range(3):
-        req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json", "x-goog-api-key": key})
-        try:
-            with urllib.request.urlopen(req, timeout=120) as r:
-                res = json.load(r)
-            txt = "".join(p.get("text", "") for p in res["candidates"][0]["content"]["parts"] if not p.get("thought"))
-            u = res.get("usageMetadata", {})
-            print(f"모델 {model}, 토큰 입력 {u.get('promptTokenCount')} 출력 {u.get('candidatesTokenCount')}")
-            return txt.strip() or None
-        except urllib.error.HTTPError as e:
-            print(f"Gemini 응답 {e.code}")
-            if e.code in (429, 500, 503, 504):
-                time.sleep(15 * (attempt + 1))
-                continue
-            return None
-        except (urllib.error.URLError, KeyError, IndexError, json.JSONDecodeError):
-            time.sleep(5)
-    return None
+    try:
+        res, model = geminiapi.generate(body, key, os.environ.get("GEMINI_MODEL", "").strip(), timeout=120, attempts=3, wait=15)
+        txt = "".join(p.get("text", "") for p in res["candidates"][0]["content"]["parts"] if not p.get("thought"))
+    except geminiapi.GeminiError as e:
+        print(f"Gemini가 답하지 않았어요: {str(e)[:300]}")
+        return None
+    except (KeyError, IndexError, TypeError):
+        print("Gemini 답을 읽지 못했어요")
+        return None
+    u = res.get("usageMetadata", {})
+    print(f"모델 {geminiapi.used_model(res, model)}, 토큰 입력 {u.get('promptTokenCount')} 출력 {u.get('candidatesTokenCount')}")
+    return txt.strip() or None
 
 
 def plain(commits):
