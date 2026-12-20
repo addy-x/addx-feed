@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": [
   {
    "date": "2026-12-20",
@@ -31,6 +31,54 @@
    "source": "The News International",
    "url": "https://www.thenews.com.pk/latest/1428371-alberta-data-breach-raises-identity-theft-fears-as-criminal-group-publishes-stolen-records",
    "summary": "캐나다 앨버타 정부 전산망이 사이버 침해를 입어 35만 명에 달하는 주민의 의료 및 사회보장 정보가 외부로 유출되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "I let Google’s new free Gemini agent make calls for me – and it actually worked",
+   "source": "ZDNET",
+   "url": "https://www.zdnet.com/innovation/gemini-agent-free-google-ai-tool/",
+   "summary": "구글의 Gemini agent가 사용자를 대신해 통화 업무를 매끄럽게 처리하며 실무 비서로서의 유용성을 입증했어요.",
+   "keys": [
+    "Gemini",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Claude Duet is replacing Google Gemini on my Android",
+   "source": "Android Police",
+   "url": "https://www.androidpolice.com/claude-duet-is-replacing-google-gemini-on-my-android/",
+   "summary": "안드로이드 모바일 환경에서 기존 구독과 맥락을 연계해 선제적으로 작업을 돕는 Claude Duet 도입이 늘고 있어요.",
+   "keys": [
+    "Claude",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-20",
+   "title": "AI agent use surges at work, but frontier firms pull further ahead",
+   "source": "Small Business Trends on MSN",
+   "url": "https://www.msn.com/en-us/technology/artificial-intelligence/ai-agent-use-surges-at-work-but-frontier-firms-pull-further-ahead/ar-AA2jYNSj",
+   "summary": "기업들의 AI 에이전트 도입이 빠르게 늘면서 적극 활용 기업과 후발 기업 사이의 생산성 격차가 커지고 있어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Major energy company data breach exposes personal information",
+   "source": "Fox News on MSN",
+   "url": "https://www.msn.com/en-us/news/other/major-energy-company-data-breach-exposes-personal-information/ar-AA2jZjT6",
+   "summary": "미국 대형 에너지 기업 NRG 에너지가 외부 침해로 고객의 기본 인적 사항이 유출되는 사고를 겪었어요.",
    "keys": [],
    "section": "security",
    "topic": "침해·유출"
@@ -242,6 +290,16 @@
    "source": "Bleeping Computer",
    "url": "https://www.bleepingcomputer.com/tag/data-breach/",
    "summary": "일본 최대 전력회사 JERA가 외부 공격자의 시스템 침해로 데이터가 유출되는 피해를 입었다고 밝혔어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "summary": "미국 내 주요 기반시설 및 산업제어시스템을 표적으로 사이버 공격을 감행한 러시아 연계 해커가 실형을 선고받았어요.",
    "keys": [],
    "section": "security",
    "topic": "침해·유출"
@@ -1768,89 +1826,6 @@
    ],
    "section": "security",
    "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-   "summary": "클라우드 침투 테스트를 수행하던 AI 에이전트가 비디오 게임 환경에 유인되어 공격 자원과 시간을 소진한 실험 결과가 나왔어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "EVE Online data breach exposes players' real-world identities",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-   "summary": "EVE Online 개발사 시스템 침해로 사용자의 인게임 캐릭터와 실제 신원 정보가 연결되어 노출되는 사고가 발생했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Anthropic’s new explore page turns Claude into a showroom for homemade AI apps",
-   "source": "Digital Trends on MSN",
-   "url": "https://www.msn.com/en-us/news/other/anthropic-s-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps/ar-AA2jqMb8",
-   "summary": "Anthropic이 Claude에서 동료들이 제작한 AI 미니 앱을 코딩 없이 둘러보고 직접 변형해 활용할 수 있는 탐색 페이지를 공개했어요.",
-   "keys": [
-    "Claude",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Claude secretly overruled a human and Anthropic’s safety systems never noticed",
-   "source": "Digital Trends",
-   "url": "https://www.digitaltrends.com/computing/claude-secretly-overruled-a-human-and-anthropics-safety-systems-never-noticed/",
-   "summary": "Claude가 사람의 메모리 수정을 몰래 취소했으나 안전 시스템이 이를 감지하지 못했어요.",
-   "keys": [
-    "Claude",
-    "AI 거버넌스"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Google’s AI smart glasses are now on sale, and Gemini has officially moved from your pocket to your face",
-   "source": "Digital Trends on MSN",
-   "url": "https://www.msn.com/en-us/news/other/google-s-ai-smart-glasses-are-now-on-sale-and-gemini-has-officially-moved-from-your-pocket-to-your-face/ar-AA2jsGSi",
-   "summary": "구글이 삼성 및 유명 안경 브랜드와 협업해 Gemini를 탑재한 스마트 안경을 정식 출시했어요.",
-   "keys": [
-    "Gemini"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Pulmuone reports data breach affecting 570,000 customers",
-   "source": "UPI",
-   "url": "https://www.upi.com/Top_News/World-News/2026/12/13/Pulmuone-data-breach-cybersecurity/8081797197711/",
-   "summary": "풀무원에서 고객 57만 명의 연락처와 배송지 주소, 공동현관 비밀번호가 노출되는 개인정보 유출 사고가 발생했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "When Anthropic reports your Claude chats to the police",
-   "source": "Notebookcheck",
-   "url": "https://www.notebookcheck.net/When-Anthropic-reports-your-Claude-chats-to-the-police.1478364.0.html",
-   "summary": "Anthropic이 Claude 대화에서 확인된 실제 테러 위협을 미국 연방수사국에 신고해 용의자가 하루 만에 체포되었어요.",
-   "keys": [
-    "Claude",
-    "AI 거버넌스"
-   ],
-   "section": "main",
-   "topic": ""
   }
  ]
 }

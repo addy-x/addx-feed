@@ -1,76 +1,76 @@
 {
- "id": "2026-12-19-digest",
- "date": "2026-12-19",
+ "id": "2026-12-21-digest",
+ "date": "2026-12-21",
  "items": [
   {
-   "title": "Google, 속도와 가성비 높인 차세대 AI 모델 'Gemini Helium' 공개",
-   "summary": "Google이 기존 Hydrogen 모델을 대체하는 새 AI 모델 Gemini Helium을 선보였어요. 이전보다 코딩 속도가 훨씬 빠르고 API 비용도 크게 낮아졌어요. 대규모 에이전트를 병렬로 띄워 복잡한 작업을 자동화하는 환경에 맞추어 설계되었어요.",
-   "source": "CNBC on MSN",
-   "url": "https://www.msn.com/en-us/news/other/google-launches-gemini-helium-ai-model-that-can-cut-coding-costs/vi-AA2jSot5",
-   "tag": "Gemini"
-  },
-  {
-   "title": "오픈소스 AI 게이트웨이 'LiteLLM', 관리자 탈취 및 API 키 유출 취약점 발견",
-   "summary": "오픈소스 AI 프록시 LiteLLM에서 관리자 권한을 탈취당할 수 있는 치명적인 보안 결함들이 공개되었어요. 유효한 키 하나만 있으면 프록시 마스터 키와 연동된 각종 AI 모델 제공사의 비밀 키까지 유출될 위험이 있어요. 게이트웨이를 운영하는 기업은 즉각 최신 버전으로 업데이트해야 해요.",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "tag": "AI 에이전트"
-  },
-  {
-   "title": "Microsoft 365 Copilot, 맞춤형 답변 생성을 위해 Edge 브라우징 기록 활용 예정",
-   "summary": "Microsoft 365 Copilot이 사용자의 Edge 웹 브라우징 기록과 방문 페이지 내용을 분석해 개인화된 답변을 제공할 예정이에요. 관리자 설정과 사용자 동의를 거쳐 작동하도록 제어 기능이 함께 제공돼요. 업무 맥락에 맞는 정확한 결과를 얻을 수 있지만 사내 데이터 통제 정책도 함께 점검해야 해요.",
-   "source": "Windows Report on MSN",
-   "url": "https://www.msn.com/en-xl/news/other/microsoft-365-copilot-will-soon-use-edge-browsing-history-and-page-content-to-personalize-responses/ar-AA2jRHQ3",
-   "tag": "Microsoft 365 Copilot"
-  },
-  {
-   "title": "팔로알토 네트웍스, AI 에이전트 보안 강화를 위해 클러치 시큐리티 인수",
-   "summary": "팔로알토 네트웍스가 AI 에이전트 식별 및 계정 보호 기술을 보유한 스타트업 클러치 시큐리티 인수를 확정했어요. 이번 인수를 통해 보안 플랫폼 내 에이전트 관리와 통제 역량을 대폭 강화할 방침이에요. 기업 내 자율 에이전트 도입이 늘어나면서 관련 거버넌스 시장 선점에 나선 것으로 보여요.",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-   "tag": "AI 에이전트"
-  },
-  {
-   "title": "Anthropic, Claude가 도출한 270건의 생물학 가설 공개 및 대규모 검증 지원",
-   "summary": "Anthropic이 Claude가 분석해 낸 270건의 잠재적 생물학 발견 가설을 오픈 카탈로그 형태로 공개했어요. 현재 실제 실험 검증을 통과한 가설은 소수여서 학술 및 비영리 연구소의 후속 검증을 위해 최대 1억 달러 연구비를 지원하기로 했어요. AI를 활용한 기초 과학 연구의 신뢰성 검증 작업이 본격화되고 있어요.",
-   "source": "Tech Times on MSN",
-   "url": "https://www.msn.com/en-us/news/other/anthropic-posts-270-claude-biology-conjectures-only-four-have-lab-support-three-from-older-models/ar-AA2jRfEw",
+   "title": "OpenAI Codex 및 Claude Code 이슈 악용한 악성코드 유포 주의",
+   "summary": "공격자들이 주요 오픈소스 프로젝트 버그 제보 댓글에 가짜 해결책을 달아 파워셸 명령어 실행을 유도하고 있어요. Anthropic의 Claude Code와 OpenAI 저장소 이용자도 표적이 되었으므로 검증되지 않은 코드는 실행하지 말아야 해요.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
    "tag": "Claude"
   },
   {
-   "title": "Node.js 26 버전 내장 JSON.parse 함수서 원격 코드 실행 취약점 확인",
-   "summary": "Node.js 26 버전에 탑재된 JSON.parse() 함수에서 인증 없이 원격으로 코드를 실행할 수 있는 치명적 결함이 보고되었어요. 악의적인 JSON 데이터를 수신하기만 해도 서버가 다운되거나 내부 명령어가 실행될 위험이 있어요. Node.js 보안팀이 문제를 재현하고 대응에 나선 만큼 관련 환경의 빠른 조치가 필요해요.",
+   "title": "구글, 단일 TCP 연결로 악용 가능한 리눅스 커널 취약점 증명",
+   "summary": "프로젝트 제로 연구팀이 MPTCP 설정이 꺼진 일반 TCP 연결 환경에서도 리눅스 커널의 중대 취약점을 유발할 수 있음을 규명했어요. 다중 경로 기능을 비활성화해도 위험에 노출될 수 있어 관련 서버들의 신속한 커널 패치가 권장돼요.",
    "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
    "tag": "보안·해킹"
   },
   {
-   "title": "브로드컴, VMware 가상머신 탈출 및 임의 코드 실행 취약점 대거 패치",
-   "summary": "브로드컴이 ESX, vCenter, 워크스테이션 등 VMware 핵심 제품군을 대상으로 13건의 보안 취약점을 패치했어요. 이 중 일부는 가상머신 격리를 뚫고 호스트 시스템에서 권한을 탈취할 수 있는 치명적인 위험도를 지녔어요. 전체 인프라 침해로 직결될 수 있는 만큼 신속한 보안 업데이트 적용이 권고돼요.",
+   "title": "Meta Muse 사칭 악성 앱 5종, 2차 인증 우회해 소셜 계정 탈취",
+   "summary": "애플 앱스토어에 정식 등록되었던 Meta Muse 사칭 앱들이 다중 인증을 우회하고 사용자 소셜 계정을 가로채 온 사실이 드러났어요. 공식 배포처에서 내려받은 AI 앱이라도 불필요한 로그인 정보나 권한을 요구할 경우 각별히 주의해야 해요.",
    "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "tag": "AI 에이전트"
+  },
+  {
+   "title": "Mitel 통신 플랫폼 취약점 8종 실제 공격 악용 확인 및 패치 권고",
+   "summary": "원격 코드 실행을 포함한 Mitel MiCollab의 취약점들이 실제 해킹 공격에 활용되면서 미 보안당국이 긴급 조치를 명령했어요. 통신 인프라가 장악되면 사내망 전반이 위협받을 수 있으므로 운영팀은 최신 업데이트를 서둘러 적용해야 해요.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
    "tag": "보안·해킹"
   },
   {
-   "title": "1Password 브라우저 확장 프로그램, 사이드 채널 통해 금고 데이터 유출 위험 노출",
-   "summary": "1Password 브라우저 확장 프로그램의 기본 설정 환경에서 사용자 계정 정보가 유출될 수 있는 취약점이 발견되었어요. 마스터 비밀번호로 금고가 열려 있을 때 방문한 웹사이트로 이메일, 이름, 카드 정보 등이 샐 수 있어요. 안전을 위해 자동 채우기 옵션과 확장 프로그램 보안 설정을 재검토해야 해요.",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "title": "구글 Gemini agent, 사용자 대신 실제 통화 및 외부 일정 처리",
+   "summary": "구글이 선보인 Gemini agent가 사용자의 요청을 받아 직접 전화를 걸고 외부 업무를 완수하는 능력을 보여주었어요. 단순 대화형 비서를 넘어 외부 시스템과 상호작용하며 실질적인 행동을 대행하는 에이전트 환경이 현실화되고 있어요.",
+   "source": "ZDNET",
+   "url": "https://www.zdnet.com/innovation/gemini-agent-free-google-ai-tool/",
+   "tag": "Gemini"
+  },
+  {
+   "title": "Anthropic, 차세대 거대언어모델 사전학습 연구에 Claude 사용 금지",
+   "summary": "Anthropic이 안전 기준을 강화하며 차기 모델부터 타사 LLM의 기초 사전학습 연구에 Claude를 활용하지 못하도록 차단하기로 했어요. 이에 대해 AI 발전의 투명성과 경쟁을 저해한다는 업계의 반발과 우려 섞인 목소리도 커지고 있어요.",
+   "source": "CNBC on MSN",
+   "url": "https://www.msn.com/en-us/technology/artificial-intelligence/anthropic-will-block-using-claude-to-pretrain-new-ai-models/ar-AA2jZCJ8",
+   "tag": "Claude"
+  },
+  {
+   "title": "모바일 환경에 능동형 비서로 자리 잡는 Claude Duet",
+   "summary": "안드로이드 생태계에서 Claude Duet을 통해 기존 구독과 작업 맥락을 그대로 유지하며 다양한 작업을 처리하는 방식이 주목받고 있어요. 사용자 지시를 기다리기만 하던 기존 형태에서 벗어나 상황에 맞춰 선제적으로 대응하는 흐름이 강화되고 있어요.",
+   "source": "Android Police",
+   "url": "https://www.androidpolice.com/claude-duet-is-replacing-google-gemini-on-my-android/",
+   "tag": "Claude"
+  },
+  {
+   "title": "기업 내 AI 에이전트 도입 급증과 조직 간 생산성 양극화",
+   "summary": "일상 업무에 AI 에이전트를 도입하는 기업이 폭발적으로 늘면서 실무 활용 능숙도에 따른 생산성 격차가 벌어지고 있어요. 전문가들은 소규모 기업일수록 반복적이고 정형화된 업무부터 단계적으로 에이전트를 시험 적용할 것을 조언해요.",
+   "source": "Small Business Trends on MSN",
+   "url": "https://www.msn.com/en-us/technology/artificial-intelligence/ai-agent-use-surges-at-work-but-frontier-firms-pull-further-ahead/ar-AA2jYNSj",
+   "tag": "AI 에이전트"
+  },
+  {
+   "title": "Acronis cPanel 백업 플러그인 취약점 노린 표적 공격 확인",
+   "summary": "리눅스 호스팅 서버에서 널리 쓰이는 Acronis 백업 플러그인에서 로컬 권한 상승 취약점이 발견되어 악용되기 시작했어요. 서버 관리자 권한을 빼앗길 수 있는 위험이 크기 때문에 영향받는 시스템의 즉각적인 패치가 필요해요.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
    "tag": "보안·해킹"
   },
   {
-   "title": "코나미 일본 온라인 스토어 침해로 220만 명 이상 고객 정보 유출 우려",
-   "summary": "일본 게임사 코나미의 공식 온라인 상점이 외부 해킹 공격을 받아 대규모 계정 정보가 노출되었어요. 침해된 계정 규모는 약 224만 건에 달하며 민감한 고객 개인정보가 유출되었을 가능성이 제기되었어요. 현지 보안 당국과 협력해 피해 범위 파악 및 보안 조치가 진행 중이에요.",
-   "source": "Beebom",
-   "url": "https://beebom.com/konami-online-japan-store-breach-hits-over-2-million-accounts/",
+   "title": "미국 에너지 인프라 제어망 공격에 가담한 러시아 해커 실형",
+   "summary": "미국 내 석유 및 가스 설비 등 주요 산업제어시스템을 해킹하려던 국가 배후 해킹 조직의 일원이 장기 징역형을 선고받았어요. 사회 기반시설을 겨냥한 사이버 위협이 현실화됨에 따라 법적 처벌과 보안 기준이 한층 엄격해지고 있어요.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
    "tag": "보안·해킹"
-  },
-  {
-   "title": "레파리오, AI 거버넌스 및 정보 보안 표준 ISO/IEC 42001 인증 취득",
-   "summary": "데이터 및 법률 서비스 기업 레파리오가 AI 거버넌스 국제 표준인 ISO/IEC 42001 인증을 완료했어요. 단일 관리 체계를 통해 고객 데이터 보호와 책임 있는 AI 활용 방침을 엄격히 규정했어요. AI 에이전트와 도구를 업무에 도입하는 기업들의 컴플라이언스 기준 준수 사례가 늘고 있어요.",
-   "source": "The Des Moines Register",
-   "url": "https://www.desmoinesregister.com/press-release/story/165691/repario-achieves-iso-iec-42001-certification-spanning-ai-governance-and-information-security/",
-   "tag": "AI 거버넌스"
   }
  ]
 }
