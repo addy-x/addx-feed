@@ -227,6 +227,26 @@
    "topic": ""
   },
   {
+   "date": "2026-12-19",
+   "title": "AT&T agrees to $59 million multistate settlement over two data breaches",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/articles/t-agrees-59-million-multistate-170000606.html",
+   "summary": "AT&T가 과거 발생한 두 건의 대규모 데이터 유출 사건을 해결하기 위해 5,900만 달러 규모의 합의에 도달했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Latest Data Breach news",
+   "source": "Bleeping Computer",
+   "url": "https://www.bleepingcomputer.com/tag/data-breach/",
+   "summary": "일본 최대 전력회사 JERA가 외부 공격자의 시스템 침해로 데이터가 유출되는 피해를 입었다고 밝혔어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
    "date": "2026-12-18",
    "title": "Booking.com warns of third-party breach exposing ID verification data",
    "source": "BleepingComputer",
