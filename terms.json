@@ -1150,6 +1150,19 @@
      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
     }
    ]
+  },
+  {
+   "name": "Gemma 4",
+   "area": "AI·에이전트",
+   "meaning": "Google이 연구와 개발을 위해 배포하는 차세대 경량 오픈형 AI 모델 시리즈예요.",
+   "why": "대규모 클라우드 모델을 보완해 온디바이스 환경에서 자율 에이전트 기능을 가볍게 구동하는 핵심 기반이 되기 때문이에요.",
+   "added": "2026-12-20",
+   "sources": [
+    {
+     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    }
+   ]
   }
  ]
 }

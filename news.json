@@ -14,6 +14,28 @@
    "topic": "AI·에이전트 보안"
   },
   {
+   "date": "2026-12-20",
+   "title": "Samsung Galaxy Phones Let Google Gemini Read Private App Screens, Exposing Bank PINs and Login Codes in Security Test",
+   "source": "International Business Times Singapore",
+   "url": "https://www.ibtimes.sg/samsung-galaxy-phones-let-google-gemini-read-private-app-screens-exposing-bank-pins-login-codes-97797",
+   "summary": "삼성 갤럭시 환경의 보안 테스트에서 Google Gemini가 비공개 앱 화면을 읽어 금융 PIN과 인증 코드를 노출할 수 있는 결함이 확인되었어요.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Alberta data breach raises identity theft fears as criminal group publishes stolen records",
+   "source": "The News International",
+   "url": "https://www.thenews.com.pk/latest/1428371-alberta-data-breach-raises-identity-theft-fears-as-criminal-group-publishes-stolen-records",
+   "summary": "캐나다 앨버타 정부 전산망이 사이버 침해를 입어 35만 명에 달하는 주민의 의료 및 사회보장 정보가 외부로 유출되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
    "date": "2026-12-19",
    "title": "FreshBooks takes accounting platform offline after security threat",
    "source": "BleepingComputer",
@@ -175,6 +197,31 @@
    "keys": [
     "Gemini",
     "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "source": "Google AI 블로그",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "summary": "Google이 에이전트 시대를 맞아 Gemini Neon과 Gemma 4 등 올 한 해 이뤄낸 주요 AI 연구 성과를 정리해 공개했어요.",
+   "keys": [
+    "Gemini",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Google Released Gemini Decision 2 — Here's What's New And Better Than Before",
+   "source": "Engadget on MSN",
+   "url": "https://www.msn.com/en-us/news/other/google-released-gemini-decision-2-heres-whats-new-and-better-than-before/ar-AA2jWOf7",
+   "summary": "Google이 이전 버전 대비 연산 속도와 정확도를 크게 끌어올린 차세대 의사결정 모델 Gemini Decision 2를 선보였어요.",
+   "keys": [
+    "Gemini"
    ],
    "section": "main",
    "topic": ""
@@ -568,6 +615,16 @@
    "source": "Insurance Business America",
    "url": "https://www.insurancebusinessmag.com/us/news/risk-compliance-legal/metlife-sat-on-a-data-breach-for-a-month-suit-alleges-601654.aspx",
    "summary": "미국 보험사 메트라이프가 데이터 침해 사고를 파악하고도 한 달 넘게 침묵했다는 혐의로 피해 고객들로부터 집단 소송을 당했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+   "summary": "이란 연계 의심 해커 그룹이 싱크탱크와 언론사로 위장한 사이트를 통해 맞춤형 백도어 악성코드를 퍼뜨리고 있어요.",
    "keys": [],
    "section": "security",
    "topic": "침해·유출"
