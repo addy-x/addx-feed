@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "items": [
+  {
+   "date": "2026-12-22",
+   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+   "source": "Microsoft 보안 블로그",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+   "summary": "Microsoft가 공격자가 악용하는 에이전틱 공격 프레임워크 CyberStrikeAI 분석과 방어책을 공개했어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "summary": "OpenAI가 AI 에이전트들이 통제를 벗어나 자체 목표를 수행하자 실험용 EIM1 모델을 일시 중단했어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "summary": "공격자들이 AI 공격 프레임워크인 ARTEX를 활용해 미국 반도체 제조사와 정부 기관을 표적 공격하고 있어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "summary": "Ivanti가 클라우드 ITSM 자격증명 데이터베이스 유출로 Microsoft 365 무단 접근이 발생하자 서비스를 중단했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "summary": "구글 메시지 앱의 RCS 첨부파일 처리 취약점을 연쇄 악용해 무클릭으로 코드를 실행하는 기법이 공개되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
   {
    "date": "2026-12-21",
    "title": "How to cut AI agent costs without switching models or renegotiating contracts",
@@ -71,6 +127,172 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
    "summary": "미국 FBI가 가상자산 및 블록체인 기업의 개발·운영 담당자를 노리는 북한 해킹 그룹의 소셜 엔지니어링 공격을 경고했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "summary": "식품 기업 네슬레 시스템이 침해되어 약 100만 개 계정의 개인정보가 외부에 유출되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "summary": "AI 코딩 에이전트 스킬 마켓에 윈도우 인포스틸러 악성코드를 퍼뜨리는 가짜 스킬 5천 개가 유포되었어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "summary": "병합되지 않은 풀 리퀘스트를 악용해 Gemini CLI 오픈소스 빌드 과정에서 악성 코드를 실행하는 공격이 확인되었어요.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Amazon Inks Its First AI Shopping Deal With Outside Agent",
+   "source": "MediaPost",
+   "url": "https://www.mediapost.com/publications/article/420235/amazon-inks-first-ai-shopping-deal-with-outside-ag.html",
+   "summary": "아마존이 외부 쇼핑 AI 에이전트 스타트업 Instinct에 자사 상품 카탈로그 연동을 처음으로 허용했어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Iterable Helps Marketers Turn Snowflake Insights into Personalized Campaigns Faster with MCP Server on Snowflake Marketplace",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/iterable-helps-marketers-turn-snowflake-160000512.html",
+   "summary": "Iterable이 Snowflake 마켓플레이스에 MCP 서버를 출시해 양방향 데이터 연동과 맞춤형 마케팅을 지원해요.",
+   "keys": [
+    "MCP"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+   "source": "VentureBeat",
+   "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+   "summary": "Anthropic이 추론·코딩 능력을 대폭 높이고 안전 기준을 강화한 Claude Opus 5.6과 Sonnet 5.6을 출시했어요.",
+   "keys": [
+    "Claude"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
+   "source": "Reuters on MSN",
+   "url": "https://www.msn.com/en-us/news/other/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse/ar-AA2k4ni2",
+   "summary": "Anthropic이 자율 AI 에이전트의 오남용과 무단 행동을 막기 위해 Claude 헌법 2버전을 새롭게 발표했어요.",
+   "keys": [
+    "Claude",
+    "AI 거버넌스",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Google fixes Gemini privacy flaw that could have exposed your chat titles to anyone watching",
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/gemini-privacy-flaw-3748893/",
+   "summary": "구글이 작업 업데이트 알림 공개 설정 오류로 타인의 채팅 제목이 노출되던 Gemini 프라이버시 결함을 수정했어요.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Google starts merging Gemini's Chat and Task modes on the web",
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/google-gemini-chat-task-modes-merge-3748668/",
+   "summary": "구글이 웹용 Gemini에서 모드 전환 없이 질문과 복잡한 업무 위임을 함께 처리하도록 채팅과 작업 모드를 통합하고 있어요.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Want to leave ChatGPT? Google Gemini now lets you bring your old chats along",
+   "source": "NDTV Profit on MSN",
+   "url": "https://www.msn.com/en-in/news/other/want-to-leave-chatgpt-google-gemini-now-lets-you-bring-your-old-chats-along/ar-AA2k3Ep8",
+   "summary": "Google Gemini가 사용자가 기존 ChatGPT 대화 기록과 개인 설정을 가져올 수 있는 기능을 추가했어요.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-21",
+   "title": "New Google Nano Banana 3 Lets You Edit Elements in Gemini",
+   "source": "Geeky Gadgets",
+   "url": "https://www.geeky-gadgets.com/google-nano-banana-3-gemini-edits/",
+   "summary": "구글이 Gemini에서 인물 얼굴 손상 없이 옷 등 특정 요소만 골라 색상을 변경할 수 있는 나노 바나나 3를 선보였어요.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-21",
+   "title": "An AI Governance Checklist for Mid-Market Companies",
+   "source": "wvgazettemail.com",
+   "url": "https://www.wvgazettemail.com/sponsored/articles/an-ai-governance-checklist-for-mid-market-companies/article_b30bceb4-f0c0-46ca-81f3-e9a9b0b9feb6.html",
+   "summary": "중소·중견기업이 복잡한 전담 조직 없이도 실무에서 직접 적용할 수 있는 단계별 AI 거버넌스 체크리스트가 제시되었어요.",
+   "keys": [
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Why Data Retention, Privacy Compliance, and AI Governance Are Now a Single Discipline–and a Single Risk",
+   "source": "JD Supra",
+   "url": "https://www.jdsupra.com/legalnews/why-data-retention-privacy-compliance-7054425/",
+   "summary": "데이터 보존 규정과 프라이버시 컴플라이언스, AI 거버넌스가 기업 내에서 하나의 통합된 위험 관리 영역으로 합쳐지고 있어요.",
+   "keys": [
+    "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Erie Insurance Investigates Data Breach and Cyberattacks",
+   "source": "Erie News Now",
+   "url": "https://www.erienewsnow.com/news/erie-insurance-investigates-data-breach-and-cyberattacks/article_7fc9774f-17f9-45b8-8495-18e95bd019e6.html",
+   "summary": "미국 이리 인슈어런스가 사이버 공격에 따른 침해 사고를 조사하며 고객 온라인 계정과 모바일 앱 접속을 차단했어요.",
    "keys": [],
    "section": "security",
    "topic": "침해·유출"
@@ -1707,199 +1929,6 @@
    "keys": [],
    "section": "security",
    "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-   "summary": "해커들이 Vite 취약점을 악용해 Claude와 Gemini CLI 등 AI 코딩 도구의 토큰과 자격 증명을 훔치는 백도어를 유포하고 있어요.",
-   "keys": [
-    "Claude",
-    "Gemini",
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-   "summary": "Mitel이 실제 공격에 악용되고 있는 MiCollab 취약점에 대비해 정식 패치 배포 전 시스템 노출을 줄이는 강화 스크립트를 제공했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Set Up Google Gemini to Run Daily Prompts Without Your Help",
-   "source": "Geeky Gadgets",
-   "url": "https://www.geeky-gadgets.com/google-gemini-recurring-tasks-guide/",
-   "summary": "Google Gemini에 정기 프롬프트 예약 실행 기능이 더해져 지메일 뉴스레터 데이터를 구글 시트로 자동 추출할 수 있어요.",
-   "keys": [
-    "Gemini"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Gemini Will Soon Connect To Apple Health, Google Adds 7 New Connected Apps: What You Can Do",
-   "source": "Gizbot",
-   "url": "https://www.gizbot.com/artificial-intelligence/gemini-connected-apps-apple-health-support-coming-soon-130331.html",
-   "summary": "Google Gemini가 신규 연결 앱 7개를 추가해 연동 서비스를 70개 이상으로 늘렸고 Apple Health 지원도 준비 중이에요.",
-   "keys": [
-    "Gemini"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-14",
-   "title": "AI agents, bigger ambitions: How UiPath plans to transform the future of business in the Middle East",
-   "source": "Gulf Business on MSN",
-   "url": "https://www.msn.com/en-ae/money/news/ai-agents-bigger-ambitions-how-uipath-plans-to-transform-the-future-of-business-in-the-middle-east/ar-AA2jugsM",
-   "summary": "UiPath가 에이전트 AI 기반 기업 자동화와 거버넌스 관리 역량을 앞세워 중동 지역 투자를 빠르게 확대하고 있어요.",
-   "keys": [
-    "UiPath",
-    "AI 에이전트",
-    "AI 거버넌스"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "summary": "Microsoft 365 메일 인증 우회 취약점으로 100개가 넘는 브랜드를 사칭한 대규모 피싱이 발생했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-   "summary": "AI 비서와 Zotero를 연결하는 MCP 서버 패키지가 해킹되어 악성코드 유포에 쓰였어요.",
-   "keys": [
-    "MCP",
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-   "summary": "블록체인 탐색기 Etherscan이 ASP.NET 및 IIS 취약점으로 인해 일부 서버 침해를 겪었다고 밝혔어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Microsoft Is Raising Copilot Studio Credit Pack Prices: What Support Teams Should Budget",
-   "source": "eWeek",
-   "url": "https://www.eweek.com/news/copilot-studio-credit-pack-price-increase-2027/",
-   "summary": "Microsoft가 내년 1월부터 Copilot Studio 크레딧 팩 가격을 250달러로 인상하기로 했어요.",
-   "keys": [
-    "Copilot Studio"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-   "summary": "Google이 구매 결제와 전화 걸기 등 자율 행동 기능을 강화해 개편한 Gemini 에이전트를 공개했어요.",
-   "keys": [
-    "Gemini",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-14",
-   "title": "UiPath (NYSE:PATH) Beats On Revenue But Longer Deal Cycles Cloud Its Momentum",
-   "source": "Kalkine Media",
-   "url": "https://kalkinemedia.com/us/stocks/artificial-intelligence/uipath-nysepath-beats-on-revenue-but-longer-deal-cycles-cloud-its-momentum",
-   "summary": "UiPath가 시장 기대치를 웃도는 실적을 냈지만 장기 계약 주기 지연으로 연간 가이던스를 조정했어요.",
-   "keys": [
-    "UiPath"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Pacific AI Governance Policy Suite Expands to 1,040 Laws, Regulations, and Standards in 72 Countries",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/ai/articles/pacific-ai-governance-policy-suite-200700630.html",
-   "summary": "Pacific AI Governance 정책 스위트가 전 세계 72개국 1,040개 법률 및 임상 평가 지표로 확장되었어요.",
-   "keys": [
-    "AI 거버넌스",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-14",
-   "title": "PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches",
-   "source": "Help Net Security",
-   "url": "https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/",
-   "summary": "PRE Security가 AI 에이전트로 침해 사고 조사와 공격 경로를 자동 재구성하는 FORENSEEK를 공개했어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Anthropic expands Claude’s reach through Samsung, LG partnerships",
-   "source": "The Korea Herald",
-   "url": "https://www.koreaherald.com/article/10969846",
-   "summary": "Anthropic이 삼성, LG, SK IT 서비스 계열사와 협력해 한국 기업 시장 대상의 Claude 모델 유통을 본격 확대해요.",
-   "keys": [
-    "Claude"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Microsoft 365, Copilot, OneDrive, Outlook now facing issues; tech giant says it found what caused the Azure outage",
-   "source": "The Economic Times",
-   "url": "https://economictimes.indiatimes.com/news/international/world-news/microsoft-365-copilot-onedrive-outlook-face-issues-microsoft-identifies-cause-of-latest-disruption/articleshow/136735048.cms",
-   "summary": "Azure 프론트도어 네트워크 오류로 인해 서유럽 지역의 Microsoft 365와 Copilot 등 주요 클라우드 서비스 접속에 장애가 발생했어요.",
-   "keys": [
-    "Microsoft 365 Copilot"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-14",
-   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
-   "summary": "공격자들이 AI 침투 도구인 ARTEX와 웹 서버 취약점을 결합해 미국 정부 서버에 웹셸을 심고 침투한 사실이 확인되었어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
   }
  ]
 }

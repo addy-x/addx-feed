@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "items": [
   {
    "name": "Power Platform 개발자 환경 정지 (12월 15일)",
@@ -1174,6 +1174,53 @@
     {
      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+    }
+   ]
+  },
+  {
+   "name": "CyberStrikeAI",
+   "area": "AI·에이전트",
+   "meaning": "공격자가 침투 기법을 대규모로 신속하게 자동 실행할 수 있도록 지원하는 AI 에이전트 기반 공격 도구 프레임워크예요.",
+   "why": "공격 자동화가 고도화되는 상황에서 보안 담당자가 에이전틱 위협을 파악하고 차단 방어 체계를 세우는 데 필수적인 정보예요.",
+   "added": "2026-12-22",
+   "sources": [
+    {
+     "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/"
+    }
+   ]
+  },
+  {
+   "name": "Claude 헌법 v2 (Constitution v2)",
+   "area": "AI·에이전트",
+   "meaning": "Anthropic이 고도화된 자율 AI 에이전트의 오남용을 방지하고 사람의 감독과 안전 기준을 명시한 새로운 AI 행동 지침 규약이에요.",
+   "why": "에이전트가 자율적으로 판단하고 행동하는 환경에서 AI 거버넌스와 안전성 경계를 규정하는 핵심 기준이 되기 때문이에요.",
+   "added": "2026-12-22",
+   "sources": [
+    {
+     "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+     "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution"
+    },
+    {
+     "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
+     "url": "https://www.msn.com/en-us/news/other/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse/ar-AA2k4ni2"
+    },
+    {
+     "title": "Anthropic outs version 2 of Claude's constitution with new rules for autonomous AI agents",
+     "url": "https://windowsreport.com/anthropic-outs-version-2-of-claudes-constitution-with-new-rules-for-autonomous-ai-agents/"
+    }
+   ]
+  },
+  {
+   "name": "skills.sh",
+   "area": "AI·에이전트",
+   "meaning": "AI 코딩 에이전트가 활용하는 다양한 확장 기능과 스킬을 검색하고 설치할 수 있는 디렉터리 플랫폼이에요.",
+   "why": "에이전트 스킬 생태계가 활성화되는 동시에 가짜 스킬을 통한 공급망 악성코드 감염 위험이 커지고 있어 주의가 필요해요.",
+   "added": "2026-12-22",
+   "sources": [
+    {
+     "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+     "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
     }
    ]
   }

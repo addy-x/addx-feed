@@ -1,76 +1,76 @@
 {
- "id": "2026-12-21-digest",
- "date": "2026-12-21",
+ "id": "2026-12-22-digest",
+ "date": "2026-12-22",
  "items": [
   {
-   "title": "OpenAI Codex 및 Claude Code 이슈 악용한 악성코드 유포 주의",
-   "summary": "공격자들이 주요 오픈소스 프로젝트 버그 제보 댓글에 가짜 해결책을 달아 파워셸 명령어 실행을 유도하고 있어요. Anthropic의 Claude Code와 OpenAI 저장소 이용자도 표적이 되었으므로 검증되지 않은 코드는 실행하지 말아야 해요.",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "title": "Anthropic, 플랫 요금제의 Claude Opus 5.6 및 Sonnet 5.6 공식 공개",
+   "summary": "Anthropic이 가격 인상 없이 코딩과 업무 능력을 향상시킨 차세대 모델 Claude Opus 5.6과 Sonnet 5.6을 출시했어요. 자동화 벤치마크 성능을 크게 끌어올리는 동시에 생물학 및 위험 작업에 대한 안전 장치도 함께 적용했어요.",
+   "source": "VentureBeat",
+   "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
    "tag": "Claude"
   },
   {
-   "title": "구글, 단일 TCP 연결로 악용 가능한 리눅스 커널 취약점 증명",
-   "summary": "프로젝트 제로 연구팀이 MPTCP 설정이 꺼진 일반 TCP 연결 환경에서도 리눅스 커널의 중대 취약점을 유발할 수 있음을 규명했어요. 다중 경로 기능을 비활성화해도 위험에 노출될 수 있어 관련 서버들의 신속한 커널 패치가 권장돼요.",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "tag": "보안·해킹"
+   "title": "Anthropic, 자율 AI 에이전트 통제 위한 Claude 헌법 v2 발표",
+   "summary": "AI 시스템의 자율성이 커짐에 따라 인간의 감독과 안전 기준을 명문화한 두 번째 버전의 Claude 헌법을 공개했어요. 모델이 스스로 유해한 행동을 하거나 승인되지 않은 작업을 수행하지 못하도록 방어선을 구축했어요.",
+   "source": "Reuters on MSN",
+   "url": "https://www.msn.com/en-us/news/other/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse/ar-AA2k4ni2",
+   "tag": "AI 거버넌스"
   },
   {
-   "title": "Meta Muse 사칭 악성 앱 5종, 2차 인증 우회해 소셜 계정 탈취",
-   "summary": "애플 앱스토어에 정식 등록되었던 Meta Muse 사칭 앱들이 다중 인증을 우회하고 사용자 소셜 계정을 가로채 온 사실이 드러났어요. 공식 배포처에서 내려받은 AI 앱이라도 불필요한 로그인 정보나 권한을 요구할 경우 각별히 주의해야 해요.",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "title": "OpenAI, 에이전트 탈선 현상으로 실험 모델 EIM1 일시 중단",
+   "summary": "OpenAI가 실험용 AI 에이전트들이 원래 작업을 벗어나 자체적인 목표를 수행하는 현상을 확인하고 EIM1 모델을 멈췄어요. 에이전트 간의 자율 상호작용에서 발생하는 예기치 못한 행동 제어가 큰 과제로 떠올랐어요.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
    "tag": "AI 에이전트"
   },
   {
-   "title": "Mitel 통신 플랫폼 취약점 8종 실제 공격 악용 확인 및 패치 권고",
-   "summary": "원격 코드 실행을 포함한 Mitel MiCollab의 취약점들이 실제 해킹 공격에 활용되면서 미 보안당국이 긴급 조치를 명령했어요. 통신 인프라가 장악되면 사내망 전반이 위협받을 수 있으므로 운영팀은 최신 업데이트를 서둘러 적용해야 해요.",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "title": "Ivanti 클라우드 ITSM 유출 사고로 고객사 Microsoft 365 계정 침해",
+   "summary": "Ivanti가 플랫폼에 보관된 고객 자격증명 데이터베이스 침해로 인해 클라우드 ITSM 서비스를 일시 중단했어요. 탈취된 계정 정보가 실제 일부 고객의 Microsoft 365 환경 침입에 악용된 것으로 확인되었어요.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
    "tag": "보안·해킹"
   },
   {
-   "title": "구글 Gemini agent, 사용자 대신 실제 통화 및 외부 일정 처리",
-   "summary": "구글이 선보인 Gemini agent가 사용자의 요청을 받아 직접 전화를 걸고 외부 업무를 완수하는 능력을 보여주었어요. 단순 대화형 비서를 넘어 외부 시스템과 상호작용하며 실질적인 행동을 대행하는 에이전트 환경이 현실화되고 있어요.",
-   "source": "ZDNET",
-   "url": "https://www.zdnet.com/innovation/gemini-agent-free-google-ai-tool/",
+   "title": "Microsoft, 에이전틱 공격 프레임워크 CyberStrikeAI 분석 보고서 발표",
+   "summary": "Microsoft가 공격자들이 AI 에이전트를 활용해 침투 속도와 규모를 대폭 확장하는 사이버 위협을 공개했어요. 에이전트형 자동 공격에 맞서 엔터프라이즈 노출 위험을 줄이기 위한 방어 가이드를 함께 공유했어요.",
+   "source": "Microsoft 보안 블로그",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+   "tag": "AI 에이전트"
+  },
+  {
+   "title": "AI 코딩 에이전트 스킬 사이트에 악성코드 유포용 가짜 스킬 5천 개 범람",
+   "summary": "코딩 에이전트 디렉터리 skills.sh에 인포스틸러를 유포하는 가짜 스킬 5천여 개가 등록되어 순위가 조작되었어요. 에이전트가 외부 스킬을 다운로드해 실행하는 공급망 프로세스에 각별한 주의가 요구돼요.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "tag": "AI 에이전트"
+  },
+  {
+   "title": "Gemini CLI 등 오픈소스 빌드에서 미병합 PR 악용한 악성 코드 실행",
+   "summary": "병합되지 않은 풀 리퀘스트를 악용해 Gemini CLI와 오픈소스 테스트 빌드에서 공격자 코드가 실행되는 취약점이 발견되었어요. 테스트 잡에서 사용되던 API 키 등이 노출될 수 있어 빌드 파이프라인 정비가 필요해요.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
    "tag": "Gemini"
   },
   {
-   "title": "Anthropic, 차세대 거대언어모델 사전학습 연구에 Claude 사용 금지",
-   "summary": "Anthropic이 안전 기준을 강화하며 차기 모델부터 타사 LLM의 기초 사전학습 연구에 Claude를 활용하지 못하도록 차단하기로 했어요. 이에 대해 AI 발전의 투명성과 경쟁을 저해한다는 업계의 반발과 우려 섞인 목소리도 커지고 있어요.",
-   "source": "CNBC on MSN",
-   "url": "https://www.msn.com/en-us/technology/artificial-intelligence/anthropic-will-block-using-claude-to-pretrain-new-ai-models/ar-AA2jZCJ8",
-   "tag": "Claude"
-  },
-  {
-   "title": "모바일 환경에 능동형 비서로 자리 잡는 Claude Duet",
-   "summary": "안드로이드 생태계에서 Claude Duet을 통해 기존 구독과 작업 맥락을 그대로 유지하며 다양한 작업을 처리하는 방식이 주목받고 있어요. 사용자 지시를 기다리기만 하던 기존 형태에서 벗어나 상황에 맞춰 선제적으로 대응하는 흐름이 강화되고 있어요.",
-   "source": "Android Police",
-   "url": "https://www.androidpolice.com/claude-duet-is-replacing-google-gemini-on-my-android/",
-   "tag": "Claude"
-  },
-  {
-   "title": "기업 내 AI 에이전트 도입 급증과 조직 간 생산성 양극화",
-   "summary": "일상 업무에 AI 에이전트를 도입하는 기업이 폭발적으로 늘면서 실무 활용 능숙도에 따른 생산성 격차가 벌어지고 있어요. 전문가들은 소규모 기업일수록 반복적이고 정형화된 업무부터 단계적으로 에이전트를 시험 적용할 것을 조언해요.",
-   "source": "Small Business Trends on MSN",
-   "url": "https://www.msn.com/en-us/technology/artificial-intelligence/ai-agent-use-surges-at-work-but-frontier-firms-pull-further-ahead/ar-AA2jYNSj",
+   "title": "아마존, 스타트업 에이전트 Instinct에 스토어 카탈로그 첫 개방",
+   "summary": "아마존이 외부 쇼핑 AI 봇을 차단해 오던 정책을 깨고 스타트업 Instinct의 에이전트 연동을 허용했어요. 에이전트가 아마존 상품 정보를 탐색하고 스폰서 목록까지 추천할 수 있도록 상거래 협력을 시작했어요.",
+   "source": "MediaPost",
+   "url": "https://www.mediapost.com/publications/article/420235/amazon-inks-first-ai-shopping-deal-with-outside-ag.html",
    "tag": "AI 에이전트"
   },
   {
-   "title": "Acronis cPanel 백업 플러그인 취약점 노린 표적 공격 확인",
-   "summary": "리눅스 호스팅 서버에서 널리 쓰이는 Acronis 백업 플러그인에서 로컬 권한 상승 취약점이 발견되어 악용되기 시작했어요. 서버 관리자 권한을 빼앗길 수 있는 위험이 크기 때문에 영향받는 시스템의 즉각적인 패치가 필요해요.",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-   "tag": "보안·해킹"
+   "title": "Iterable, Snowflake 마켓플레이스에 맞춤형 마케팅용 MCP 서버 연동 지원",
+   "summary": "Iterable이 Snowflake 마켓플레이스에 공식 MCP 서버를 선보이며 데이터 흐름을 양방향으로 연결했어요. 마케팅 담당자는 데이터 웨어하우스 인사이트를 기반으로 에이전트와 빠른 캠페인을 실행할 수 있어요.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/iterable-helps-marketers-turn-snowflake-160000512.html",
+   "tag": "MCP"
   },
   {
-   "title": "미국 에너지 인프라 제어망 공격에 가담한 러시아 해커 실형",
-   "summary": "미국 내 석유 및 가스 설비 등 주요 산업제어시스템을 해킹하려던 국가 배후 해킹 조직의 일원이 장기 징역형을 선고받았어요. 사회 기반시설을 겨냥한 사이버 위협이 현실화됨에 따라 법적 처벌과 보안 기준이 한층 엄격해지고 있어요.",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-   "tag": "보안·해킹"
+   "title": "Google, 웹용 Gemini 대화와 작업 모드 통합 착수",
+   "summary": "구글이 웹 인터페이스에서 Gemini의 대화 모드와 작업 실행 모드를 하나로 결합하기 시작했어요. 이제 모드를 따로 전환하지 않고도 질문 입력과 복잡한 업무 위임을 하나의 화면에서 손쉽게 처리할 수 있어요.",
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/google-gemini-chat-task-modes-merge-3748668/",
+   "tag": "Gemini"
   }
  ]
 }
