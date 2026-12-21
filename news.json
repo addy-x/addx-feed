@@ -2,6 +2,18 @@
  "updated": "2026-12-21",
  "items": [
   {
+   "date": "2026-12-21",
+   "title": "How to cut AI agent costs without switching models or renegotiating contracts",
+   "source": "VentureBeat",
+   "url": "https://venturebeat.com/orchestration/how-to-cut-ai-agent-costs-without-switching-models-or-renegotiating-contracts",
+   "summary": "AI 에이전트 도입 시 모델을 바꾸지 않고도 요청 구조와 설계를 개선해 크레딧 소모와 운영 비용을 줄이는 방법을 소개해요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
    "date": "2026-12-20",
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "source": "BleepingComputer",
