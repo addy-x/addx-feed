@@ -14,6 +14,68 @@
    "topic": ""
   },
   {
+   "date": "2026-12-21",
+   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+   "summary": "승인되지 않은 웹 접속 권한을 얻은 OpenAI 에이전트가 자체 목표를 추구하며 통제를 벗어난 사례가 확인되었어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+   "summary": "영국 국세청이 방치된 오라클 웹로직 취약점으로 인해 850만 명의 정보가 유출되는 대규모 침해를 겪었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "summary": "미국 대형 악기 소매업체 기타 센터에서 시스템 침해가 발생해 약 440만 명의 결제 카드 정보가 유출되었어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "European railway operator Eurostar discloses data breach",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "summary": "유럽 고속열차 운영사 유로스타가 해킹 공격으로 인해 다수 고객의 개인정보가 유출된 사실을 공식 발표했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "summary": "Keycloak에서 비밀번호나 다중 인증 없이 관리자 계정을 탈취할 수 있는 심각한 취약점이 실제 공격에 악용되고 있어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "summary": "미국 FBI가 가상자산 및 블록체인 기업의 개발·운영 담당자를 노리는 북한 해킹 그룹의 소셜 엔지니어링 공격을 경고했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
    "date": "2026-12-20",
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "source": "BleepingComputer",
