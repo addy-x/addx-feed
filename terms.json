@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
   {
    "name": "Power Platform 개발자 환경 정지 (12월 15일)",
@@ -1234,6 +1234,49 @@
     {
      "title": "Sysbox vulnerabilities gave CodeAnt AI researchers root access to Daytona’s AI agent cloud",
      "url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/"
+    }
+   ]
+  },
+  {
+   "name": "GPT-6.2 Cyber",
+   "area": "AI·에이전트",
+   "meaning": "소스 코드 없이도 컴파일된 실행 파일이나 펌웨어를 역공학 분석해 보안 결함을 찾아내고 패치를 제작하는 사이버 보안 특화 AI 모델이에요.",
+   "why": "공격 분석뿐 아니라 제로데이 취약점 패치 제작 등 방어 업무를 자동화하는 데 핵심 도구로 주목받고 있어요.",
+   "added": "2026-12-23",
+   "sources": [
+    {
+     "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+     "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/"
+    },
+    {
+     "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+     "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+    }
+   ]
+  },
+  {
+   "name": "Demon Cookies",
+   "area": "보안",
+   "meaning": "다중 인증(MFA)을 우회하기 위해 사용자 세션 쿠키와 인증 토큰을 가로채는 신종 적대적 중간자(AitM) 피싱 키트예요.",
+   "why": "MFA를 적용한 클라우드 SaaS 계정이라도 세션 하이재킹 공격에 노출될 수 있어 새로운 보안 위협으로 떠올랐어요.",
+   "added": "2026-12-23",
+   "sources": [
+    {
+     "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+     "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+    }
+   ]
+  },
+  {
+   "name": "Storm-3429",
+   "area": "보안",
+   "meaning": "Microsoft가 추적 중인 위협 행위자 집단으로, AI 도구를 보조 수단으로 활용해 클라우드 서비스 주체와 애플리케이션 시크릿을 집중 공격해요.",
+   "why": "AI 에이전트와 자동화 도구를 침해 공격에 적극 도입하는 최신 위협 트렌드를 보여주기 때문에 주의가 필요해요.",
+   "added": "2026-12-23",
+   "sources": [
+    {
+     "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+     "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
     }
    ]
   }
