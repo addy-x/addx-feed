@@ -1223,6 +1223,19 @@
      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
     }
    ]
+  },
+  {
+   "name": "Sysbox",
+   "area": "보안",
+   "meaning": "컨테이너 내부에서 도커나 가상화 환경을 별도 특권 없이도 안전하게 구동할 수 있도록 지원하는 오픈소스 런타임이에요.",
+   "why": "AI 에이전트를 격리해 실행하는 클라우드 샌드박스의 핵심 인프라로 쓰이고 있어 보안상 주의 깊게 살펴봐야 해요.",
+   "added": "2026-12-22",
+   "sources": [
+    {
+     "title": "Sysbox vulnerabilities gave CodeAnt AI researchers root access to Daytona’s AI agent cloud",
+     "url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/"
+    }
+   ]
   }
  ]
 }
