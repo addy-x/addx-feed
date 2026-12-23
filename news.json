@@ -36,6 +36,61 @@
    "topic": "침해·유출"
   },
   {
+   "date": "2026-12-23",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "summary": "일본 대형 보험사 솜포가 사이버 공격으로 최대 2,757만 건의 고객 데이터가 외부로 유출되었을 가능성을 경고했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "German police investigate teen behind AI-built Prime Market drug platform",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "summary": "독일 수사당국이 AI 에이전트를 이용해 다크웹 마약 거래 플랫폼을 개발·운영한 혐의를 받는 10대 청소년을 적발해 조사하고 있어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "summary": "미국 우정청(USPS)이 해킹 조직의 고객과 직원 정보 탈취 주장 이후 내부 시스템에 침해 사고가 발생했음을 공식 인정했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "summary": "W3C가 공개 HTML 검사기 취약점을 통해 내부망이 침해되어 해시된 계정 비밀번호가 유출되자 전체 비밀번호를 초기화했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Can Google Gemini replace your everyday apps? 8 services arrive in India, from Zepto to Canva",
+   "source": "Business Today on MSN",
+   "url": "https://www.msn.com/en-in/money/topstories/can-google-gemini-replace-your-everyday-apps-8-services-arrive-in-india-from-zepto-to-canva/ar-AA2kajyJ",
+   "summary": "구글이 인도에서 쇼핑과 예약 등 8개 외부 서비스 앱을 Gemini 생태계와 연동해 대화창에서 바로 작업을 처리하도록 지원해요.",
+   "keys": [
+    "Gemini",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
    "date": "2026-12-22",
    "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
    "source": "Microsoft 보안 블로그",
@@ -212,6 +267,38 @@
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/technology/ai/articles/gemini-passes-openai-anthropic-daily-211014176.html",
    "summary": "가격 인하 정책에 힘입어 Google Gemini의 일일 개발자 결제액이 타사 경쟁 모델을 앞질렀어요.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-22",
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "summary": "오픈소스 라우터 플랫폼 OpenWrt가 인증 없이 루트 권한을 탈취당할 수 있는 13년 된 기본 웹 서버 취약점을 패치했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "summary": "마케팅 자동화 서비스 Click이 여러 테넌트에서 고객 앱 시크릿이 오용된 정황을 포착하고 서비스 플랫폼을 일시 중단했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Google’s Gemini team says it now blends pre-training, post-training and RL into faster cycles",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/google-gemini-faster-development-cycles/",
+   "summary": "구글 Gemini 팀이 사전 학습과 사후 학습, 강화학습을 결합해 프로덕션 모델 업데이트 주기를 대폭 줄였다고 밝혔어요.",
    "keys": [
     "Gemini"
    ],
