@@ -2,10 +2,11 @@
 
 사용: python3 -I -m unittest discover -s tests
 """
-import contextlib, io, json, os, sys, tempfile, unittest, urllib.error
+import io, json, os, sys, tempfile, unittest, urllib.error
 from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+import daywrap
 import geminiapi
 import update
 
@@ -70,15 +71,15 @@ class PickTest(unittest.TestCase):
 class CandidatesTest(unittest.TestCase):
     def test_order_without_env(self):
         c = geminiapi.candidates("", "k", lambda k: LIST)
-        self.assertEqual(c, ["gemini-3.8-flash", "gemini-3.5-flash-lite"])
+        self.assertEqual(c, ["gemini-3.5-flash-lite", "gemini-3.8-flash"])
 
     def test_env_first_and_deduped(self):
         c = geminiapi.candidates("gemini-3.6-flash", "k", lambda k: LIST)
-        self.assertEqual(c, ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite"])
+        self.assertEqual(c, ["gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.8-flash"])
 
     def test_list_failure_still_has_fallbacks(self):
         c = geminiapi.candidates("", "k", lambda k: [])
-        self.assertEqual(c, [geminiapi.FALLBACK_MODEL, geminiapi.FALLBACK_LITE])
+        self.assertEqual(c, [geminiapi.DEFAULT_LITE, geminiapi.DEFAULT_FLASH])
 
     def test_bad_env_name_skipped(self):
         c = geminiapi.candidates("../evil?x", "k", lambda k: [])
@@ -102,33 +103,77 @@ class GenerateTest(unittest.TestCase):
 
     def test_first_works(self):
         (res, model), calls = self.run_with(lambda m, n: ok(m))
-        self.assertEqual(model, "gemini-3.8-flash")
-        self.assertEqual(calls, ["gemini-3.8-flash"])
+        self.assertEqual(model, "gemini-3.5-flash-lite")
+        self.assertEqual(calls, ["gemini-3.5-flash-lite"])
 
     def test_404_moves_to_next(self):
         (res, model), calls = self.run_with(lambda m, n: http(404) if m == "gemini-9-flash" else ok(m), env="gemini-9-flash")
-        self.assertEqual(model, "gemini-3.8-flash")
-        self.assertEqual(calls, ["gemini-9-flash", "gemini-3.8-flash"])
+        self.assertEqual(model, "gemini-3.5-flash-lite")
+        self.assertEqual(calls, ["gemini-9-flash", "gemini-3.5-flash-lite"])
 
     def test_transient_retried_then_ok(self):
         (res, model), calls = self.run_with(lambda m, n: http(503) if n < 3 else ok(m))
-        self.assertEqual(calls, ["gemini-3.8-flash"] * 3)
+        self.assertEqual(calls, ["gemini-3.5-flash-lite"] * 3)
 
     def test_minute_quota_moves_on(self):
-        (res, model), calls = self.run_with(lambda m, n: quota("GenerateRequestsPerMinutePerProjectPerModel-FreeTier") if m == "gemini-3.8-flash" else ok(m))
-        self.assertEqual(model, "gemini-3.5-flash-lite")
-        self.assertEqual(calls, ["gemini-3.8-flash"] * 3 + ["gemini-3.5-flash-lite"])
+        (res, model), calls = self.run_with(lambda m, n: quota("GenerateRequestsPerMinutePerProjectPerModel-FreeTier") if m == "gemini-3.5-flash-lite" else ok(m))
+        self.assertEqual(model, "gemini-3.8-flash")
+        self.assertEqual(calls, ["gemini-3.5-flash-lite"] * 3 + ["gemini-3.8-flash"])
 
-    def test_daily_quota_stops_at_once_and_names_the_limit(self):
+    DAY = "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+
+    def fail_with(self, side_effect):
+        """모두 실패할 때 (예외, 부른 모델들)"""
         calls = []
 
         def se(m, n):
             calls.append(m)
-            return quota("GenerateRequestsPerDayPerProjectPerModel-FreeTier")
-        with self.assertRaises(geminiapi.DailyQuotaError) as cm:
+            return side_effect(m, n)
+        with self.assertRaises(geminiapi.GeminiError) as cm:
             self.run_with(se)
-        self.assertEqual(calls, ["gemini-3.8-flash"])
-        self.assertIn("GenerateRequestsPerDayPerProjectPerModel-FreeTier (값 20, 모델 gemini-3.8-flash)", str(cm.exception))
+        return cm.exception, calls
+
+    def test_daily_quota_tries_the_other_model(self):
+        (res, model), calls = self.run_with(lambda m, n: quota(self.DAY) if m == "gemini-3.5-flash-lite" else ok(m))
+        self.assertEqual(model, "gemini-3.8-flash")
+        self.assertEqual(calls, ["gemini-3.5-flash-lite", "gemini-3.8-flash"])
+
+    def test_daily_quota_on_both_stops_and_names_the_limits(self):
+        e, calls = self.fail_with(lambda m, n: quota(self.DAY))
+        self.assertIsInstance(e, geminiapi.DailyQuotaError)
+        self.assertEqual(calls, ["gemini-3.5-flash-lite", "gemini-3.8-flash"])
+        self.assertEqual(str(e).count(self.DAY + " (값 20"), 2)
+
+    def test_other_model_is_called_only_once_after_daily_quota(self):
+        for other in (lambda: http(503), lambda: quota("GenerateRequestsPerMinutePerProjectPerModel"), lambda: urllib.error.URLError("down")):
+            e, calls = self.fail_with(lambda m, n: quota(self.DAY) if m == "gemini-3.5-flash-lite" else other())
+            self.assertNotIsInstance(e, geminiapi.DailyQuotaError)  # 나중에 다시 돌리면 될 수 있다
+            self.assertEqual(calls, ["gemini-3.5-flash-lite", "gemini-3.8-flash"])
+
+    def test_busy_then_daily_quota_is_not_all_daily(self):
+        e, calls = self.fail_with(lambda m, n: http(503) if m == "gemini-3.5-flash-lite" else quota(self.DAY))
+        self.assertNotIsInstance(e, geminiapi.DailyQuotaError)
+        self.assertEqual(calls, ["gemini-3.5-flash-lite"] * 3 + ["gemini-3.8-flash"])
+
+    def test_refused_thinking_does_not_use_up_the_single_try(self):
+        def se(m, n):
+            return quota(self.DAY) if n == 1 else http(400, "thinking not supported") if n == 2 else ok(m)
+        (res, model), calls = self.run_with(se)
+        self.assertEqual(calls, ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.8-flash"])
+
+    def test_day_wrap_uses_the_same_order(self):
+        sent = []
+
+        def fake(req, timeout=0):
+            if req.full_url.endswith("pageSize=1000"):
+                return FakeResp(json.dumps({"models": LIST}).encode())
+            sent.append(req.full_url.split("/models/")[1].split(":")[0])
+            if len(sent) == 1:
+                raise quota(self.DAY)
+            return ok("m")
+        with mock.patch("urllib.request.urlopen", fake), mock.patch.dict(os.environ, {"GEMINI_API_KEY": "k", "GEMINI_MODEL": ""}):
+            self.assertEqual(daywrap.gemini({"repo": ["일"]}), "hi")
+        self.assertEqual(sent, ["gemini-3.5-flash-lite", "gemini-3.8-flash"])
 
     def test_waits_as_long_as_the_server_asks(self):
         waits = []
@@ -168,11 +213,11 @@ class GenerateTest(unittest.TestCase):
                 calls.append(m)
                 return urllib.error.URLError("down")
             self.run_with(se)
-        self.assertEqual(set(calls), {"gemini-3.8-flash"})
+        self.assertEqual(set(calls), {"gemini-3.5-flash-lite"})
 
     def test_timeout_moves_to_next_model(self):
-        (res, model), calls = self.run_with(lambda m, n: TimeoutError("read timed out") if m == "gemini-3.8-flash" else ok(m))
-        self.assertEqual(calls, ["gemini-3.8-flash", "gemini-3.5-flash-lite"])
+        (res, model), calls = self.run_with(lambda m, n: TimeoutError("read timed out") if m == "gemini-3.5-flash-lite" else ok(m))
+        self.assertEqual(calls, ["gemini-3.5-flash-lite", "gemini-3.8-flash"])
 
     def test_budget_stops(self):
         t = [0]
