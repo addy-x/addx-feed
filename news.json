@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
   {
    "date": "2026-12-23",
@@ -86,6 +86,31 @@
    "keys": [
     "Gemini",
     "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "source": "Microsoft 보안 블로그",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+   "summary": "공격자들이 Ivanti 취약점을 악용해 Microsoft Entra 테넌트에 접근하고 메일함을 정찰했습니다.",
+   "keys": [
+    "Power Platform",
+    "Microsoft 365 Copilot"
+   ],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Google launches Gemini Helium AI model with faster coding and over 40% lower token usage",
+   "source": "Zee Business on MSN",
+   "url": "https://www.msn.com/en-in/news/other/google-launches-gemini-helium-ai-model-with-faster-coding-and-over-40-lower-token-usage/ar-AA2kbNV2",
+   "summary": "구글이 속도와 토큰 효율성을 개선한 새로운 AI 모델 Gemini Helium을 출시했습니다.",
+   "keys": [
+    "Gemini"
    ],
    "section": "main",
    "topic": ""
@@ -1660,366 +1685,6 @@
    "keys": [
     "AI 에이전트",
     "AI 거버넌스"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "summary": "스페인 결제 대행사 Redsys가 해킹 공격을 받아 결제 카드 50만 건의 정보가 유출되었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
-   "summary": "피싱 키트를 통해 2,800개가 넘는 Microsoft 365 계정이 자동 탈취되는 대규모 공격이 발생했어요.",
-   "keys": [
-    "Microsoft 365 Copilot"
-   ],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "summary": "트렌드마이크로가 Microsoft IIS의 NemesIIS 취약점 공격으로 고객 포털 정보가 유출되었다고 밝혔어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-   "source": "Microsoft 보안 블로그",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-   "summary": "Microsoft가 KuppingerCole의 2026 AI 보안 태세 관리 리더십 평가에서 종합 리더로 선정되었어요.",
-   "keys": [
-    "AI 거버넌스"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-16",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "source": "Google AI 블로그",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-   "summary": "Google이 과학 연구 가속화에 기여하는 Gemini 4의 실제 활용 방식과 연구 성과 사례를 소개했어요.",
-   "keys": [
-    "Gemini"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-   "summary": "최고 심각도를 기록한 SAP NetWeaver의 인증 누락 취약점이 실제 해킹 공격에 악용되고 있어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-   "summary": "공격자가 VMware vCenter 취약점을 AI 지원 공격 기법으로 악용해 내부망에 침투한 사실이 확인되었어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-   "summary": "미국 대형 보험사 Allstate가 최근 발생한 전사 서비스 중단 원인으로 AI 기반 사이버 공격을 지목했어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-   "summary": "로그인 없이 서버 명령을 실행할 수 있는 Oracle 데이터베이스의 24년 된 취약점 Oracle24Shell이 패치되었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Claude Cowork Plugins Let You Automate Monthly Data Checks",
-   "source": "Geeky Gadgets",
-   "url": "https://www.geeky-gadgets.com/anthropic-claude-cowork-5-5-tutorial/",
-   "summary": "Anthropic Claude Cowork의 커스텀 플러그인을 활용해 데이터 검증과 월간 보고서 생성을 한 번에 자동화할 수 있어요.",
-   "keys": [
-    "Claude",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Claude Code users report requests routed to unreleased Anthropic model ‘Fable Next’",
-   "source": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/claude-code-users-report-fable-next/",
-   "summary": "Claude Code 개발 도구 사용자의 요청이 Anthropic의 미공개 신규 모델인 Fable Next로 라우팅되는 현상이 포착되었어요.",
-   "keys": [
-    "Claude"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Google rolls out Gemini Decision 2 model with faster response times and multimodal input support",
-   "source": "Moneycontrol",
-   "url": "https://www.moneycontrol.com/technology/google-rolls-out-gemini-decision-2-model-with-faster-response-times-and-multimodal-input-support-article-14105130.html",
-   "summary": "Google이 생성 텍스트 대신 확률 점수를 반환하며 다양한 입력을 지원하는 고속 모델 Gemini Decision 2를 선보였어요.",
-   "keys": [
-    "Gemini"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-16",
-   "title": "The Fragrance Shop joins forces with UiPath to deliver AI forecasting at scale",
-   "source": "Retail Times",
-   "url": "https://retailtimes.co.uk/the-fragrance-shop-joins-forces-with-uipath-to-deliver-ai-forecasting-at-scale/",
-   "summary": "더 프래그런스 샵이 매장 재고 예측과 공급망 운영을 대규모로 고도화하기 위해 UiPath의 AI 자동화를 채택했어요.",
-   "keys": [
-    "UiPath"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-16",
-   "title": "India advocates for equal role of developing nations in AI governance at UN",
-   "source": "Newspoint on MSN",
-   "url": "https://www.msn.com/en-in/news/other/india-advocates-for-equal-role-of-developing-nations-in-ai-governance-at-un/ar-AA2jEyQo",
-   "summary": "인도가 유엔에서 개발도상국도 글로벌 AI 거버넌스 프레임워크 수립 과정에 동등한 권한으로 참여해야 한다고 주장했어요.",
-   "keys": [
-    "AI 거버넌스"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-   "summary": "패치된 FortiWeb 취약점을 악용해 관리자 계정을 만들고 인증 정보를 탈취하는 공격이 늘고 있어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-   "summary": "데이터 보안 기업 Cyera가 10억 달러 투자를 유치하며 AI 에이전트 보안 분야 확장에 나섰어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-   "summary": "CISA가 원격 명령 실행이 가능한 OnlyOffice 제로데이 취약점에 대해 긴급 패치를 권고했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-   "summary": "AI 사칭 및 사기 방지 플랫폼을 제공하는 Doppel이 1억 5천만 달러 규모의 시리즈 D 투자를 유치했어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-   "summary": "랜섬웨어 조직들이 VMware Tools의 인증 우회 취약점을 실제 공격에 악용하고 있어 주의가 필요해요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "summary": "DEUTZ 엔진 진단 소프트웨어의 업데이트 체계가 AI 기반 공급망 공격에 뚫려 악성코드가 유포되었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "summary": "Redis 엔지니어 2명의 GitHub 계정이 탈취되어 패키지 서명 키를 노린 악성 워크플로가 삽입되었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-   "summary": "GitLab이 조작된 이미지로 임의 코드를 실행할 수 있는 ExifTool 라이브러리의 치명적 취약점을 패치했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-   "summary": "Bex 저장소의 CI 스크립트를 변조해 빌드 로그로 운영 비밀키를 유출하는 공급망 공격이 확인되었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-   "summary": "서명 소프트웨어 결함으로 인해 103개의 비트코인을 보유한 678개 탭루트 개인키가 노출되었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Anthropic says 43,000 Claude agents now lead 26% of its AI R&D",
-   "source": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/anthropic-claude-agents-lead-26-percent-ai-rd/",
-   "summary": "앤트로픽은 4만 3천 개의 Claude 에이전트가 자체 AI 연구개발의 26%를 주도하고 있다고 밝혔어요.",
-   "keys": [
-    "Claude",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Anthropic says Claude agents flagged a potentially novel gene system, now in lab testing",
-   "source": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/anthropic-claude-agents-novel-gene-system/",
-   "summary": "Claude 에이전트 군집이 유전자 가위와 유사한 새로운 유전자 시스템을 탐지해 실험실 검증에 들어갔어요.",
-   "keys": [
-    "Claude",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Anthropic adds voice conversations to Claude Code, lets developers give coding instructions using voice",
-   "source": "Gadgets 360 on MSN",
-   "url": "https://www.msn.com/en-in/news/other/anthropic-adds-voice-conversations-to-claude-code-lets-developers-give-coding-instructions-using-voice/ar-AA2jGzK5",
-   "summary": "Claude Code에 음성 대화 기능이 추가되어 말로 코딩 명령을 전달하고 음성으로 답을 들을 수 있어요.",
-   "keys": [
-    "Claude"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Anthropic launches Sign in with Claude, but it won’t share your plan",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps",
-   "summary": "앤트로픽이 Claude 계정으로 외부 플러그인에 간편하게 로그인할 수 있는 신규 인증 기능을 공개했어요.",
-   "keys": [
-    "Claude"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Google Gemini Agent Arrives, iOS 27.3 Update Drops and Meta’s Project Vellum to Destroy Books | Tech Today",
-   "source": "CNET",
-   "url": "https://www.cnet.com/videos/google-gemini-agent-arrives-ios-27-3-update-drops-and-metas-project-vellum-to-destroy-books-tech-today/",
-   "summary": "구글이 여러 앱에 걸쳐 능동적으로 작업을 돕는 새로운 Gemini 에이전트를 선보였어요.",
-   "keys": [
-    "Gemini",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-16",
-   "title": "DoorDash Data Breach Lawsuit Says Info of Millions of Users Impacted in 2026 Cyberattack",
-   "source": "ClassAction.org",
-   "url": "https://www.classaction.org/news/doordash-data-breach-lawsuit-says-info-of-millions-of-users-impacted-in-2026-cyberattack",
-   "summary": "도어대시가 수백만 이용자의 정보가 유출된 침해 사고와 관련해 집단 소송에 직면했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Bybit Card processor Thredd hit by data breach exposing some cardholder info",
-   "source": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/bybit-card-thredd-data-breach/",
-   "summary": "바이비트 카드 결제 대행사 Thredd의 보안 침해로 일부 고객의 이름과 이메일 정보가 노출되었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "A more helpful creative agent in Google Flow",
-   "source": "Google AI 블로그",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "summary": "Google이 사용자의 창작 작업을 돕는 새로운 AI 에이전트를 Google Flow에 추가했어요.",
-   "keys": [
-    "AI 에이전트"
    ],
    "section": "main",
    "topic": ""
