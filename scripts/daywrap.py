@@ -1,10 +1,15 @@
 """오늘(한국 시간) addy-x 저장소들의 커밋 메시지를 모아 Gemini가 하루 정리 초안을 쓰게 한다.
 
 사용: python3 -I scripts/daywrap.py  →  /tmp/addx/daywrap.txt 에 디스코드로 보낼 글을 쓴다.
-환경 변수: READ_TOKEN(다른 저장소를 읽는 토큰, 없으면 공개 저장소만), GEMINI_API_KEY, GEMINI_MODEL, OWNER
+환경 변수: READ_TOKEN(다른 저장소를 읽는 토큰, 없으면 공개 저장소만), GEMINI_API_KEY, GEMINI_MODEL, OWNER,
+          DAYWRAP_REPOS(하루 정리에 넣을 저장소 이름, 쉼표나 줄바꿈으로 나눈다)
 커밋 메시지 첫 줄만 쓰고, 파일 내용이나 바뀐 코드는 읽지 않는다.
+
+업무 저장소의 커밋 제목이 밖으로 나가지 않게, DAYWRAP_REPOS에 적힌 저장소만 읽는다.
+잠금 표시(.claude/gemini-off)는 보통 PC의 폴더에만 있고 GitHub에는 없어서, 표시가 없다고 안 잠긴 것으로 볼 수 없다.
+목록에 있어도 GitHub에 잠금 표시가 있거나 확인하지 못하면 뺀다. 이 저장소는 공개라 저장소 이름은 어디에도 출력하지 않는다.
 """
-import datetime as dt, json, os, re, sys, time, urllib.parse, urllib.request
+import datetime as dt, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I로 실행해도 같은 폴더의 geminiapi를 읽게
 import geminiapi
@@ -13,6 +18,8 @@ OWNER = os.environ.get("OWNER", "addy-x")
 KST = dt.timezone(dt.timedelta(hours=9))
 OUT = "/tmp/addx/daywrap.txt"
 MAX_COMMITS = 120
+MAX_BRANCHES = 100  # 한 번에 받는 가지 수. 이만큼 차면 다 봤는지 알 수 없다
+LOCK = ".claude/gemini-off"
 
 # 커밋 메시지에 섞여 들어간 비밀값처럼 보이는 것은 가린다
 SECRET = re.compile(
@@ -20,6 +27,14 @@ SECRET = re.compile(
     r"|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AIza[0-9A-Za-z_-]{20,}"
     r"|https://\S*discord\S*/webhooks/\S+|\b[A-Za-z0-9+/_-]{32,}\b"
 )
+
+
+class GitHubError(Exception):
+    """GitHub에서 읽지 못했다. 실행 기록이 공개라 글에 저장소 이름이나 주소를 넣지 않는다."""
+
+    def __init__(self, text, code=0):
+        super().__init__(text)
+        self.code = code
 
 
 def gh(path, token):
@@ -32,32 +47,55 @@ def gh(path, token):
             with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=30) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
-            if e.code in (404, 409):  # 없는 저장소, 빈 저장소
-                return []
             if e.code >= 500 and attempt < 2:
                 time.sleep(3)
                 continue
-            sys.exit(f"GitHub가 {e.code}로 거절했어요 ({path.split('?')[0]})")
-        except urllib.error.URLError:
+            raise GitHubError(f"GitHub가 {e.code}로 거절했어요", e.code) from None
+        except (OSError, ValueError):  # 연결 실패, 시간 초과, 깨진 답
             time.sleep(3)
-    sys.exit("GitHub에 연결하지 못했어요")
+    raise GitHubError("GitHub에 연결하지 못했어요")
+
+
+def allowed():
+    """하루 정리에 넣어도 되는 저장소 이름(소문자)"""
+    return {n.strip().lower() for n in re.split(r"[,\n]", os.environ.get("DAYWRAP_REPOS", "")) if n.strip()}
+
+
+def open_branches(name, token):
+    """잠기지 않은 것을 확인한 저장소의 가지 이름들. 잠겼거나 확인하지 못했으면 None."""
+    try:
+        branches = [b["name"] for b in gh(f"/repos/{OWNER}/{name}/branches?per_page={MAX_BRANCHES}", token)]
+        if not branches or len(branches) >= MAX_BRANCHES:
+            return None
+        for b in branches:
+            tree = gh(f"/repos/{OWNER}/{name}/git/trees/{urllib.parse.quote(b, safe='')}?recursive=1", token)
+            if tree["truncated"] or any(("/" + f["path"]).lower().endswith("/" + LOCK) for f in tree["tree"]):
+                return None
+        return branches
+    except (GitHubError, KeyError, TypeError, AttributeError):
+        return None
 
 
 def collect(start):
+    """(저장소별 커밋 제목, 오늘 바뀌었지만 뺀 저장소 수)"""
+    ok = allowed()
     token = os.environ.get("READ_TOKEN", "").strip()
     since = start.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     if token and os.environ.get("READ_TOKEN_IS_PAT") == "1":
         repos = gh("/user/repos?per_page=100&sort=pushed&affiliation=owner", token)
     else:
         repos = gh(f"/users/{OWNER}/repos?per_page=100&sort=pushed", token)
-    commits, seen = {}, set()
+    commits, seen, left_out = {}, set(), 0
     for repo in repos:
         if repo.get("owner", {}).get("login") != OWNER or (repo.get("pushed_at") or "") < since:
             continue
         name = repo["name"]
-        branches = gh(f"/repos/{OWNER}/{name}/branches?per_page=50", token)
+        branches = open_branches(name, token) if name.lower() in ok else None
+        if branches is None:
+            left_out += 1
+            continue
         for b in branches:
-            q = urllib.parse.urlencode({"sha": b["name"], "since": since, "per_page": 100})
+            q = urllib.parse.urlencode({"sha": b, "since": since, "per_page": 100})
             for c in gh(f"/repos/{OWNER}/{name}/commits?{q}", token):
                 if c["sha"] in seen:
                     continue
@@ -73,7 +111,7 @@ def collect(start):
     for name in list(commits):
         commits[name] = commits[name][: max(0, MAX_COMMITS - total)]
         total += len(commits[name])
-    return {k: v for k, v in commits.items() if v}
+    return {k: v for k, v in commits.items() if v}, left_out
 
 
 RULES = """너는 개인 개발자의 하루 정리를 돕는다. 오늘 저장소별 커밋 메시지 목록을 받는다.
@@ -119,9 +157,15 @@ def main():
     now = dt.datetime.now(KST)
     start = now.replace(hour=0, minute=0, second=0, microsecond=0)
     label = f"{now.month}월 {now.day}일"
-    commits = collect(start)
-    if not commits:
-        text = f"🌙 {label} 하루 정리\n오늘은 커밋이 없어요. 메모로 남길 게 있으면 Claude에게 \"하루 정리해 줘\"라고 하면 돼요."
+    try:
+        commits, left_out = collect(start)
+    except GitHubError as e:
+        sys.exit(str(e))
+    note = f"\n(업무용이거나 잠금을 확인하지 못한 저장소 {left_out}개는 뺐어요.)" if left_out else ""
+    if not allowed():
+        text = f"🌙 {label} 하루 정리\n하루 정리에 넣을 저장소를 아직 정하지 않아서 커밋을 읽지 않았어요. addx-feed의 DAYWRAP_REPOS 시크릿에 저장소 이름을 적어 주세요."
+    elif not commits:
+        text = f"🌙 {label} 하루 정리\n오늘은 정리할 커밋이 없어요.{note} 메모로 남길 게 있으면 Claude에게 \"하루 정리해 줘\"라고 하면 돼요."
     else:
         n = sum(len(v) for v in commits.values())
         print(f"저장소 {len(commits)}개, 커밋 {n}개")
@@ -130,7 +174,7 @@ def main():
             summary = SECRET.sub("", summary).replace("**", "")
         else:
             summary = "Gemini가 답하지 않아 커밋 목록만 보내요.\n" + plain(commits)
-        text = f"🌙 {label} 하루 정리 초안\n{summary}\n\njournal에 남기려면 Claude에게 \"하루 정리해 줘\"라고 하면 돼요."
+        text = f"🌙 {label} 하루 정리 초안\n{summary[:1700]}\n{note}\njournal에 남기려면 Claude에게 \"하루 정리해 줘\"라고 하면 돼요."
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(text[:1900])
