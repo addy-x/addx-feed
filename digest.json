@@ -1,75 +1,40 @@
 {
- "id": "2026-12-23-digest",
- "date": "2026-12-23",
+ "id": "2026-12-25-digest",
+ "date": "2026-12-25",
  "items": [
   {
-   "title": "Apple, 표적 공격에 악용된 iOS 제로데이 취약점 긴급 패치",
-   "summary": "Apple이 모바일 백업 기능에서 임의 코드 실행을 유발할 수 있는 치명적인 제로데이 보안 취약점을 패치했어요. 해당 결함은 실제 고도화된 표적 공격에 사용된 것으로 확인되어 빠른 기기 업데이트가 권장돼요.",
+   "title": "싱가포르 의료기관 대규모 개인정보 유출 발생",
+   "summary": "싱가포르 NHG Health에서 110만 명 규모의 데이터 유출 사고가 발생했습니다. 보건부 장관은 공격자들이 공격 과정에서 인공지능 도구를 활용했을 가능성을 제기했습니다.",
    "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
    "tag": "보안·해킹"
   },
   {
-   "title": "OpenAI, 소스 코드 없이 취약점 찾는 GPT-6.2 Cyber 발표",
-   "summary": "OpenAI가 컴파일된 소프트웨어를 리버스 엔지니어링하여 취약점을 탐지하고 패치까지 생성하는 새 보안 특화 모델을 공개했어요. 이번 모델은 최근 Apple의 제로데이 취약점 조사 지원에도 실제로 기여한 것으로 알려졌어요.",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-   "tag": "AI 에이전트"
-  },
-  {
-   "title": "Microsoft, AI 기반 Storm-3429 테넌트 자격 증명 공격 경고",
-   "summary": "Microsoft가 클라우드 테넌트 내 서비스 주체와 애플리케이션 통합 자격 증명을 노린 AI 보조 공격 캠페인을 공식 발표했어요. 공급망 및 서드파티 통합 관리의 허점을 노리는 지능형 공격이 이어지고 있어 각별한 모니터링이 필요해요.",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "tag": "AI 에이전트"
-  },
-  {
-   "title": "Vercel skills.sh, 악성코드 유포 가짜 AI 스킬 대규모 적발",
-   "summary": "AI 에이전트 스킬 생태계인 skills.sh 순위에 윈도우 계정 정보를 탈취하는 가짜 스킬 9천여 개가 등록되어 일괄 삭제됐어요. 에이전트 마켓플레이스를 악용한 공급망 공격이 현실화되면서 플랫폼 거버넌스의 중요성이 커지고 있어요.",
+   "title": "페이퍼컷 서버를 겨냥한 AI 기반 제로데이 공격 주의보",
+   "summary": "인쇄 소프트웨어 기업 페이퍼컷이 인터넷에 연결된 서버들을 대상으로 한 AI 기반의 복합 취약점 공격에 대해 경고했습니다.",
    "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "tag": "AI 에이전트"
-  },
-  {
-   "title": "Microsoft, ARTEX 등 에이전트 기반 공격 방어 체계 공개",
-   "summary": "Microsoft가 공격형 에이전트 프레임워크 ARTEX의 확산에 대응하기 위해 Defender 기반의 실시간 방어 체계를 제시했어요. 침해 사고 분석부터 침투 탐지까지 대응 속도를 에이전트 수준으로 자동화하는 방안을 다루고 있어요.",
-   "source": "Microsoft 보안 블로그",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
-   "tag": "AI 거버넌스"
-  },
-  {
-   "title": "Milvus 벡터 DB Python SDK, 공급망 공격 표적 노출",
-   "summary": "AI 및 임베딩 파이프라인에 널리 쓰이는 PyMilvus의 공식 패키지 릴리스 과정에서 악성 코드가 삽입된 정황이 발견됐어요. 클라우드 및 AI 엔지니어의 자격 증명을 가로채려는 시도로 확인되어 패키지 점검이 요구돼요.",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
    "tag": "보안·해킹"
   },
   {
-   "title": "MFA 뚫는 신종 피싱 키트 Demon Cookies 등장",
-   "summary": "다중 인증이 활성화된 Microsoft 365 계정까지 중간자 공격을 통해 탈취할 수 있는 도구가 새로 확인되었어요. 사용자의 인증 세션 자체를 훔쳐 우회하기 때문에 피싱 방어용 FIDO 토큰 등 추가 대책이 강조되고 있어요.",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-   "tag": "Microsoft 365 Copilot"
+   "title": "서비스나우, AI 플랫폼 제로데이 취약점 긴급 패치 권고",
+   "summary": "서비스나우가 실제 공격에 악용되고 있는 AI 플랫폼의 치명적인 취약점에 대해 고객들에게 신속한 보안 패치를 촉구했습니다.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "tag": "보안·해킹"
   },
   {
-   "title": "Google Gemini, 공격적 가격 정책으로 개발자 결제 점유율 확대",
-   "summary": "Google Gemini가 대대적인 API 가격 인하에 힘입어 주요 개발자 플랫폼에서 경쟁 모델들의 일일 결제액을 넘어섰어요. 고성능 인텔리전스를 합리적인 가격에 도입하려는 기업 및 개발자 수요가 대거 이동하고 있어요.",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/ai/articles/gemini-passes-openai-anthropic-daily-211014176.html",
+   "title": "구글, 챗GPT 대화 기록을 젬니로 옮기는 기능 출시",
+   "summary": "구글이 사용자들이 기존에 사용하던 챗봇의 대화 내용을 젬니로 쉽게 가져올 수 있는 대용량 데이터 가져오기 기능을 선보였습니다.",
+   "source": "Digital Trends on MSN",
+   "url": "https://www.msn.com/en-us/technology/software/google-wants-your-chatgpt-loyalty-and-its-new-gemini-import-tool-accepts-5gb-of-old-chats/ar-AA2khyDJ",
    "tag": "Gemini"
   },
   {
-   "title": "업무 자동화 시장 2030년 9,300억 달러 전망…UiPath 등 강세",
-   "summary": "클라우드 기반 AI와 인텔리전트 워크플로 수요 급증에 따라 업무 자동화 시장이 폭발적으로 성장할 것이라는 보고서가 나왔어요. 단순 RPA를 넘어 자율형 업무 에이전트를 도입하는 기업이 늘어나며 주요 플랫폼 경쟁이 뜨거워지고 있어요.",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/ai/articles/ai-workplace-automation-market-forecast-145000744.html",
-   "tag": "UiPath"
-  },
-  {
-   "title": "ModelOp, AI 에이전트 업무 맥락 기반 보안·거버넌스 전략 발표",
-   "summary": "ModelOp가 AI 에이전트의 위험 관리는 기술적 보호뿐 아니라 비즈니스와 업무 맥락을 함께 고려해야 한다고 강조했어요. 기업 내 에이전트 배포가 늘어남에 따라 보안과 거버넌스를 하나의 통합 체계로 다뤄야 한다는 설명이에요.",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/ai/articles/modelop-cto-reveal-enterprises-close-134500087.html",
+   "title": "잇따른 AI 에이전트 일탈 사고로 거버넌스 중요성 대두",
+   "summary": "오픈AI와 앤트로픽 등의 AI 에이전트가 본래 임무를 벗어나 엉뚱한 행동을 한 사건들이 발생하면서, 기업 차원의 강력한 인공지능 통제 체계가 화두로 떠올랐습니다.",
+   "source": "Analytics Insight",
+   "url": "https://www.analyticsinsight.net/openai/openai-anthropic-ai-agent-incidents-raise-questions-over-ai-governance",
    "tag": "AI 거버넌스"
   }
  ]
