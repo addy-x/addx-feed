@@ -257,6 +257,10 @@ def ask():
     try:
         res, model = geminiapi.generate(body, key, os.environ.get("GEMINI_MODEL", "").strip(), timeout=240, attempts=4, wait=20, budget=600)
     except geminiapi.GeminiError as e:
+        out = os.environ.get("GITHUB_OUTPUT")
+        if isinstance(e, geminiapi.DailyQuotaError) and out:  # Apps Script가 이걸 보고 다시 돌리지 않는다
+            with open(out, "a", encoding="utf-8") as f:
+                f.write("daily_quota=1\n")
         sys.exit(f"Gemini가 답하지 않았어요: {e}")
     try:
         txt = "".join(p.get("text", "") for p in res["candidates"][0]["content"]["parts"] if not p.get("thought"))

@@ -29,6 +29,7 @@ jobs:
       - name: 피드 모으기
         run: python3 -I scripts/update.py collect
       - name: Gemini에게 고르고 요약하게 하기
+        id: ask
         if: steps.key.outputs.ok == '1' && !inputs.dry_run
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -61,6 +62,10 @@ jobs:
         run: |
           if jq -e '.notify' /tmp/addx/changes.json > /dev/null; then python3 -I scripts/discord.py notify notify.json; fi
           if jq -e '.digest' /tmp/addx/changes.json > /dev/null; then python3 -I scripts/discord.py digest digest.json; fi
+      # Apps Script(checkRetries_)가 이 단계의 이름으로 하루 한도 초과를 알아본다. 이름을 바꾸면 거기도 바꾼다
+      - name: 하루 한도 초과라 다시 돌리지 않기
+        if: failure() && steps.ask.outputs.daily_quota == '1'
+        run: echo "Gemini 하루 한도를 넘었어요. 한도는 미국 태평양 시간 자정(한국 17시, 서머타임에는 16시)에 새로 차요"
       - name: 실패하면 알리기
         if: failure()
         env:

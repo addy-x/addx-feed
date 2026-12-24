@@ -2,11 +2,12 @@
 
 사용: python3 -I -m unittest discover -s tests
 """
-import io, json, os, sys, unittest, urllib.error
+import contextlib, io, json, os, sys, tempfile, unittest, urllib.error
 from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
 import geminiapi
+import update
 
 LIST = [
     {"name": "models/gemini-3.8-flash", "supportedGenerationMethods": ["generateContent", "countTokens"]},
@@ -31,6 +32,13 @@ class FakeResp(io.BytesIO):
 
 def ok(model):
     return FakeResp(json.dumps({"candidates": [{"content": {"parts": [{"text": "hi"}]}}], "modelVersion": model}).encode())
+
+
+def quota(quota_id, delay="0s"):
+    return http(429, json.dumps({"error": {"code": 429, "message": "You exceeded your current quota. " + "x" * 400, "details": [
+        {"@type": "type.googleapis.com/google.rpc.QuotaFailure", "violations": [
+            {"quotaId": quota_id, "quotaValue": "20", "quotaDimensions": {"model": "gemini-3.8-flash"}}]},
+        {"@type": "type.googleapis.com/google.rpc.RetryInfo", "retryDelay": delay}]}}, indent=2))
 
 
 def http(code, msg="err"):
@@ -62,15 +70,15 @@ class PickTest(unittest.TestCase):
 class CandidatesTest(unittest.TestCase):
     def test_order_without_env(self):
         c = geminiapi.candidates("", "k", lambda k: LIST)
-        self.assertEqual(c, ["gemini-3.8-flash", "gemini-flash-latest"])
+        self.assertEqual(c, ["gemini-3.8-flash", "gemini-3.5-flash-lite"])
 
     def test_env_first_and_deduped(self):
         c = geminiapi.candidates("gemini-3.6-flash", "k", lambda k: LIST)
-        self.assertEqual(c, ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-flash-latest"])
+        self.assertEqual(c, ["gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite"])
 
     def test_list_failure_still_has_fallbacks(self):
         c = geminiapi.candidates("", "k", lambda k: [])
-        self.assertEqual(c, [geminiapi.FALLBACK_MODEL, geminiapi.LATEST_ALIAS])
+        self.assertEqual(c, [geminiapi.FALLBACK_MODEL, geminiapi.FALLBACK_LITE])
 
     def test_bad_env_name_skipped(self):
         c = geminiapi.candidates("../evil?x", "k", lambda k: [])
@@ -106,10 +114,47 @@ class GenerateTest(unittest.TestCase):
         (res, model), calls = self.run_with(lambda m, n: http(503) if n < 3 else ok(m))
         self.assertEqual(calls, ["gemini-3.8-flash"] * 3)
 
-    def test_quota_exhausted_moves_on(self):
-        (res, model), calls = self.run_with(lambda m, n: http(429) if m == "gemini-3.8-flash" else ok(m))
-        self.assertEqual(model, "gemini-flash-latest")
-        self.assertEqual(calls, ["gemini-3.8-flash"] * 3 + ["gemini-flash-latest"])
+    def test_minute_quota_moves_on(self):
+        (res, model), calls = self.run_with(lambda m, n: quota("GenerateRequestsPerMinutePerProjectPerModel-FreeTier") if m == "gemini-3.8-flash" else ok(m))
+        self.assertEqual(model, "gemini-3.5-flash-lite")
+        self.assertEqual(calls, ["gemini-3.8-flash"] * 3 + ["gemini-3.5-flash-lite"])
+
+    def test_daily_quota_stops_at_once_and_names_the_limit(self):
+        calls = []
+
+        def se(m, n):
+            calls.append(m)
+            return quota("GenerateRequestsPerDayPerProjectPerModel-FreeTier")
+        with self.assertRaises(geminiapi.DailyQuotaError) as cm:
+            self.run_with(se)
+        self.assertEqual(calls, ["gemini-3.8-flash"])
+        self.assertIn("GenerateRequestsPerDayPerProjectPerModel-FreeTier (값 20, 모델 gemini-3.8-flash)", str(cm.exception))
+
+    def test_waits_as_long_as_the_server_asks(self):
+        waits = []
+        answers = [quota("GenerateRequestsPerMinutePerProjectPerModel", "37.5s"), ok("m")]
+        with mock.patch("urllib.request.urlopen", mock.Mock(side_effect=answers)):
+            geminiapi.generate({}, "k", wait=20, lister=lambda k: LIST, sleep=waits.append)
+        self.assertEqual(waits, [37.5])
+
+    def test_odd_429_bodies_are_not_daily(self):
+        for raw in ("", "not json", "[]", '{"error": "x"}', '{"error": {"details": [{"violations": [{}]}]}}'):
+            self.assertEqual(geminiapi.quota_info(raw), ("", False, 0))
+
+    def test_low_thinking_and_dropped_when_refused(self):
+        sent = []
+
+        def fake(req, timeout=0):
+            sent.append(json.loads(req.data)["generationConfig"])
+            if len(sent) == 1:
+                raise http(400, "Thinking level is not supported for this model.")
+            return ok("m")
+        body = {"generationConfig": {"responseMimeType": "application/json"}}
+        with mock.patch("urllib.request.urlopen", fake):
+            geminiapi.generate(body, "k", lister=lambda k: LIST, sleep=lambda s: None)
+        self.assertEqual(sent, [{"responseMimeType": "application/json", "thinkingConfig": {"thinkingLevel": "low"}},
+                                {"responseMimeType": "application/json"}])
+        self.assertNotIn("thinkingConfig", body["generationConfig"])
 
     def test_bad_key_stops_and_masks(self):
         with self.assertRaises(geminiapi.GeminiError) as cm:
@@ -127,7 +172,7 @@ class GenerateTest(unittest.TestCase):
 
     def test_timeout_moves_to_next_model(self):
         (res, model), calls = self.run_with(lambda m, n: TimeoutError("read timed out") if m == "gemini-3.8-flash" else ok(m))
-        self.assertEqual(calls, ["gemini-3.8-flash", "gemini-flash-latest"])
+        self.assertEqual(calls, ["gemini-3.8-flash", "gemini-3.5-flash-lite"])
 
     def test_budget_stops(self):
         t = [0]
@@ -150,6 +195,32 @@ class GenerateTest(unittest.TestCase):
         self.assertEqual(geminiapi.used_model({"modelVersion": "gemini-3.8-flash"}, "gemini-flash-latest"),
                          "gemini-flash-latest (gemini-3.8-flash)")
         self.assertEqual(geminiapi.used_model({}, "gemini-3.8-flash"), "gemini-3.8-flash")
+
+
+class DailyQuotaSignalTest(unittest.TestCase):
+    """하루 한도 초과가 update.py -> feed.yml -> Code.gs로 전해지는지"""
+
+    def ask(self, error):
+        with tempfile.TemporaryDirectory() as d:
+            out = os.path.join(d, "out")
+            open(out, "w").close()
+            with mock.patch.dict(os.environ, {"GEMINI_API_KEY": "k", "GITHUB_OUTPUT": out}), \
+                    mock.patch.object(update, "WORK", d), mock.patch.object(geminiapi, "generate", side_effect=error):
+                with self.assertRaises(SystemExit):
+                    update.ask()
+            with open(out, encoding="utf-8") as f:
+                return f.read()
+
+    def test_only_daily_quota_sets_output(self):
+        self.assertEqual(self.ask(geminiapi.DailyQuotaError("x")), "daily_quota=1\n")
+        self.assertEqual(self.ask(geminiapi.GeminiError("x")), "")
+
+    def test_step_name_matches_apps_script(self):
+        root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+        with open(os.path.join(root, "apps-script", "Code.gs"), encoding="utf-8") as f:
+            name = f.read().split("const QUOTA_STEP = '")[1].split("'")[0]
+        with open(os.path.join(root, ".github", "workflows", "feed.yml"), encoding="utf-8") as f:
+            self.assertIn(f"- name: {name}\n", f.read())
 
 
 if __name__ == "__main__":
