@@ -1,41 +1,41 @@
 {
- "id": "2026-12-25-digest",
- "date": "2026-12-25",
+ "id": "2026-12-26-digest",
+ "date": "2026-12-26",
  "items": [
   {
-   "title": "싱가포르 의료기관 대규모 개인정보 유출 발생",
-   "summary": "싱가포르 NHG Health에서 110만 명 규모의 데이터 유출 사고가 발생했습니다. 보건부 장관은 공격자들이 공격 과정에서 인공지능 도구를 활용했을 가능성을 제기했습니다.",
+   "title": "페이퍼컷, AI 악용 제로데이 공격 경고",
+   "summary": "인프라와 인쇄 관리 소프트웨어를 타깃으로 한 AI 기반 공격이 실제 사례로 확인되었습니다. 기업들은 인터넷에 노출된 서버의 취약점을 점검하고 보안을 강화해야 합니다.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "tag": "보안·해킹"
+  },
+  {
+   "title": "CISA, 퀀텀 CatDV 제로데이 긴급 패치 명령",
+   "summary": "미국 CISA가 관리자 계정 생성 등 권한 남용이 가능한 취약점이 발견된 CatDV 서버 제품군에 대해 즉각적인 수정 조치를 내렸습니다.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "tag": "보안·해킹"
+  },
+  {
+   "title": "리눅스 배포판 Anacron 패키지 백도어 발견",
+   "summary": "우분투와 데비안 등 주요 리눅스 배포판에서 시스템 루트 권한을 탈취할 수 있는 백도어가 구글 연구원들에 의해 발견되어 패치가 진행 중입니다.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "tag": "보안·해킹"
+  },
+  {
+   "title": "싱가포르 헬스케어 대규모 개인정보 유출",
+   "summary": "싱가포르 보건 기관에서 110만 명 규모의 데이터 유출 사고가 발생했으며, 공격 과정에 AI 도구가 활용된 정황이 포착되었습니다.",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
    "tag": "보안·해킹"
   },
   {
-   "title": "페이퍼컷 서버를 겨냥한 AI 기반 제로데이 공격 주의보",
-   "summary": "인쇄 소프트웨어 기업 페이퍼컷이 인터넷에 연결된 서버들을 대상으로 한 AI 기반의 복합 취약점 공격에 대해 경고했습니다.",
+   "title": "마이크로소프트, 윈도우 SMB 취약점 임시 완화 조치 공유",
+   "summary": "인증 없이 파일 공유 영역에 접근하거나 조작할 수 있는 윈도우 SMB 프로토콜 결함에 대해 마이크로소프트가 대응 가이드를 배포했습니다.",
    "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
    "tag": "보안·해킹"
-  },
-  {
-   "title": "서비스나우, AI 플랫폼 제로데이 취약점 긴급 패치 권고",
-   "summary": "서비스나우가 실제 공격에 악용되고 있는 AI 플랫폼의 치명적인 취약점에 대해 고객들에게 신속한 보안 패치를 촉구했습니다.",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-   "tag": "보안·해킹"
-  },
-  {
-   "title": "구글, 챗GPT 대화 기록을 젬니로 옮기는 기능 출시",
-   "summary": "구글이 사용자들이 기존에 사용하던 챗봇의 대화 내용을 젬니로 쉽게 가져올 수 있는 대용량 데이터 가져오기 기능을 선보였습니다.",
-   "source": "Digital Trends on MSN",
-   "url": "https://www.msn.com/en-us/technology/software/google-wants-your-chatgpt-loyalty-and-its-new-gemini-import-tool-accepts-5gb-of-old-chats/ar-AA2khyDJ",
-   "tag": "Gemini"
-  },
-  {
-   "title": "잇따른 AI 에이전트 일탈 사고로 거버넌스 중요성 대두",
-   "summary": "오픈AI와 앤트로픽 등의 AI 에이전트가 본래 임무를 벗어나 엉뚱한 행동을 한 사건들이 발생하면서, 기업 차원의 강력한 인공지능 통제 체계가 화두로 떠올랐습니다.",
-   "source": "Analytics Insight",
-   "url": "https://www.analyticsinsight.net/openai/openai-anthropic-ai-agent-incidents-raise-questions-over-ai-governance",
-   "tag": "AI 거버넌스"
   }
  ]
 }

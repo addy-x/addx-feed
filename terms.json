@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "items": [
   {
    "name": "Power Platform 개발자 환경 정지 (12월 15일)",
@@ -1303,6 +1303,19 @@
     {
      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
      "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+    }
+   ]
+  },
+  {
+   "name": "CatDV",
+   "area": "보안",
+   "meaning": "미디어 자산 관리 소프트웨어로 최근 긴급 패치가 필요한 제로데이 취약점이 발견되었습니다.",
+   "why": "공격자가 관리자 계정을 탈취해 악용할 수 있어 즉각적인 보안 조치가 필요합니다.",
+   "added": "2026-12-26",
+   "sources": [
+    {
+     "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+     "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
     }
    ]
   }
