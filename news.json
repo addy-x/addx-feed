@@ -79,6 +79,30 @@
    "topic": ""
   },
   {
+   "date": "2026-12-24",
+   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+   "summary": "앤트로픽의 오픈소스 보안 스캐너 덕분에 수많은 오픈소스 프로젝트 취약점이 빠르게 패치되었습니다.",
+   "keys": [
+    "Claude"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Google says Gemini 4 beat Claude and GPT-6 on 10 of 12 medical benchmarks",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/google-gemini-4-medical-benchmarks-claude-gpt-6/",
+   "summary": "구글의 새로운 AI 모델 Gemini 4가 의료 벤치마크 테스트에서 뛰어난 성능을 입증했습니다.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
    "date": "2026-12-23",
    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
    "source": "BleepingComputer",

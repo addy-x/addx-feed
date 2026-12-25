@@ -1292,6 +1292,19 @@
      "url": "https://www.freep.com/press-release/story/286060/hproxy-opens-a-free-mcp-server-and-proxy-api-for-ai-agents-with-a-claude-code-plugin-and-a-gemini-cli-extension/"
     }
    ]
+  },
+  {
+   "name": "OSS Scanner",
+   "area": "AI·에이전트",
+   "meaning": "오픈소스 프로젝트의 보안 취약점을 자동으로 찾아내어 리포트를 생성하는 도구입니다.",
+   "why": "개발자와 보안 담당자가 오픈소스 코드의 숨겨진 위험을 사전에 파악하고 수정하는 데 도움을 줍니다.",
+   "added": "2026-12-25",
+   "sources": [
+    {
+     "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+     "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+    }
+   ]
   }
  ]
 }
