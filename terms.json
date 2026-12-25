@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "items": [
   {
    "name": "Power Platform 개발자 환경 정지 (12월 15일)",
@@ -1277,6 +1277,19 @@
     {
      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+    }
+   ]
+  },
+  {
+   "name": "HProxy",
+   "area": "AI·에이전트",
+   "meaning": "AI 어시스턴트와 에이전트가 실시간 프록시 리스트를 활용하고 점검할 수 있도록 지원하는 무료 MCP 서버 및 프록시 API 서비스예요.",
+   "why": "다양한 AI 툴과 연동해 프록시 환경을 테스트하고 관리하는 개발 과정에서 유용하게 쓰여요.",
+   "added": "2026-12-25",
+   "sources": [
+    {
+     "title": "HProxy Opens a Free MCP Server and Proxy API for AI Agents, With a Claude Code Plugin and a Gemini CLI Extension",
+     "url": "https://www.freep.com/press-release/story/286060/hproxy-opens-a-free-mcp-server-and-proxy-api-for-ai-agents-with-a-claude-code-plugin-and-a-gemini-cli-extension/"
     }
    ]
   }

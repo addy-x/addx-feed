@@ -2,6 +2,19 @@
  "updated": "2026-12-25",
  "items": [
   {
+   "date": "2026-12-25",
+   "title": "Putting a Leash on AI in 2027: Why Permissions and Governance are the Next Big Battleground",
+   "source": "Analytics Insight",
+   "url": "https://www.analyticsinsight.net/artificial-intelligence/putting-a-leash-on-ai-in-2027-why-permissions-and-governance-are-the-next-big-battleground",
+   "summary": "자율형 AI 에이전트가 시스템 접근과 권한 실행 범위가 넓어지면서 거버넌스와 보안의 중요성이 더욱 강조되고 있어요.",
+   "keys": [
+    "AI 에이전트",
+    "AI 거버넌스"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
    "date": "2026-12-24",
    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
    "source": "Microsoft 보안 블로그",
@@ -22,6 +35,45 @@
    "keys": [
     "AI 에이전트",
     "AI 거버넌스"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-24",
+   "title": "HProxy Opens a Free MCP Server and Proxy API for AI Agents, With a Claude Code Plugin and a Gemini CLI Extension",
+   "source": "Detroit Free Press",
+   "url": "https://www.freep.com/press-release/story/286060/hproxy-opens-a-free-mcp-server-and-proxy-api-for-ai-agents-with-a-claude-code-plugin-and-a-gemini-cli-extension/",
+   "summary": "HProxy가 Claude Code와 Gemini CLI 등에서 활용할 수 있는 무료 MCP 서버와 프록시 API를 공개했어요.",
+   "keys": [
+    "MCP",
+    "Claude",
+    "Gemini"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Anthropic updates Claude’s seven hard constraints and adds rules for working with other AI agents",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/anthropic-updates-claude-hard-constraints-ai-agents/",
+   "summary": "앤스로픽이 Claude의 핵심 헌법을 개정하여 7가지 엄격한 제약 조건을 업데이트하고 다른 AI 에이전트와 협력할 때의 규칙을 추가했어요.",
+   "keys": [
+    "Claude",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Google wants your ChatGPT loyalty, and its new Gemini import tool accepts 5GB of old chats",
+   "source": "Digital Trends on MSN",
+   "url": "https://www.msn.com/en-us/technology/software/google-wants-your-chatgpt-loyalty-and-its-new-gemini-import-tool-accepts-5gb-of-old-chats/ar-AA2khyDJ",
+   "summary": "구글이 사용자가 기존 ChatGPT 대화 기록을 최대 5GB까지 손쉽게 Gemini로 가져올 수 있는 마이그레이션 도구를 선보였어요.",
+   "keys": [
+    "Gemini"
    ],
    "section": "main",
    "topic": ""
