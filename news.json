@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
+  {
+   "date": "2026-12-27",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "summary": "올랜도 헬스가 IT 시스템을 마비시킨 AI 기반 ARTEX 사이버 공격의 피해를 입었다고 확인했습니다.",
+   "keys": [],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Google is replacing Gemini Gems with Skills, and free users get them too",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/google-gemini-gems-replaced-by-skills/",
+   "summary": "구글이 Gemini의 젬 기능을 모든 사용자에게 무료로 제공되는 맞춤형 스킬로 전면 개편합니다.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "main",
+   "topic": ""
+  },
   {
    "date": "2026-12-25",
    "title": "Putting a Leash on AI in 2027: Why Permissions and Governance are the Next Big Battleground",
@@ -855,227 +877,6 @@
    "source": "Fox News on MSN",
    "url": "https://www.msn.com/en-us/news/other/major-energy-company-data-breach-exposes-personal-information/ar-AA2jZjT6",
    "summary": "미국 대형 에너지 기업 NRG 에너지가 외부 침해로 고객의 기본 인적 사항이 유출되는 사고를 겪었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "summary": "회계 플랫폼 프레시북스가 보안 위협을 감지한 뒤 24시간 넘게 전 시스템을 오프라인으로 전환했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "summary": "폴란드 에너지 대기업 두 곳이 사이버 공격을 받아 주유소 판매와 전산 운영에 차질이 생겼어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "summary": "1Password 브라우저 확장의 취약점으로 금고 잠금 해제 시 웹사이트에 데이터가 샐 위험이 확인되었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "summary": "챗봇을 통한 민감 정보 유출을 막으려면 자동화된 보안 테스트와 가드레일 통제가 필수적이라고 강조되었어요.",
-   "keys": [
-    "AI 에이전트",
-    "AI 거버넌스"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "summary": "침해된 워드프레스 웹사이트를 통해 확산되는 새로운 러스트 기반 백도어 수오미랫이 발견되었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "summary": "마이텔 협업 도구에서 원격 코드 실행을 유발하는 취약점 8종이 실제 해킹 공격에 악용되고 있어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "MDASH helps teams strengthen cryptography in source code",
-   "source": "Microsoft 보안 블로그",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
-   "summary": "Microsoft가 소스 코드 내 취약한 암호 체계를 분석하고 포스트 양자 암호 전환을 지원하는 MDASH 탐지 기능을 공개했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "summary": "대형 임상검사 업체인 Quest Diagnostics에서 해킹 사고가 발생해 환자 약 245만 명의 개인 및 의료 정보가 유출됐어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "summary": "구글 연구진이 MPTCP 설정 없이 일반 단일 TCP 연결만으로도 리눅스 커널 취약점을 촉발할 수 있음을 실험으로 입증했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "summary": "앱스토어에 유포된 가짜 Meta Muse AI 에이전트 앱들이 2단계 인증을 우회하여 소셜미디어 계정을 탈취하는 피해가 발생했어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Anthropic draws new red lines for Claude's AI research",
-   "source": "The News International",
-   "url": "https://www.thenews.com.pk/latest/1428260-anthropic-draws-new-red-lines-for-claudes-ai-research",
-   "summary": "Anthropic이 안전 정책을 개정하며 Claude를 활용한 AI 연구 작업에 대해 더 엄격한 제한 기준을 새롭게 마련했어요.",
-   "keys": [
-    "Claude",
-    "AI 거버넌스"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-19",
-   "title": "AI governance roles can pay over $400,000 amid ethics demand",
-   "source": "NewsBytes",
-   "url": "https://www.newsbytesapp.com/news/science/ai-governance-roles-can-pay-over-400000-amid-ethics-demand/tldr",
-   "summary": "AI 시스템의 자율성이 커지면서 데이터 유출과 윤리적 위험을 통제하는 AI 거버넌스 전문 인력의 수요와 가치가 크게 치솟고 있어요.",
-   "keys": [
-    "AI 거버넌스"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Make space for smarter AI: curate, clean, and optimize your Dataverse data",
-   "source": "Microsoft Power Platform 블로그",
-   "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/12/18/curate-clean-optimize-dataverse-data/",
-   "summary": "AI 에이전트의 효율적인 동작을 위해 Dataverse 데이터를 보관 목적에 맞춰 정리하고 최적화하는 방안을 안내해요.",
-   "keys": [
-    "Power Platform",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Football association reports data breach after cyber incident at site provider",
-   "source": "NL Times",
-   "url": "https://nltimes.nl/2026/12/19/football-association-reports-data-breach-cyber-incident-site-provider",
-   "summary": "네덜란드 축구협회의 웹사이트 위탁 관리 업체가 침해 공격을 받아 120만 회원 관련 데이터가 유출되었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Google just gave the Gemini app a voice upgrade to make conversations feel more human",
-   "source": "Digital Trends on MSN",
-   "url": "https://www.msn.com/en-us/technology/software/google-just-gave-the-gemini-app-a-voice-upgrade-to-make-conversations-feel-more-human/ar-AA2jX1LF",
-   "summary": "구글이 Gemini 앱의 음성 대화 품질을 높이고 백그라운드에서 멀티태스킹을 맡아 처리할 수 있는 에이전트 기능을 강화했어요.",
-   "keys": [
-    "Gemini",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "source": "Google AI 블로그",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "summary": "Google이 에이전트 시대를 맞아 Gemini Neon과 Gemma 4 등 올 한 해 이뤄낸 주요 AI 연구 성과를 정리해 공개했어요.",
-   "keys": [
-    "Gemini",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Google Released Gemini Decision 2 — Here's What's New And Better Than Before",
-   "source": "Engadget on MSN",
-   "url": "https://www.msn.com/en-us/news/other/google-released-gemini-decision-2-heres-whats-new-and-better-than-before/ar-AA2jWOf7",
-   "summary": "Google이 이전 버전 대비 연산 속도와 정확도를 크게 끌어올린 차세대 의사결정 모델 Gemini Decision 2를 선보였어요.",
-   "keys": [
-    "Gemini"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-19",
-   "title": "AT&T agrees to $59 million multistate settlement over two data breaches",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/articles/t-agrees-59-million-multistate-170000606.html",
-   "summary": "AT&T가 과거 발생한 두 건의 대규모 데이터 유출 사건을 해결하기 위해 5,900만 달러 규모의 합의에 도달했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Latest Data Breach news",
-   "source": "Bleeping Computer",
-   "url": "https://www.bleepingcomputer.com/tag/data-breach/",
-   "summary": "일본 최대 전력회사 JERA가 외부 공격자의 시스템 침해로 데이터가 유출되는 피해를 입었다고 밝혔어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-   "summary": "미국 내 주요 기반시설 및 산업제어시스템을 표적으로 사이버 공격을 감행한 러시아 연계 해커가 실형을 선고받았어요.",
    "keys": [],
    "section": "security",
    "topic": "침해·유출"

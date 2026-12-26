@@ -1,40 +1,40 @@
 {
- "id": "2026-12-26-digest",
- "date": "2026-12-26",
+ "id": "2026-12-27-digest",
+ "date": "2026-12-27",
  "items": [
   {
-   "title": "페이퍼컷, AI 악용 제로데이 공격 경고",
-   "summary": "인프라와 인쇄 관리 소프트웨어를 타깃으로 한 AI 기반 공격이 실제 사례로 확인되었습니다. 기업들은 인터넷에 노출된 서버의 취약점을 점검하고 보안을 강화해야 합니다.",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "title": "올랜도 헬스, AI 기반 ARTEX 사이버 공격으로 피해",
+   "summary": "미국 올랜도 헬스가 최근 발생한 AI 기반 ARTEX 사이버 공격으로 인해 IT 시스템이 중단되는 피해를 입었다고 밝혔습니다. 보안 업계는 AI를 활용한 고도화된 위협에 대한 대비를 강조하고 있습니다.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
    "tag": "보안·해킹"
   },
   {
-   "title": "CISA, 퀀텀 CatDV 제로데이 긴급 패치 명령",
-   "summary": "미국 CISA가 관리자 계정 생성 등 권한 남용이 가능한 취약점이 발견된 CatDV 서버 제품군에 대해 즉각적인 수정 조치를 내렸습니다.",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "title": "구글, Gemini 젬(Gems)을 무료 스킬(Skills)로 개편",
+   "summary": "구글이 AI 챗봇 Gemini의 커스텀 기능인 젬을 스킬로 교체하며 무료 사용자에게도 전면 개방합니다. 이를 통해 사용자들은 더 유연하고 확장된 맞춤형 AI 기능을 경험할 수 있게 됩니다.",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/google-gemini-gems-replaced-by-skills/",
+   "tag": "Gemini"
+  },
+  {
+   "title": "코인베이스, 크리스마스 당일 해킹으로 자금 유출 발생",
+   "summary": "가상자산 거래소 코인베이스가 크리스마스에 발생한 플랫폼 취약점 악용 공격으로 인해 자산이 유출되었다고 확인했습니다. 회사는 즉각적인 패치와 함께 고객 자산은 안전하다고 밝혔습니다.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
    "tag": "보안·해킹"
   },
   {
-   "title": "리눅스 배포판 Anacron 패키지 백도어 발견",
-   "summary": "우분투와 데비안 등 주요 리눅스 배포판에서 시스템 루트 권한을 탈취할 수 있는 백도어가 구글 연구원들에 의해 발견되어 패치가 진행 중입니다.",
+   "title": "데비안 및 우분투 패키지에서 리눅스 백도어 발견",
+   "summary": "구글 보안 연구원들이 주요 리눅스 배포판의 Anacron 패키지에 숨겨져 있던 백도어를 발견했습니다. 이 취약점을 통해 공격자는 권한을 상승시켜 시스템을 장악할 수 있습니다.",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
    "tag": "보안·해킹"
   },
   {
-   "title": "싱가포르 헬스케어 대규모 개인정보 유출",
-   "summary": "싱가포르 보건 기관에서 110만 명 규모의 데이터 유출 사고가 발생했으며, 공격 과정에 AI 도구가 활용된 정황이 포착되었습니다.",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-   "tag": "보안·해킹"
-  },
-  {
-   "title": "마이크로소프트, 윈도우 SMB 취약점 임시 완화 조치 공유",
-   "summary": "인증 없이 파일 공유 영역에 접근하거나 조작할 수 있는 윈도우 SMB 프로토콜 결함에 대해 마이크로소프트가 대응 가이드를 배포했습니다.",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "title": "애플, 에어드롭 인증 취약점 패치 발표",
+   "summary": "주변의 공격자가 사용자의 동의 없이 아이폰에서 PDF 파일을 열 수 있게 만드는 심각한 인증 취약점이 발견되었습니다. 애플은 최신 iOS 업데이트를 통해 해당 문제를 신속하게 해결했습니다.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
    "tag": "보안·해킹"
   }
  ]
