@@ -27,6 +27,18 @@
    "topic": "취약점·패치"
   },
   {
+   "date": "2026-12-25",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "summary": "싱가포르 의료기관이 110만 명 규모의 개인정보 유출 사고를 겪었으며, 공격에 AI 도구가 활용되었을 가능성이 제기되었습니다.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
    "date": "2026-12-24",
    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
    "source": "Microsoft 보안 블로그",
