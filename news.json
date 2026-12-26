@@ -115,6 +115,16 @@
    "topic": ""
   },
   {
+   "date": "2026-12-24",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "summary": "해커들이 AI 도구를 활용해 인터넷에 연결된 PaperCut 서버의 취약점을 공격하고 있습니다.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
    "date": "2026-12-23",
    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
    "source": "BleepingComputer",
