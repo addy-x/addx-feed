@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
   {
    "name": "Power Platform 개발자 환경 정지 (12월 15일)",
@@ -1316,6 +1316,19 @@
     {
      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
+    }
+   ]
+  },
+  {
+   "name": "Claude Opus 5.6",
+   "area": "AI·에이전트",
+   "meaning": "Anthropic이 출시한 고성능 AI 모델로, 향상된 코딩과 공간 추론 능력을 제공합니다.",
+   "why": "기업 환경에서 더 복잡한 에이전트 작업을 안전하게 수행하기 위해 알아야 합니다.",
+   "added": "2026-12-27",
+   "sources": [
+    {
+     "title": "What Do Anthropic (ANT) Claude Upgrades Mean For Safety And Enterprise AI?",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-claude-upgrades-mean-130907493.html"
     }
    ]
   }
