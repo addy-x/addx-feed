@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
   {
    "name": "Power Platform 개발자 환경 정지 (12월 15일)",
@@ -1329,6 +1329,19 @@
     {
      "title": "What Do Anthropic (ANT) Claude Upgrades Mean For Safety And Enterprise AI?",
      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-claude-upgrades-mean-130907493.html"
+    }
+   ]
+  },
+  {
+   "name": "Gemini Carbon and Neon",
+   "area": "AI·에이전트",
+   "meaning": "구글이 암호 해독 방지 등 강화된 안전 가이드라인을 적용하기 시작한 최신 AI 모델입니다.",
+   "why": "AI 모델의 안전성과 암호화 무결성을 보호하기 위한 보안 조치와 연관되어 있어 알아두어야 합니다.",
+   "added": "2026-12-28",
+   "sources": [
+    {
+     "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+     "url": "https://www.msn.com/en-us/news/other/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/ar-AA2krj4E"
     }
    ]
   }

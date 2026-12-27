@@ -1,41 +1,27 @@
 {
- "id": "2026-12-27-digest",
- "date": "2026-12-27",
+ "id": "2026-12-28-digest",
+ "date": "2026-12-28",
  "items": [
   {
-   "title": "올랜도 헬스, AI 기반 ARTEX 사이버 공격으로 피해",
-   "summary": "미국 올랜도 헬스가 최근 발생한 AI 기반 ARTEX 사이버 공격으로 인해 IT 시스템이 중단되는 피해를 입었다고 밝혔습니다. 보안 업계는 AI를 활용한 고도화된 위협에 대한 대비를 강조하고 있습니다.",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "title": "구글, Gemini 모델에 암호 해독 방지 안전 가이드라인 도입",
+   "summary": "구글 딥마인드가 최신 Gemini 모델인 Carbon과 Neon에 암호화 무결성을 보호하고 악용을 막기 위한 새로운 안전 장치를 적용했습니다. 이는 최근 AI 모델의 보안 리스크를 줄이기 위한 업계의 흐름과 일치합니다.",
+   "source": "Reuters on MSN",
+   "url": "https://www.msn.com/en-us/news/other/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/ar-AA2krj4E",
    "tag": "보안·해킹"
   },
   {
-   "title": "구글, Gemini 젬(Gems)을 무료 스킬(Skills)로 개편",
-   "summary": "구글이 AI 챗봇 Gemini의 커스텀 기능인 젬을 스킬로 교체하며 무료 사용자에게도 전면 개방합니다. 이를 통해 사용자들은 더 유연하고 확장된 맞춤형 AI 기능을 경험할 수 있게 됩니다.",
-   "source": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/google-gemini-gems-replaced-by-skills/",
-   "tag": "Gemini"
-  },
-  {
-   "title": "코인베이스, 크리스마스 당일 해킹으로 자금 유출 발생",
-   "summary": "가상자산 거래소 코인베이스가 크리스마스에 발생한 플랫폼 취약점 악용 공격으로 인해 자산이 유출되었다고 확인했습니다. 회사는 즉각적인 패치와 함께 고객 자산은 안전하다고 밝혔습니다.",
+   "title": "코인베이스, 크리스마스 당일 발생한 8천만 달러 규모 암호화폐 탈취 사건 확인",
+   "summary": "미국 암호화폐 거래소 코인베이스가 크리스마스에 플랫폼 취약점을 악용한 해킹으로 법인 자금이 유출된 사고를 공식 확인했습니다. 수천만 달러 규모의 자산이 무단 인출된 경위를 조사 중입니다.",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
    "tag": "보안·해킹"
   },
   {
-   "title": "데비안 및 우분투 패키지에서 리눅스 백도어 발견",
-   "summary": "구글 보안 연구원들이 주요 리눅스 배포판의 Anacron 패키지에 숨겨져 있던 백도어를 발견했습니다. 이 취약점을 통해 공격자는 권한을 상승시켜 시스템을 장악할 수 있습니다.",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-   "tag": "보안·해킹"
-  },
-  {
-   "title": "애플, 에어드롭 인증 취약점 패치 발표",
-   "summary": "주변의 공격자가 사용자의 동의 없이 아이폰에서 PDF 파일을 열 수 있게 만드는 심각한 인증 취약점이 발견되었습니다. 애플은 최신 iOS 업데이트를 통해 해당 문제를 신속하게 해결했습니다.",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "tag": "보안·해킹"
+   "title": "앤스로픽 CEO 다리오 아모데이가 밝힌 Claude 활용 의사결정 방식",
+   "summary": "앤스로픽 최고경영자가 사내 의사결정 과정에서 자신의 편향을 줄이고 놓치기 쉬운 부분을 보완하기 위해 Claude를 적극 활용하고 있다고 밝혔습니다.",
+   "source": "Insider on MSN",
+   "url": "https://www.msn.com/en-us/technology/artificial-intelligence/how-anthropic-ceo-dario-amodei-uses-claude-to-make-company-decisions/ar-AA2kpQjX",
+   "tag": "Claude"
   }
  ]
 }

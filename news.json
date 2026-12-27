@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
   {
    "date": "2026-12-27",
@@ -10,6 +10,18 @@
    "keys": [],
    "section": "security",
    "topic": "침해·유출"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+   "source": "Reuters on MSN",
+   "url": "https://www.msn.com/en-us/news/other/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/ar-AA2krj4E",
+   "summary": "구글 딥마인드가 최신 Gemini 모델에 암호 해독 및 보안 약화 악용을 방지하는 안전 가이드라인을 도입했습니다.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
   },
   {
    "date": "2026-12-26",
@@ -822,88 +834,6 @@
    ],
    "section": "security",
    "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "summary": "OpenAI와 Claude Code 등 유명 AI 프로젝트 깃허브 이슈에 가짜 해결책을 달아 악성 파워쉘 명령을 실행시키는 공격이 확산되고 있어요.",
-   "keys": [
-    "Claude"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Samsung Galaxy Phones Let Google Gemini Read Private App Screens, Exposing Bank PINs and Login Codes in Security Test",
-   "source": "International Business Times Singapore",
-   "url": "https://www.ibtimes.sg/samsung-galaxy-phones-let-google-gemini-read-private-app-screens-exposing-bank-pins-login-codes-97797",
-   "summary": "삼성 갤럭시 환경의 보안 테스트에서 Google Gemini가 비공개 앱 화면을 읽어 금융 PIN과 인증 코드를 노출할 수 있는 결함이 확인되었어요.",
-   "keys": [
-    "Gemini"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Alberta data breach raises identity theft fears as criminal group publishes stolen records",
-   "source": "The News International",
-   "url": "https://www.thenews.com.pk/latest/1428371-alberta-data-breach-raises-identity-theft-fears-as-criminal-group-publishes-stolen-records",
-   "summary": "캐나다 앨버타 정부 전산망이 사이버 침해를 입어 35만 명에 달하는 주민의 의료 및 사회보장 정보가 외부로 유출되었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "I let Google’s new free Gemini agent make calls for me – and it actually worked",
-   "source": "ZDNET",
-   "url": "https://www.zdnet.com/innovation/gemini-agent-free-google-ai-tool/",
-   "summary": "구글의 Gemini agent가 사용자를 대신해 통화 업무를 매끄럽게 처리하며 실무 비서로서의 유용성을 입증했어요.",
-   "keys": [
-    "Gemini",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Claude Duet is replacing Google Gemini on my Android",
-   "source": "Android Police",
-   "url": "https://www.androidpolice.com/claude-duet-is-replacing-google-gemini-on-my-android/",
-   "summary": "안드로이드 모바일 환경에서 기존 구독과 맥락을 연계해 선제적으로 작업을 돕는 Claude Duet 도입이 늘고 있어요.",
-   "keys": [
-    "Claude",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-20",
-   "title": "AI agent use surges at work, but frontier firms pull further ahead",
-   "source": "Small Business Trends on MSN",
-   "url": "https://www.msn.com/en-us/technology/artificial-intelligence/ai-agent-use-surges-at-work-but-frontier-firms-pull-further-ahead/ar-AA2jYNSj",
-   "summary": "기업들의 AI 에이전트 도입이 빠르게 늘면서 적극 활용 기업과 후발 기업 사이의 생산성 격차가 커지고 있어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Major energy company data breach exposes personal information",
-   "source": "Fox News on MSN",
-   "url": "https://www.msn.com/en-us/news/other/major-energy-company-data-breach-exposes-personal-information/ar-AA2jZjT6",
-   "summary": "미국 대형 에너지 기업 NRG 에너지가 외부 침해로 고객의 기본 인적 사항이 유출되는 사고를 겪었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
   }
  ]
 }
