@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
   {
    "name": "Power Platform 개발자 환경 정지 (12월 15일)",
@@ -1342,6 +1342,19 @@
     {
      "title": "Google rolls out Gemini safeguards to curb cryptography risks",
      "url": "https://www.msn.com/en-us/news/other/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/ar-AA2krj4E"
+    }
+   ]
+  },
+  {
+   "name": "Umber Finch",
+   "area": "AI·에이전트",
+   "meaning": "앤스로픽이 Claude 데스크톱 앱에 포함했다가 철회한 데이터 수집 및 기기 지문 채집 모듈입니다.",
+   "why": "AI 클라이언트 앱의 과도한 프라이버시 침해 논란을 이해하는 데 중요합니다.",
+   "added": "2026-12-29",
+   "sources": [
+    {
+     "title": "Anthropic removes Claude app system scanner after privacy backlash",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
     }
    ]
   }
