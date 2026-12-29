@@ -14,6 +14,18 @@
    "topic": "AI·에이전트 보안"
   },
   {
+   "date": "2026-12-29",
+   "title": "Anthropic removes Claude app system scanner after privacy backlash",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "summary": "앤트로픽은 클로드 데스크톱 앱에서 논란이 된 사용자 기기 스캔 모듈을 삭제했어요.",
+   "keys": [
+    "Claude"
+   ],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
    "date": "2026-12-27",
    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
    "source": "BleepingComputer",
