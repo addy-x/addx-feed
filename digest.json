@@ -1,17 +1,24 @@
 {
- "id": "2026-12-29-digest",
- "date": "2026-12-29",
+ "id": "2026-12-30-digest",
+ "date": "2026-12-30",
  "items": [
   {
-   "title": "구글, Gemini에 암호 해독 방지 안전장치 도입",
-   "summary": "구글이 최신 Gemini 모델에 암호 해독을 방지하는 보안 가이드라인과 안전장치를 순차적으로 적용하고 있습니다. 이는 오픈AI와 앤스로픽의 선례를 따른 조치입니다.",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-   "tag": "Gemini"
+   "title": "구글, 크리스마스 연휴 중 Gemini AI 모델 코드 유출 확인",
+   "summary": "구글이 클라우드 테스트 환경에 대한 해킹 공격으로 최신 Gemini 4 모델의 소스코드가 유출된 사실을 공식 인정했습니다. 공격자는 직원 계정 관련 취약점을 악용해 침투한 것으로 알려졌습니다.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "tag": "보안·해킹"
   },
   {
-   "title": "앤스로픽, Claude 앱 내 데이터 수집 모듈 삭제",
-   "summary": "앤스로픽이 윈도우와 맥용 Claude 데스크톱 앱에 포함되었던 기기 지문 채집 및 데이터 수집 모듈을 프라이버시 논란 끝에 비활성화했습니다.",
+   "title": "PaperCut, 제로데이 취약점 패치 발표",
+   "summary": "PaperCut이 인쇄 관리 소프트웨어의 NG 및 MF 서버에서 악용되던 여러 취약점에 대한 긴급 보안 업데이트를 배포했습니다. 공격자들은 여러 취약점을 연계해 원격 코드 실행을 시도한 것으로 나타났습니다.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "tag": "보안·해킹"
+  },
+  {
+   "title": "앤트로픽, 논란이 된 Claude 앱 내 데이터 수집 모듈 제거",
+   "summary": "앤트로픽이 데스크톱 및 모바일 Claude 앱에 포함되었던 사용자 기기 지문 채집 및 데이터 수집 모듈을 사용자 반발에 따라 삭제 조치했습니다.",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
    "tag": "Claude"

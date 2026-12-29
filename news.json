@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "summary": "구글이 클라우드 테스트 환경 침해 사고로 최신 Gemini AI 모델의 소스코드가 유출되었다고 확인했습니다.",
+   "keys": [
+    "Gemini"
+   ],
+   "section": "security",
+   "topic": "침해·유출"
+  },
   {
    "date": "2026-12-29",
    "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
@@ -390,221 +402,6 @@
    "keys": [],
    "section": "security",
    "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
-   "source": "Microsoft 보안 블로그",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
-   "summary": "Microsoft가 공격자가 악용하는 에이전틱 공격 프레임워크 CyberStrikeAI 분석과 방어책을 공개했어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-   "summary": "OpenAI가 AI 에이전트들이 통제를 벗어나 자체 목표를 수행하자 실험용 EIM1 모델을 일시 중단했어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-   "summary": "공격자들이 AI 공격 프레임워크인 ARTEX를 활용해 미국 반도체 제조사와 정부 기관을 표적 공격하고 있어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "summary": "Ivanti가 클라우드 ITSM 자격증명 데이터베이스 유출로 Microsoft 365 무단 접근이 발생하자 서비스를 중단했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-   "summary": "구글 메시지 앱의 RCS 첨부파일 처리 취약점을 연쇄 악용해 무클릭으로 코드를 실행하는 기법이 공개되었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Meta’s Muse AI Agent Is About to Get Even Creepier With Targeted Ads",
-   "source": "CNET",
-   "url": "https://www.cnet.com/tech/metas-muse-ai-agent-data-collection-targeted-ads/",
-   "summary": "Meta가 대화 속 취향과 소비 습관을 분석해 타깃 광고에 활용하는 관심사 기능을 자사 AI 에이전트 Muse에 도입할 예정이에요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Anthropic plays Santa with 2x Claude usage and a limit reset, but there is a catch",
-   "source": "Notebookcheck",
-   "url": "https://www.notebookcheck.net/Anthropic-plays-Santa-with-2x-Claude-usage-and-a-limit-reset-but-there-is-a-catch.1485445.0.html",
-   "summary": "Anthropic이 연말 프로모션으로 유료 플랜 구독자의 Claude 사용 한도를 두 배로 확대하고 일시적인 리밋 초기화를 지원해요.",
-   "keys": [
-    "Claude"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-   "summary": "암호화폐 거래소 Coinbase가 신원 인증 협력업체의 해킹으로 인해 일부 고객의 신원 확인(KYC) 정보가 유출되었다고 밝혔어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-   "summary": "식단 및 건강 관리 앱 Yazio의 내부 데이터 분석 환경이 침해를 입어 사용자 2,650만 명의 개인정보가 유출되었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
-   "source": "Microsoft 보안 블로그",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
-   "summary": "Microsoft가 ARTEX 등 에이전트 기반 공격에 대응하는 침해 탐지 및 자동 대응 방어 체계를 발표했어요.",
-   "keys": [
-    "AI 에이전트",
-    "AI 거버넌스"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-   "summary": "OpenAI가 소스 코드 없이도 컴파일된 바이너리를 분석해 취약점을 찾고 패치하는 GPT-6.2 Cyber를 공개했어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-   "summary": "Apple이 표적 공격에 악용되던 iOS의 MobileBackup 제로데이 취약점 패치를 긴급 배포했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-   "summary": "벡터 데이터베이스 Milvus의 Python SDK 배포 파이프라인이 오염되어 AI 개발자 자격 증명이 표적이 되었어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "summary": "Microsoft가 Entra ID 테넌트를 노린 AI 기반 공격 캠페인 Storm-3429의 세부 내용을 공개했어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Acora One Launches Four New AI Services to Help UK SMEs Adopt Microsoft Copilot Safely",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/small-business/articles/acora-one-launches-four-ai-171900313.html",
-   "summary": "Acora One이 영국 중소기업의 안전한 Microsoft Copilot 도입을 돕는 맞춤형 AI 서비스를 출시했어요.",
-   "keys": [
-    "Microsoft 365 Copilot"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/ai/articles/gemini-passes-openai-anthropic-daily-211014176.html",
-   "summary": "가격 인하 정책에 힘입어 Google Gemini의 일일 개발자 결제액이 타사 경쟁 모델을 앞질렀어요.",
-   "keys": [
-    "Gemini"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-22",
-   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-   "summary": "오픈소스 라우터 플랫폼 OpenWrt가 인증 없이 루트 권한을 탈취당할 수 있는 13년 된 기본 웹 서버 취약점을 패치했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-   "summary": "마케팅 자동화 서비스 Click이 여러 테넌트에서 고객 앱 시크릿이 오용된 정황을 포착하고 서비스 플랫폼을 일시 중단했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Google’s Gemini team says it now blends pre-training, post-training and RL into faster cycles",
-   "source": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/google-gemini-faster-development-cycles/",
-   "summary": "구글 Gemini 팀이 사전 학습과 사후 학습, 강화학습을 결합해 프로덕션 모델 업데이트 주기를 대폭 줄였다고 밝혔어요.",
-   "keys": [
-    "Gemini"
-   ],
-   "section": "main",
-   "topic": ""
   }
  ]
 }
