@@ -38,6 +38,31 @@
    "topic": "취약점·패치"
   },
   {
+   "date": "2026-12-29",
+   "title": "Power Automate: MCP-Server verbindet Desktop-Flows mit fünf KI-Assistenten",
+   "source": "AD HOC NEWS",
+   "url": "https://www.ad-hoc-news.de/wissenschaft/power-automate-mcp-server-verbindet-desktop-flows-mit-fuenf-ki-assistenten/70708755",
+   "summary": "Power Automate for Desktop이 MCP 서버를 통해 다양한 AI 어시스턴트와 연결될 수 있게 되었습니다.",
+   "keys": [
+    "Power Automate",
+    "MCP"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Burgan Bank advances digital transformation with the rollout of Microsoft 365 Copilot",
+   "source": "Kuwait Times on MSN",
+   "url": "https://www.msn.com/en-ae/money/other/burgan-bank-advances-digital-transformation-with-the-rollout-of-microsoft-365-copilot/ar-AA2kuSnF",
+   "summary": "쿠웨이트의 부르간 은행이 업무 혁신과 효율성 증대를 위해 전사적으로 Microsoft 365 Copilot을 도입합니다.",
+   "keys": [
+    "Microsoft 365 Copilot"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
    "date": "2026-12-27",
    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
    "source": "BleepingComputer",
