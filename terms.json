@@ -1357,6 +1357,23 @@
      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
     }
    ]
+  },
+  {
+   "name": "UI-TARS",
+   "area": "AI·에이전트",
+   "meaning": "사용자 인터페이스를 직접 조작해 다양한 작업을 수행하는 오픈소스 AI 에이전트 모델입니다.",
+   "why": "최근 이 시스템의 취약점이 실제 공격에 악용되면서 AI 에이전트 환경의 보안 점검 중요성이 커졌습니다.",
+   "added": "2026-12-29",
+   "sources": [
+    {
+     "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    },
+    {
+     "title": "Pluto Security Details Exploited Command-Execution Flaw in UI-TARS",
+     "url": "https://www.unite.ai/pluto-security-details-exploited-command-execution-flaw-in-ui-tars/"
+    }
+   ]
   }
  ]
 }

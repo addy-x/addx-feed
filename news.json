@@ -26,6 +26,18 @@
    "topic": "침해·유출"
   },
   {
+   "date": "2026-12-29",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "summary": "바이트댄스의 오픈소스 AI 에이전트 제품에서 고위험 보안 취약점이 발견되어 실제 공격에 악용되고 있습니다.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
    "date": "2026-12-27",
    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
    "source": "BleepingComputer",
