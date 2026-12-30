@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
   {
    "name": "Power Platform 개발자 환경 정지 (12월 15일)",
@@ -1372,6 +1372,19 @@
     {
      "title": "Pluto Security Details Exploited Command-Execution Flaw in UI-TARS",
      "url": "https://www.unite.ai/pluto-security-details-exploited-command-execution-flaw-in-ui-tars/"
+    }
+   ]
+  },
+  {
+   "name": "Power Automate MCP 서버",
+   "area": "Microsoft·Power Platform",
+   "meaning": "Power Automate의 데스크톱 플로우를 다양한 인공지능 어시스턴트와 연결해 주는 연동 서버입니다.",
+   "why": "자동화 워크플로우와 외부 인공지능 도구를 매끄럽게 연결하여 업무 생산성을 높일 수 있습니다.",
+   "added": "2026-12-30",
+   "sources": [
+    {
+     "title": "Power Automate: MCP-Server verbindet Desktop-Flows mit fünf KI-Assistenten",
+     "url": "https://www.ad-hoc-news.de/wissenschaft/power-automate-mcp-server-verbindet-desktop-flows-mit-fuenf-ki-assistenten/70708755"
     }
    ]
   }
