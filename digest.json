@@ -1,27 +1,27 @@
 {
- "id": "2026-12-30-digest",
- "date": "2026-12-30",
+ "id": "2026-12-31-digest",
+ "date": "2026-12-31",
  "items": [
   {
-   "title": "구글, 크리스마스 연휴 중 Gemini AI 모델 코드 유출 확인",
-   "summary": "구글이 클라우드 테스트 환경에 대한 해킹 공격으로 최신 Gemini 4 모델의 소스코드가 유출된 사실을 공식 인정했습니다. 공격자는 직원 계정 관련 취약점을 악용해 침투한 것으로 알려졌습니다.",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "title": "구글, 크리스마스 해킹으로 제미나이 4 코드 유출 확인",
+   "summary": "구글이 클라우드 테스트 환경 침해 사고로 최신 제미나이 4 하이드로젠 및 카본 모델의 소스 코드가 유출되었다고 공식 밝혔습니다. 사측은 사용자 데이터에는 영향이 없다고 전했습니다.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
    "tag": "보안·해킹"
   },
   {
-   "title": "PaperCut, 제로데이 취약점 패치 발표",
-   "summary": "PaperCut이 인쇄 관리 소프트웨어의 NG 및 MF 서버에서 악용되던 여러 취약점에 대한 긴급 보안 업데이트를 배포했습니다. 공격자들은 여러 취약점을 연계해 원격 코드 실행을 시도한 것으로 나타났습니다.",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-   "tag": "보안·해킹"
+   "title": "파워 아토메이트, MCP 서버로 AI 어시스턴트 연결 지원",
+   "summary": "파워 아토메이트 데스크톱 흐름이 새로운 MCP 서버를 통해 다양한 AI 프로그래밍 도구와 연결됩니다. 이를 통해 사용자들은 데스크톱 자동화 작업을 더욱 유연하게 제어할 수 있게 됩니다.",
+   "source": "AD HOC NEWS",
+   "url": "https://www.ad-hoc-news.de/wissenschaft/power-automate-mcp-server-verbindet-desktop-flows-mit-fuenf-ki-assistenten/70708755",
+   "tag": "Power Automate"
   },
   {
-   "title": "앤트로픽, 논란이 된 Claude 앱 내 데이터 수집 모듈 제거",
-   "summary": "앤트로픽이 데스크톱 및 모바일 Claude 앱에 포함되었던 사용자 기기 지문 채집 및 데이터 수집 모듈을 사용자 반발에 따라 삭제 조치했습니다.",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-   "tag": "Claude"
+   "title": "마이크로소프트 365 코파일럿 코워크, 브라우저 자동화 기능 도입",
+   "summary": "마이크로소프트 365 코파일럿 코워크에 사용자의 반복적인 일상 업무를 자동화하기 위한 브라우저 접근 제어 기능이 추가되었습니다. 관리자는 허용 목록을 통해 접근 가능한 사이트를 관리할 수 있습니다.",
+   "source": "Geeky Gadgets",
+   "url": "https://www.geeky-gadgets.com/microsoft-365-copilot-cowork-browser-access/",
+   "tag": "Microsoft 365 Copilot"
   }
  ]
 }

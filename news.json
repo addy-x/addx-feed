@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
   {
    "date": "2026-12-30",
@@ -33,6 +33,19 @@
    "summary": "Volt Technologies가 Copilot Studio 기반 위에 비즈니스 중앙값 구현을 돕는 AI 플랫폼을 선보였습니다.",
    "keys": [
     "Copilot Studio",
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Microsoft 365 Copilot Cowork Gets Automated Edge Browser Access",
+   "source": "Geeky Gadgets",
+   "url": "https://www.geeky-gadgets.com/microsoft-365-copilot-cowork-browser-access/",
+   "summary": "마이크로소프트 365 코파일럿 코워크에 일상 업무 자동 수행을 위한 브라우저 접근 기능이 추가되었습니다.",
+   "keys": [
+    "Microsoft 365 Copilot",
     "AI 에이전트"
    ],
    "section": "main",
@@ -288,142 +301,6 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
    "summary": "해커들이 AI 도구를 활용해 인터넷에 연결된 PaperCut 서버의 취약점을 공격하고 있습니다.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-   "summary": "호주 유통사 Dicker Data의 Microsoft 클라우드 파트너 환경이 해킹되어 여러 고객 테넌트가 유출되었어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "summary": "Vercel의 skills.sh에 Windows 정보 탈취 악성코드를 배포하는 가짜 AI 에이전트 스킬 9,100개가 삭제되었어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-   "summary": "MFA 다중 인증 환경에서도 Microsoft 365 계정을 탈취하는 중간자 공격 피싱 도구가 새로 발견되었어요.",
-   "keys": [
-    "Microsoft 365 Copilot"
-   ],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-   "summary": "일본 대형 보험사 솜포가 사이버 공격으로 최대 2,757만 건의 고객 데이터가 외부로 유출되었을 가능성을 경고했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "German police investigate teen behind AI-built Prime Market drug platform",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-   "summary": "독일 수사당국이 AI 에이전트를 이용해 다크웹 마약 거래 플랫폼을 개발·운영한 혐의를 받는 10대 청소년을 적발해 조사하고 있어요.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-   "summary": "미국 우정청(USPS)이 해킹 조직의 고객과 직원 정보 탈취 주장 이후 내부 시스템에 침해 사고가 발생했음을 공식 인정했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-   "summary": "W3C가 공개 HTML 검사기 취약점을 통해 내부망이 침해되어 해시된 계정 비밀번호가 유출되자 전체 비밀번호를 초기화했어요.",
-   "keys": [],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Can Google Gemini replace your everyday apps? 8 services arrive in India, from Zepto to Canva",
-   "source": "Business Today on MSN",
-   "url": "https://www.msn.com/en-in/money/topstories/can-google-gemini-replace-your-everyday-apps-8-services-arrive-in-india-from-zepto-to-canva/ar-AA2kajyJ",
-   "summary": "구글이 인도에서 쇼핑과 예약 등 8개 외부 서비스 앱을 Gemini 생태계와 연동해 대화창에서 바로 작업을 처리하도록 지원해요.",
-   "keys": [
-    "Gemini",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-   "source": "Microsoft 보안 블로그",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-   "summary": "공격자들이 Ivanti 취약점을 악용해 Microsoft Entra 테넌트에 접근하고 메일함을 정찰했습니다.",
-   "keys": [
-    "Power Platform",
-    "Microsoft 365 Copilot"
-   ],
-   "section": "security",
-   "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Google launches Gemini Helium AI model with faster coding and over 40% lower token usage",
-   "source": "Zee Business on MSN",
-   "url": "https://www.msn.com/en-in/news/other/google-launches-gemini-helium-ai-model-with-faster-coding-and-over-40-lower-token-usage/ar-AA2kbNV2",
-   "summary": "구글이 속도와 토큰 효율성을 개선한 새로운 AI 모델 Gemini Helium을 출시했습니다.",
-   "keys": [
-    "Gemini"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
-   "source": "MarkTechPost",
-   "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
-   "summary": "구글이 뛰어난 성능과 긴 컨텍스트 창을 제공하는 새로운 Gemini Helium 모델을 공개했어요.",
-   "keys": [
-    "Gemini"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-23",
-   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-   "summary": "ServiceNow가 인공지능 플랫폼의 치명적인 제로데이 취약점에 대한 긴급 패치를 권고했습니다.",
    "keys": [],
    "section": "security",
    "topic": "취약점·패치"
