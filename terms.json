@@ -1387,6 +1387,19 @@
      "url": "https://www.ad-hoc-news.de/wissenschaft/power-automate-mcp-server-verbindet-desktop-flows-mit-fuenf-ki-assistenten/70708755"
     }
    ]
+  },
+  {
+   "name": "Volt Cortex",
+   "area": "AI·에이전트",
+   "meaning": "Dynamics 365 Business Central 환경에서 코파일럿 스튜디오와 연동되어 에이전트 구현을 지원하는 AI 플랫폼입니다.",
+   "why": "기업용 업무 자동화와 에이전트 구축 사례를 이해하는 데 도움이 됩니다.",
+   "added": "2026-12-30",
+   "sources": [
+    {
+     "title": "Meet Volt Cortex: AI Agents for Faster Business Central Implementations and Support",
+     "url": "https://msdynamicsworld.com/video/meet-volt-cortex-ai-agents-faster-business-central-implementations-and-support"
+    }
+   ]
   }
  ]
 }
