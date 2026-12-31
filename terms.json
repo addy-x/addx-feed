@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
   {
    "name": "Power Platform 개발자 환경 정지 (12월 15일)",
@@ -1398,6 +1398,19 @@
     {
      "title": "Meet Volt Cortex: AI Agents for Faster Business Central Implementations and Support",
      "url": "https://msdynamicsworld.com/video/meet-volt-cortex-ai-agents-faster-business-central-implementations-and-support"
+    }
+   ]
+  },
+  {
+   "name": "Power Pages client API",
+   "area": "Microsoft·Power Platform",
+   "meaning": "HTML 마크업 구조에 의존하지 않고 스크립트로 웹페이지를 안정적으로 제어할 수 있는 공식 인터페이스예요.",
+   "why": "사용자 지정 웹 사이트를 더 견고하게 개발하고 유지보수하기 위해 꼭 알아야 해요.",
+   "added": "2026-12-31",
+   "sources": [
+    {
+     "title": "Customize Power Pages with Client API: Generally Available",
+     "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/customize-power-pages-with-client-api-generally-available/"
     }
    ]
   }

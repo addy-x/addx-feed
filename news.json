@@ -2,6 +2,18 @@
  "updated": "2026-12-31",
  "items": [
   {
+   "date": "2026-12-31",
+   "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+   "source": "Microsoft 보안 블로그",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+   "summary": "마이크로소프트가 신종 AI 기반 위협에 대응하기 위해 위협 인텔리전스를 실제 방어 조치로 전환하는 가이드를 공유했어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
    "date": "2026-12-30",
    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
    "source": "SecurityWeek",
@@ -50,6 +62,40 @@
    ],
    "section": "main",
    "topic": ""
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Customize Power Pages with Client API: Generally Available",
+   "source": "Microsoft Power Platform 블로그",
+   "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/customize-power-pages-with-client-api-generally-available/",
+   "summary": "Power Pages 클라이언트 API가 정식 출시되어 스크립트가 마크업 구조에 의존하지 않고 안전하게 페이지를 제어할 수 있게 되었어요.",
+   "keys": [
+    "Power Platform"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "summary": "바이트댄스의 오픈소스 AI 에이전트 프로젝트에서 발견된 고위험 취약점이 실제 공격에 악용되고 있어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "summary": "페이퍼컷이 인터넷에 노출된 서버를 겨냥한 제로데이 공격에 악용된 여러 개의 취약점에 대해 긴급 보안 패치를 배포했어요.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
   },
   {
    "date": "2026-12-29",
