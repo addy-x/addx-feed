@@ -1,27 +1,27 @@
 {
- "id": "2026-12-31-digest",
- "date": "2026-12-31",
+ "id": "2027-01-01-digest",
+ "date": "2027-01-01",
  "items": [
   {
-   "title": "구글, 크리스마스 해킹으로 제미나이 4 코드 유출 확인",
-   "summary": "구글이 클라우드 테스트 환경 침해 사고로 최신 제미나이 4 하이드로젠 및 카본 모델의 소스 코드가 유출되었다고 공식 밝혔습니다. 사측은 사용자 데이터에는 영향이 없다고 전했습니다.",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "title": "구글, 크리스마스 기간 젬마 및 제미나이 4 코드 유출 피해",
+   "summary": "구글의 차세대 AI 모델인 제미나이 4 관련 코드가 크리스마스 연휴 동안 해커에게 유출되는 사건이 발생해 당국이 조사에 나섰어요. 공격자는 직원 계정을 이용해 클라우드 환경에 침투한 것으로 알려졌어요.",
+   "source": "Associated Press News",
+   "url": "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938",
+   "tag": "Gemini"
+  },
+  {
+   "title": "미국 버지니아주, 급증하는 AI 기반 사이버 공격에 비상사태 선포",
+   "summary": "인공지능을 악용한 사이버 위협이 주 정부 기관을 타겟으로 거세지면서 버지니아주 주지사가 공식적으로 비상사태를 선포했어요. 최근 AI를 활용한 공격이 지능화되면서 공공 부문의 보안 대응이 시급해졌어요.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
    "tag": "보안·해킹"
   },
   {
-   "title": "파워 아토메이트, MCP 서버로 AI 어시스턴트 연결 지원",
-   "summary": "파워 아토메이트 데스크톱 흐름이 새로운 MCP 서버를 통해 다양한 AI 프로그래밍 도구와 연결됩니다. 이를 통해 사용자들은 데스크톱 자동화 작업을 더욱 유연하게 제어할 수 있게 됩니다.",
-   "source": "AD HOC NEWS",
-   "url": "https://www.ad-hoc-news.de/wissenschaft/power-automate-mcp-server-verbindet-desktop-flows-mit-fuenf-ki-assistenten/70708755",
-   "tag": "Power Automate"
-  },
-  {
-   "title": "마이크로소프트 365 코파일럿 코워크, 브라우저 자동화 기능 도입",
-   "summary": "마이크로소프트 365 코파일럿 코워크에 사용자의 반복적인 일상 업무를 자동화하기 위한 브라우저 접근 제어 기능이 추가되었습니다. 관리자는 허용 목록을 통해 접근 가능한 사이트를 관리할 수 있습니다.",
-   "source": "Geeky Gadgets",
-   "url": "https://www.geeky-gadgets.com/microsoft-365-copilot-cowork-browser-access/",
-   "tag": "Microsoft 365 Copilot"
+   "title": "앤스로픽도 사이버 공격 시도 감지했으나 성공적으로 방어",
+   "summary": "구글의 AI 모델 코드 유출 사건과 비슷한 시기에 앤스로픽 역시 해킹 공격을 받았으나 철저한 방어로 시스템 침해를 막아냈어요. AI 기업들을 겨냥한 지능형 위협이 지속해서 포착되고 있어요.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "tag": "Claude"
   }
  ]
 }

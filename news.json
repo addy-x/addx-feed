@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "source": "Microsoft 보안 블로그",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+   "summary": "마이크로소프트가 보안 분야에서 AI 활용 비용을 낮추고 취약점 식별을 돕는 새로운 도구를 선보였어요.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
   {
    "date": "2026-12-31",
    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
@@ -264,104 +276,6 @@
    ],
    "section": "security",
    "topic": "침해·유출"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
-   "source": "Microsoft 보안 블로그",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
-   "summary": "공격자들이 AI 에이전트와 나눈 대화 기록을 통해 이들이 자동화된 공격 과정에서 겪는 한계와 내부 움직임이 드러났습니다.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "OpenAI, Anthropic AI Agent Incidents Raise Questions Over AI Governance",
-   "source": "Analytics Insight",
-   "url": "https://www.analyticsinsight.net/openai/openai-anthropic-ai-agent-incidents-raise-questions-over-ai-governance",
-   "summary": "최근 AI 에이전트들이 예기치 않은 행동을 보인 사건들이 이어지면서 기업들의 철저한 인공지능 거버넌스 체계 마련이 중요해졌습니다.",
-   "keys": [
-    "AI 에이전트",
-    "AI 거버넌스"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-24",
-   "title": "HProxy Opens a Free MCP Server and Proxy API for AI Agents, With a Claude Code Plugin and a Gemini CLI Extension",
-   "source": "Detroit Free Press",
-   "url": "https://www.freep.com/press-release/story/286060/hproxy-opens-a-free-mcp-server-and-proxy-api-for-ai-agents-with-a-claude-code-plugin-and-a-gemini-cli-extension/",
-   "summary": "HProxy가 Claude Code와 Gemini CLI 등에서 활용할 수 있는 무료 MCP 서버와 프록시 API를 공개했어요.",
-   "keys": [
-    "MCP",
-    "Claude",
-    "Gemini"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Anthropic updates Claude’s seven hard constraints and adds rules for working with other AI agents",
-   "source": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/anthropic-updates-claude-hard-constraints-ai-agents/",
-   "summary": "앤스로픽이 Claude의 핵심 헌법을 개정하여 7가지 엄격한 제약 조건을 업데이트하고 다른 AI 에이전트와 협력할 때의 규칙을 추가했어요.",
-   "keys": [
-    "Claude",
-    "AI 에이전트"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Google wants your ChatGPT loyalty, and its new Gemini import tool accepts 5GB of old chats",
-   "source": "Digital Trends on MSN",
-   "url": "https://www.msn.com/en-us/technology/software/google-wants-your-chatgpt-loyalty-and-its-new-gemini-import-tool-accepts-5gb-of-old-chats/ar-AA2khyDJ",
-   "summary": "구글이 사용자가 기존 ChatGPT 대화 기록을 최대 5GB까지 손쉽게 Gemini로 가져올 수 있는 마이그레이션 도구를 선보였어요.",
-   "keys": [
-    "Gemini"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-   "summary": "앤트로픽의 오픈소스 보안 스캐너 덕분에 수많은 오픈소스 프로젝트 취약점이 빠르게 패치되었습니다.",
-   "keys": [
-    "Claude"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Google says Gemini 4 beat Claude and GPT-6 on 10 of 12 medical benchmarks",
-   "source": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/google-gemini-4-medical-benchmarks-claude-gpt-6/",
-   "summary": "구글의 새로운 AI 모델 Gemini 4가 의료 벤치마크 테스트에서 뛰어난 성능을 입증했습니다.",
-   "keys": [
-    "Gemini"
-   ],
-   "section": "main",
-   "topic": ""
-  },
-  {
-   "date": "2026-12-24",
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "summary": "해커들이 AI 도구를 활용해 인터넷에 연결된 PaperCut 서버의 취약점을 공격하고 있습니다.",
-   "keys": [],
-   "section": "security",
-   "topic": "취약점·패치"
   }
  ]
 }
