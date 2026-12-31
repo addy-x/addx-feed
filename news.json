@@ -14,6 +14,18 @@
    "topic": "AI·에이전트 보안"
   },
   {
+   "date": "2026-12-31",
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "summary": "러시아어권 해킹 그룹이 AI 에이전트 도구를 악용해 웹사이트 침해 사고를 일으킨 정황이 포착되었습니다.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "security",
+   "topic": "AI·에이전트 보안"
+  },
+  {
    "date": "2026-12-30",
    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
    "source": "SecurityWeek",

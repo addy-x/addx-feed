@@ -1413,6 +1413,19 @@
      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/customize-power-pages-with-client-api-generally-available/"
     }
    ]
+  },
+  {
+   "name": "Numa",
+   "area": "AI·에이전트",
+   "meaning": "공격자가 웹사이트 침해 등에 활용하는 AI 에이전트 기반 하네스 도구입니다.",
+   "why": "AI 기술을 악용한 자동화된 공격 도구의 동향을 파악하기 위해 알아야 합니다.",
+   "added": "2026-12-31",
+   "sources": [
+    {
+     "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+     "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+    }
+   ]
   }
  ]
 }
