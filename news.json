@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "date": "2027-01-01",
@@ -38,6 +38,16 @@
    "topic": ""
   },
   {
+   "date": "2027-01-01",
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "summary": "CISA가 실제 공격에 악용되고 있는 HaloPSA 취약점의 긴급 패치를 연방 기관에 지시했습니다.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
+  },
+  {
    "date": "2026-12-31",
    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
    "source": "Microsoft 보안 블로그",
@@ -60,6 +70,16 @@
    ],
    "section": "security",
    "topic": "AI·에이전트 보안"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "summary": "VMware vCenter에서 인증된 사용자 명령 실행 취약점이 발견되어 긴급 주의가 요구됩니다.",
+   "keys": [],
+   "section": "security",
+   "topic": "취약점·패치"
   },
   {
    "date": "2026-12-30",
@@ -263,43 +283,6 @@
    ],
    "section": "main",
    "topic": ""
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Putting a Leash on AI in 2027: Why Permissions and Governance are the Next Big Battleground",
-   "source": "Analytics Insight",
-   "url": "https://www.analyticsinsight.net/artificial-intelligence/putting-a-leash-on-ai-in-2027-why-permissions-and-governance-are-the-next-big-battleground",
-   "summary": "자율형 AI 에이전트가 시스템 접근과 권한 실행 범위가 넓어지면서 거버넌스와 보안의 중요성이 더욱 강조되고 있어요.",
-   "keys": [
-    "AI 에이전트",
-    "AI 거버넌스"
-   ],
-   "section": "security",
-   "topic": "AI·에이전트 보안"
-  },
-  {
-   "date": "2026-12-25",
-   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "summary": "페이퍼컷 소프트웨어가 AI 도구를 악용한 지능형 다단계 제로데이 공격에 직면해 보안 주의를 당부했습니다.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "취약점·패치"
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Singapore healthcare data breach impacts 1.1 million people",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-   "summary": "싱가포르 의료기관이 110만 명 규모의 개인정보 유출 사고를 겪었으며, 공격에 AI 도구가 활용되었을 가능성이 제기되었습니다.",
-   "keys": [
-    "AI 에이전트"
-   ],
-   "section": "security",
-   "topic": "침해·유출"
   }
  ]
 }

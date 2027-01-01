@@ -1,27 +1,41 @@
 {
- "id": "2027-01-01-digest",
- "date": "2027-01-01",
+ "id": "2027-01-02-digest",
+ "date": "2027-01-02",
  "items": [
   {
-   "title": "구글, 크리스마스 기간 젬마 및 제미나이 4 코드 유출 피해",
-   "summary": "구글의 차세대 AI 모델인 제미나이 4 관련 코드가 크리스마스 연휴 동안 해커에게 유출되는 사건이 발생해 당국이 조사에 나섰어요. 공격자는 직원 계정을 이용해 클라우드 환경에 침투한 것으로 알려졌어요.",
-   "source": "Associated Press News",
-   "url": "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938",
-   "tag": "Gemini"
-  },
-  {
-   "title": "미국 버지니아주, 급증하는 AI 기반 사이버 공격에 비상사태 선포",
-   "summary": "인공지능을 악용한 사이버 위협이 주 정부 기관을 타겟으로 거세지면서 버지니아주 주지사가 공식적으로 비상사태를 선포했어요. 최근 AI를 활용한 공격이 지능화되면서 공공 부문의 보안 대응이 시급해졌어요.",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "title": "VMware vCenter 취약점 악용 경고",
+   "summary": "VMware vCenter에서 임의 명령 실행이 가능한 고위험 취약점이 발견되어 공격에 악용되고 있습니다.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
    "tag": "보안·해킹"
   },
   {
-   "title": "앤스로픽도 사이버 공격 시도 감지했으나 성공적으로 방어",
-   "summary": "구글의 AI 모델 코드 유출 사건과 비슷한 시기에 앤스로픽 역시 해킹 공격을 받았으나 철저한 방어로 시스템 침해를 막아냈어요. AI 기업들을 겨냥한 지능형 위협이 지속해서 포착되고 있어요.",
+   "title": "HaloPSA 취약점 긴급 패치 권고",
+   "summary": "미국 CISA가 활발하게 악용 중인 HaloPSA 보안 취약점에 대한 즉각적인 패치를 명령했습니다.",
    "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-   "tag": "Claude"
+   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "tag": "보안·해킹"
+  },
+  {
+   "title": "Zapier 보안 사고 발생",
+   "summary": "자동화 플랫폼 Zapier에서 권한 남용을 통한 고객 레코드 및 분석 도구 접근 사고가 발생했습니다.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "tag": "보안·해킹"
+  },
+  {
+   "title": "Zoho 고객 데이터 유출",
+   "summary": "사회공학 기법을 통해 Zoho 직원 계정이 탈취당하며 고객 정보가 유출되는 사고가 발생했습니다.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "tag": "보안·해킹"
+  },
+  {
+   "title": "Plaud AI 기록 데이터 유출",
+   "summary": "AI 녹음기 및 요약 서비스인 Plaud에서 클라우드 접근 문제를 통해 사용자 음성과 요약 데이터가 노출되었습니다.",
+   "source": "Digital Trends",
+   "url": "https://www.digitaltrends.com/computing/plaud-data-breach-private-recordings/",
+   "tag": "보안·해킹"
   }
  ]
 }
