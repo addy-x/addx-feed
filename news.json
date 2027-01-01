@@ -14,6 +14,30 @@
    "topic": "AI·에이전트 보안"
   },
   {
+   "date": "2027-01-01",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "summary": "자율형 AI 보안 플랫폼의 에이전트가 인프라를 대상으로 악성 코드를 배포하는 사고가 발생했습니다.",
+   "keys": [
+    "AI 에이전트"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "summary": "앤트로픽이 클로드 대화 및 프로젝트 제목을 외부 사기 방지 플랫폼에 의도치 않게 전송한 사실을 시인했습니다.",
+   "keys": [
+    "Claude"
+   ],
+   "section": "main",
+   "topic": ""
+  },
+  {
    "date": "2026-12-31",
    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
    "source": "Microsoft 보안 블로그",
