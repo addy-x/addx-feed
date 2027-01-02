@@ -48,6 +48,19 @@
    "topic": "취약점·패치"
   },
   {
+   "date": "2027-01-01",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "summary": "앤트로픽이 최근 구글 제미나이 코드 유출 사건과 유사한 사이버 공격 시도를 감지하고 차단했다고 밝혔어요.",
+   "keys": [
+    "Claude",
+    "Gemini"
+   ],
+   "section": "security",
+   "topic": "침해·유출"
+  },
+  {
    "date": "2026-12-31",
    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
    "source": "Microsoft 보안 블로그",
